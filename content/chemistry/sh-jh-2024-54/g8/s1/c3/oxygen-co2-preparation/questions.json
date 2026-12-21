@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8a-c3-0013",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "实验室用过氧化氢制氧气时，二氧化锰起________作用，加快反应而本身质量和化学性质不变。",
+    "answer": "催化",
+    "scaffold_hints": [
+      "L1 回忆催化剂概念。",
+      "L2 催化剂改变速率、本身不变。",
+      "L3 二氧化锰加快过氧化氢分解，而自身质量和化学性质反应前后不变，是催化剂，起催化作用。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0014",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "实验室制取二氧化碳常用的药品是（　）\nA. 大理石和稀盐酸　B. 石灰石和硫酸　C. 碳酸钠和盐酸　D. 木炭和氧气",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 回忆制CO₂的药品。",
+      "L2 大理石+稀盐酸反应速率适中、气体较纯。",
+      "L3 实验室用大理石（石灰石）与稀盐酸制CO₂，速率适中、便于收集；硫酸会生成微溶CaSO₄阻碍反应，碳酸钠反应过快。选A。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0015",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "氧气既可以用排水法又可以用向上排空气法收集，这说明氧气（　）\nA. 易溶于水、密度小　B. 不易溶于水、密度比空气大　C. 有毒　D. 密度比空气小",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 由收集方法反推性质。",
+      "L2 排水法→不易溶；向上排空气→密度大。",
+      "L3 能用排水法说明氧气不易溶于水，能用向上排空气法说明其密度比空气大。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0016",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么实验室收集二氧化碳一般不用排水法？",
+    "answer": "因为二氧化碳能溶于水并与水反应，用排水法会使气体损失且收集不纯",
+    "scaffold_hints": [
+      "L1 考虑气体溶解性。",
+      "L2 CO₂能溶于水。",
+      "L3 二氧化碳能溶于水且部分与水反应生成碳酸，用排水法会损失气体、难以集满，故通常用向上排空气法收集。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0017",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "某同学设计装置制取并收集一瓶干燥的二氧化碳，请说明发生装置类型、收集方法及干燥思路。",
+    "answer": "固液常温型发生装置；向上排空气法收集；通过浓硫酸等干燥剂除水",
+    "scaffold_hints": [
+      "L1 结合反应条件与气体性质。",
+      "L2 常温固液→向上排空气→干燥剂。",
+      "L3 反应物为固体大理石与液体稀盐酸、常温反应，选固液常温型发生装置；CO₂能溶于水且密度大，用向上排空气法收集；要干燥可让气体通过浓硫酸等不与CO₂反应的干燥剂。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0018",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "加热高锰酸钾制氧气的文字表达式为：高锰酸钾 —加热→ 锰酸钾+二氧化锰+________。",
+    "answer": "氧气",
+    "scaffold_hints": [
+      "L1 回忆分解产物。",
+      "L2 高锰酸钾分解放氧。",
+      "L3 高锰酸钾受热分解生成锰酸钾、二氧化锰和氧气，这是实验室制氧方法之一。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

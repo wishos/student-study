@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8a-c3-003",
+    "kp_id": "chemistry-sh2024-g8a-c3-kp02",
+    "wrong_pattern": "说二氧化碳「有毒」",
+    "root_cause": "把不支持燃烧、浓度高窒息误当有毒性",
+    "fix_strategy": "CO₂本身无毒，浓度过高因缺氧使人窒息",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c3-0008"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8a-c3-004",
+    "kp_id": "chemistry-sh2024-g8a-c3-kp02",
+    "wrong_pattern": "用燃着木条熄灭来检验二氧化碳",
+    "root_cause": "该方法不专一，氮气等也能使木条熄灭",
+    "fix_strategy": "检验CO₂应用澄清石灰水变浑浊这一特征反应",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c3-0010"
+    ]
+  }
+]

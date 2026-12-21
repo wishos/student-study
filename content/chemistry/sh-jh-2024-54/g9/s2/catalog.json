@@ -1,0 +1,91 @@
+{
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 2,
+  "research_date": "2026-12-21",
+  "source_doc": "docs/research/textbook-catalog-2024-chemistry.md",
+  "cohorts": {
+    "2028届起": "全新教材（本目录适用；化学自八年级起独立分科）"
+  },
+  "chapters": [
+    {
+      "code": "c1",
+      "title": "专题9 化学反应的调控",
+      "sections": [
+        {
+          "no": "9.1",
+          "title": "认识燃烧与燃料",
+          "kp_ids": [
+            "chemistry-sh2024-g9b-c1-kp01"
+          ]
+        },
+        {
+          "no": "9.2",
+          "title": "调控燃烧的方法",
+          "kp_ids": [
+            "chemistry-sh2024-g9b-c1-kp02"
+          ]
+        },
+        {
+          "no": "9.3",
+          "title": "防止金属腐蚀的措施",
+          "kp_ids": [
+            "chemistry-sh2024-g9b-c1-kp03"
+          ]
+        },
+        {
+          "no": "实践",
+          "title": "家用燃料的变迁与合理使用",
+          "kp_ids": [
+            "chemistry-sh2024-g9b-c1-kp04"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c2",
+      "title": "专题10 化学与人类社会进步",
+      "sections": [
+        {
+          "no": "10.1",
+          "title": "化学引领新能源的开发",
+          "kp_ids": [
+            "chemistry-sh2024-g9b-c2-kp01"
+          ]
+        },
+        {
+          "no": "10.2",
+          "title": "健康生活离不开化学",
+          "kp_ids": [
+            "chemistry-sh2024-g9b-c2-kp02"
+          ]
+        },
+        {
+          "no": "10.3",
+          "title": "化学为人类提供丰富的材料",
+          "kp_ids": [
+            "chemistry-sh2024-g9b-c2-kp03"
+          ]
+        },
+        {
+          "no": "实践",
+          "title": "航天科技中的新材料新能源",
+          "kp_ids": [
+            "chemistry-sh2024-g9b-c2-kp04"
+          ]
+        }
+      ]
+    }
+  ],
+  "version_diff": [
+    {
+      "old": "全国版沪教版化学按第1章开启化学之门…第9章编排（章—节结构）",
+      "new": "上海五四制沪教版按主题—专题—课题编排：八上专题1-3、八下专题4-6、九上专题7-8、九下专题9-10"
+    }
+  ],
+  "pending_verification": [
+    "课题精确用字以纸质教材为准",
+    "化学自八年级起独立分科，六、七年级为科学课，本学科不建 g6/g7"
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g9b-c2-0019",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "航天火箭常用的一种高能清洁推进剂组合是（　）\nA. 汽油和空气　B. 液氢和液氧　C. 煤和水　D. 天然气和氮气",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 回忆航天推进剂。",
+      "L2 液氢液氧燃烧产物是水。",
+      "L3 液氢—液氧发动机燃烧生成水、比冲高、清洁高效，是航天常用的高能推进剂组合。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c2-0020",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "航天器大量使用铝合金、钛合金和碳纤维复合材料，主要是因为它们____________且强度高。",
+    "answer": "质轻（密度小）",
+    "scaffold_hints": [
+      "L1 回忆航天材料要求。",
+      "L2 减重是关键。",
+      "L3 航天器要求材料密度小（质轻）、强度高、耐极端温度，以减轻发射质量、保证结构安全。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c2-0021",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "碳纤维复合材料属于（　）\nA. 金属材料　B. 无机非金属材料　C. 复合材料　D. 合成橡胶",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 判断材料类别。",
+      "L2 由多种材料复合。",
+      "L3 碳纤维复合材料由碳纤维与树脂等复合而成，兼具多种材料优点，属复合材料。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c2-0022",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么航天器返回舱需要使用耐烧蚀隔热材料？",
+    "answer": "返回时与大气剧烈摩擦产生高温，隔热材料保护舱体和航天员安全",
+    "scaffold_hints": [
+      "L1 从再入气动加热分析。",
+      "L2 高温烧蚀需防护。",
+      "L3 返回舱高速再入大气层时与空气剧烈摩擦产生极高温度，耐烧蚀隔热材料通过自身烧蚀吸热、阻隔热量，保护舱体结构和航天员安全。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c2-0023",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "调查我国航天的一项成就（如嫦娥探月或天宫空间站），分析其中用到的化学材料或能源，并说明化学的贡献。",
+    "answer": "如嫦娥探测器用铝合金/复合材料结构、太阳能电池、液氢液氧推进剂；化学提供轻质材料与高效能源",
+    "scaffold_hints": [
+      "L1 联系航天成就与化学。",
+      "L2 从材料与能源两方面分析。",
+      "L3 以嫦娥探月为例：探测器结构用铝合金和碳纤维复合材料（轻质高强），能源用太阳能电池和蓄电池（电化学储能），运载火箭用液氢液氧推进剂（高能清洁）。化学在轻量化材料、储能电池、高效推进剂方面的贡献，是航天任务成功的重要支撑。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c2-0024",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "液氢—液氧推进剂燃烧的化学方程式为2H₂+O₂→2H₂O，其产物是（　）\nA. 二氧化碳　B. 水　C. 一氧化碳　D. 氮气",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 根据方程式判断产物。",
+      "L2 产物是水。",
+      "L3 由方程式可知液氢与液氧燃烧只生成水，清洁无污染，是理想的航天推进剂。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

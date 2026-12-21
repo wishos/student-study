@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8a-c3-0001",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "空气中体积分数最大的气体是________，约占____%；氧气约占____%。",
+    "answer": "氮气；78；21",
+    "scaffold_hints": [
+      "L1 回忆空气成分比例。",
+      "L2 氮气最多、氧气次之。",
+      "L3 空气中氮气约占78%、氧气约占21%，氮气含量最大。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0002",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列物质中，属于纯净物的是（　）\nA. 空气　B. 海水　C. 氧气　D. 石灰水",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找只含一种物质的。",
+      "L2 纯净物只由一种物质组成。",
+      "L3 氧气只由氧气一种物质组成，是纯净物；空气、海水、石灰水都含多种物质，是混合物。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0003",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "用红磷测空气中氧气含量，进入集气瓶的水少于1/5，可能原因是（　）\nA. 红磷足量　B. 装置气密性良好　C. 未冷却到室温就打开止水夹　D. 点燃红磷后迅速塞紧瓶塞",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 分析导致结果偏小的原因。",
+      "L2 未冷却时瓶内气体膨胀，压强偏大。",
+      "L3 未冷却就读数，瓶内气体温度高压强大，进入的水偏少；A、B、D都是正确操作，不会使结果偏小。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0004",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么测定空气中氧气含量时红磷要足量？",
+    "answer": "确保把装置内的氧气充分消耗完，使测定结果准确",
+    "scaffold_hints": [
+      "L1 从反应完全性考虑。",
+      "L2 红磷不足则氧气未耗尽。",
+      "L3 红磷足量才能把瓶内氧气尽可能完全反应掉；若红磷不足，氧气剩余，水上升体积偏小，测得氧气含量偏低。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0005",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "氮气约占空气78%却较少参与反应，但食品包装常充氮防腐。请解释原因。",
+    "answer": "氮气化学性质稳定（不活泼），可隔绝氧气防止食品氧化变质",
+    "scaffold_hints": [
+      "L1 联系氮气性质与用途。",
+      "L2 性质稳定→作保护气。",
+      "L3 氮气化学性质不活泼，常温下很难与其他物质反应，充入食品包装可隔绝氧气、抑制氧化和微生物生长，起到防腐保鲜作用。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0006",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "空气中能使带火星木条复燃的气体是________；能支持燃烧的性质称为________性。",
+    "answer": "氧气；助燃",
+    "scaffold_hints": [
+      "L1 回忆氧气的检验。",
+      "L2 氧气支持燃烧。",
+      "L3 氧气能使带火星木条复燃，具有助燃性（支持燃烧），但氧气本身不是燃料、不具有可燃性。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

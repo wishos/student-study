@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8b-c3-003",
+    "kp_id": "chemistry-sh2024-g8b-c3-kp02",
+    "wrong_pattern": "配平时改变化学式中的下标",
+    "root_cause": "下标是物质组成，不能改",
+    "fix_strategy": "只能改化学式前面的系数，不能改下标",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c3-0007"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8b-c3-004",
+    "kp_id": "chemistry-sh2024-g8b-c3-kp02",
+    "wrong_pattern": "把置换反应与复分解反应混淆",
+    "root_cause": "未抓住反应物类别特征",
+    "fix_strategy": "置换有单质参与和生成，复分解都是化合物互换成分",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c3-0010"
+    ]
+  }
+]

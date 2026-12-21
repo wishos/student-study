@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8b-c2-001",
+    "kp_id": "chemistry-sh2024-g8b-c2-kp01",
+    "wrong_pattern": "说「分子是保持物质性质的最小粒子」",
+    "root_cause": "漏掉「化学」二字，物理性质由大量分子集合体现",
+    "fix_strategy": "分子保持的是物质的化学性质",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c2-0002"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8b-c2-002",
+    "kp_id": "chemistry-sh2024-g8b-c2-kp01",
+    "wrong_pattern": "认为化学变化中分子和原子都改变了",
+    "root_cause": "混淆分子可分、原子不可分",
+    "fix_strategy": "化学变化中分子分成原子、原子重新组合，原子本身不变",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c2-0003"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "id": "chemistry-sh2024-g8b-c2-kp04",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "专题5 物质的微观构成",
+  "title": "物质组成与结构模型的制作",
+  "prerequisites": [
+    "chemistry-sh2024-g8b-c2-kp01",
+    "chemistry-sh2024-g8b-c2-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "综合",
+  "tags": [
+    "模型制作",
+    "原子结构",
+    "分子模型",
+    "跨学科实践"
+  ],
+  "source": "沪教版（上海五四制·2024）八下 专题5 跨学科实践 制作模型并展示科学家探索物质组成与结构的历程"
+}

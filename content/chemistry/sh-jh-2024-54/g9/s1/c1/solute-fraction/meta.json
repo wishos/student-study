@@ -1,0 +1,21 @@
+{
+  "id": "chemistry-sh2024-g9a-c1-kp03",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "chapter": "专题7 溶液",
+  "title": "学会定量表示溶液的组成",
+  "prerequisites": [
+    "chemistry-sh2024-g9a-c1-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "溶质质量分数",
+    "稀释",
+    "配制溶液",
+    "计算"
+  ],
+  "source": "沪教版（上海五四制·2024）九上 专题7 课题3 学会定量表示溶液的组成"
+}

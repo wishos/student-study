@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g9b-c2-007",
+    "kp_id": "chemistry-sh2024-g9b-c2-kp04",
+    "wrong_pattern": "认为火箭用普通汽油作燃料",
+    "root_cause": "航天需要高比冲专用推进剂",
+    "fix_strategy": "航天常用液氢液氧、煤油液氧等专用推进剂",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9b-c2-0019"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g9b-c2-008",
+    "kp_id": "chemistry-sh2024-g9b-c2-kp04",
+    "wrong_pattern": "认为航天材料越重越结实越好",
+    "root_cause": "航天追求轻量高强",
+    "fix_strategy": "航天要求材料轻且高强度，以减小发射质量",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9b-c2-0021"
+    ]
+  }
+]

@@ -1,0 +1,91 @@
+{
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "research_date": "2026-12-21",
+  "source_doc": "docs/research/textbook-catalog-2024-chemistry.md",
+  "cohorts": {
+    "2028届起": "全新教材（本目录适用；化学自八年级起独立分科）"
+  },
+  "chapters": [
+    {
+      "code": "c1",
+      "title": "专题7 溶液",
+      "sections": [
+        {
+          "no": "7.1",
+          "title": "初探溶液",
+          "kp_ids": [
+            "chemistry-sh2024-g9a-c1-kp01"
+          ]
+        },
+        {
+          "no": "7.2",
+          "title": "探究物质的溶解性",
+          "kp_ids": [
+            "chemistry-sh2024-g9a-c1-kp02"
+          ]
+        },
+        {
+          "no": "7.3",
+          "title": "学会定量表示溶液的组成",
+          "kp_ids": [
+            "chemistry-sh2024-g9a-c1-kp03"
+          ]
+        },
+        {
+          "no": "实践",
+          "title": "海洋资源的综合利用与制盐",
+          "kp_ids": [
+            "chemistry-sh2024-g9a-c1-kp04"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c2",
+      "title": "专题8 酸、碱、盐",
+      "sections": [
+        {
+          "no": "8.1",
+          "title": "初识酸和碱",
+          "kp_ids": [
+            "chemistry-sh2024-g9a-c2-kp01"
+          ]
+        },
+        {
+          "no": "8.2",
+          "title": "认识酸、碱、盐的性质与应用",
+          "kp_ids": [
+            "chemistry-sh2024-g9a-c2-kp02"
+          ]
+        },
+        {
+          "no": "8.3",
+          "title": "调节土壤酸碱性与施用营养元素",
+          "kp_ids": [
+            "chemistry-sh2024-g9a-c2-kp03"
+          ]
+        },
+        {
+          "no": "实践",
+          "title": "探究土壤酸碱性对植物生长的影响",
+          "kp_ids": [
+            "chemistry-sh2024-g9a-c2-kp04"
+          ]
+        }
+      ]
+    }
+  ],
+  "version_diff": [
+    {
+      "old": "全国版沪教版化学按第1章开启化学之门…第9章编排（章—节结构）",
+      "new": "上海五四制沪教版按主题—专题—课题编排：八上专题1-3、八下专题4-6、九上专题7-8、九下专题9-10"
+    }
+  ],
+  "pending_verification": [
+    "课题精确用字以纸质教材为准",
+    "化学自八年级起独立分科，六、七年级为科学课，本学科不建 g6/g7"
+  ]
+}

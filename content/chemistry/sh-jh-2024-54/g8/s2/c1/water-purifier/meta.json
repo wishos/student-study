@@ -1,0 +1,22 @@
+{
+  "id": "chemistry-sh2024-g8b-c1-kp04",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "专题4 水",
+  "title": "水质检测及自制净水器",
+  "prerequisites": [
+    "chemistry-sh2024-g8b-c1-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "综合",
+  "tags": [
+    "水质检测",
+    "净水器",
+    "过滤",
+    "吸附",
+    "跨学科实践"
+  ],
+  "source": "沪教版（上海五四制·2024）八下 专题4 跨学科实践 水质检测及自制净水器"
+}

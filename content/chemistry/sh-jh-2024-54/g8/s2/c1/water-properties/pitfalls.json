@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8b-c1-001",
+    "kp_id": "chemistry-sh2024-g8b-c1-kp01",
+    "wrong_pattern": "把电解水的氢气与氧气体积比记反",
+    "root_cause": "未记住「氢二氧一」",
+    "fix_strategy": "负极氢气、正极氧气，体积比H₂:O₂=2:1",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c1-0002"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8b-c1-002",
+    "kp_id": "chemistry-sh2024-g8b-c1-kp01",
+    "wrong_pattern": "认为水沸腾生成新物质",
+    "root_cause": "混淆状态变化与化学变化",
+    "fix_strategy": "沸腾只是液态变气态，无新物质，是物理变化",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c1-0003"
+    ]
+  }
+]

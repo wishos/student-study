@@ -8,6 +8,7 @@ const LINKS = [
   { href: "/", label: "首页" },
   { href: DEFAULT_MAP_HREF, label: "数学地图" },
   { href: "/physics/g8/s1", label: "物理地图" },
+  { href: "/chemistry/g8/s1", label: "化学地图" },
   { href: "/question-bank", label: "题型库" },
 ];
 

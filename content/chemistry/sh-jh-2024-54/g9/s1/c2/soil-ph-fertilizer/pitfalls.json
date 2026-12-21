@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g9a-c2-005",
+    "kp_id": "chemistry-sh2024-g9a-c2-kp03",
+    "wrong_pattern": "用氢氧化钠改良酸性土壤",
+    "root_cause": "强碱腐蚀性强、成本高",
+    "fix_strategy": "农业上用熟石灰Ca(OH)₂，碱性适中、价廉",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9a-c2-0013"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g9a-c2-006",
+    "kp_id": "chemistry-sh2024-g9a-c2-kp03",
+    "wrong_pattern": "认为化肥施得越多越好",
+    "root_cause": "忽略过量危害",
+    "fix_strategy": "化肥要合理施用，过量会烧苗、污染水体（富营养化）",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9a-c2-0016"
+    ]
+  }
+]

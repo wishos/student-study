@@ -1,0 +1,22 @@
+{
+  "id": "chemistry-sh2024-g8a-c3-kp02",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 1,
+  "chapter": "专题3 空气、氧气、二氧化碳",
+  "title": "氧气和二氧化碳的性质",
+  "prerequisites": [
+    "chemistry-sh2024-g8a-c3-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "氧气",
+    "二氧化碳",
+    "助燃性",
+    "碳酸",
+    "密度"
+  ],
+  "source": "沪教版（上海五四制·2024）八上 专题3 课题2 氧气和二氧化碳的性质"
+}

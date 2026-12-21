@@ -15,6 +15,7 @@ EDITION = "sh-jh-2024-54"
 SUBJECTS = {
     "math": {"prefix": "math-sh2024", "label": "沪教版"},
     "physics": {"prefix": "physics-sh2024", "label": "沪科版"},
+    "chemistry": {"prefix": "chemistry-sh2024", "label": "沪教版"},
 }
 DEFAULT_SUBJECT = "math"
 

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8b-c3-001",
+    "kp_id": "chemistry-sh2024-g8b-c3-kp01",
+    "wrong_pattern": "把未反应的剩余物质量也算入",
+    "root_cause": "忽略「参加反应」的限定",
+    "fix_strategy": "只计实际参加反应的物质质量",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c3-0001"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8b-c3-002",
+    "kp_id": "chemistry-sh2024-g8b-c3-kp01",
+    "wrong_pattern": "在敞口容器中验证有气体生成的反应仍期望质量相等",
+    "root_cause": "气体逸散导致表观质量变化",
+    "fix_strategy": "有气体参与或生成时须在密闭体系中验证",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c3-0003"
+    ]
+  }
+]

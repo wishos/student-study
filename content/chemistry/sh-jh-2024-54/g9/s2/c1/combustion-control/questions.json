@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g9b-c1-0007",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "促进可燃物燃烧的方法是（　）\nA. 减小氧气供应　B. 增大与氧气的接触面积　C. 降低温度　D. 隔绝空气",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 回忆促进燃烧的方法。",
+      "L2 增大接触面积。",
+      "L3 增大可燃物与氧气的接触面积（如粉碎、雾化）或增大氧气供应，都能促进燃烧。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0008",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "爆炸是可燃物在________空间内急剧燃烧，短时间内放出大量热和气体，使压强骤增的现象。",
+    "answer": "有限",
+    "scaffold_hints": [
+      "L1 回忆爆炸条件。",
+      "L2 有限空间是关键。",
+      "L3 爆炸需要在有限空间内急剧燃烧，热量和气体无法及时扩散，压强骤增而发生。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0009",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "面粉厂要严禁烟火，主要原因是（　）\nA. 面粉有毒　B. 面粉粉尘与空气混合遇明火可能爆炸　C. 面粉易挥发　D. 面粉会腐蚀设备",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 从粉尘爆炸角度分析。",
+      "L2 可燃性粉尘可爆炸。",
+      "L3 面粉是可燃性粉尘，悬浮在空气中达到一定浓度遇明火会急剧燃烧发生爆炸，故须严禁烟火。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0010",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么在加油站要禁止使用手机、禁止明火？",
+    "answer": "汽油易挥发，其蒸气与空气混合达到爆炸极限时遇火花（电火花或明火）会燃烧爆炸",
+    "scaffold_hints": [
+      "L1 联系挥发与爆炸极限。",
+      "L2 汽油蒸气易燃易爆。",
+      "L3 汽油易挥发，站内空气中可能含一定浓度汽油蒸气，与空气混合处于爆炸极限内，遇明火或手机电火花可能引发燃烧爆炸，故严禁烟火和使用手机。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0011",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "设计一份实验室使用氢气的安全须知，说明每条的化学依据。",
+    "answer": "验纯后再点燃（防爆炸）、保持通风（降低浓度）、远离明火（防爆）、少量制取",
+    "scaffold_hints": [
+      "L1 结合氢气可燃性与爆炸极限。",
+      "L2 围绕防爆。",
+      "L3 须知：①点燃前必须验纯——不纯氢气（混有空气）点燃可能爆炸；②保持通风——降低泄漏氢气浓度，避免达到爆炸极限；③远离明火和热源——氢气着火点低、极易燃烧；④少量制取、随用随制——减少存量降低风险。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0012",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列关于爆炸说法正确的是（　）\nA. 爆炸都是化学变化　B. 爆炸与燃烧无关　C. 可燃性气体在爆炸极限内遇明火可能爆炸　D. 任何情况下混合气体都会爆炸",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 辨析爆炸概念。",
+      "L2 爆炸极限是关键。",
+      "L3 可燃性气体只有在爆炸极限范围内遇明火才可能爆炸；爆炸有物理和化学之分，并非都与燃烧有关。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

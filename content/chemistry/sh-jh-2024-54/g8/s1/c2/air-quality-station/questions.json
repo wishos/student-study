@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8a-c2-0013",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "微型空气质量检测站中，用于采集PM2.5数据的部件是____________。",
+    "answer": "传感器",
+    "scaffold_hints": [
+      "L1 回忆检测站组成。",
+      "L2 传感器负责采集数据。",
+      "L3 传感器把空气中的颗粒物等信息转化为电信号，是检测站的数据采集部件。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c2-0014",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列指标中，通常不属于空气质量评价污染物的是（　）\nA. PM2.5　B. 二氧化硫　C. 二氧化碳　D. 氮氧化物",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 区分常规污染物。",
+      "L2 CO₂一般不列入常规空气污染物。",
+      "L3 常规空气污染物包括PM2.5、SO₂、NOₓ、CO、O₃等；CO₂是温室气体，一般不作为常规空气污染物指标。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c2-0015",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么检测站的传感器需要定期校准？",
+    "answer": "传感器会产生漂移和误差，校准可保证读数准确可靠",
+    "scaffold_hints": [
+      "L1 从测量误差角度思考。",
+      "L2 校准减小系统误差。",
+      "L3 传感器长期使用会出现零点漂移和灵敏度变化，导致读数偏差；定期用标准气体校准可减小系统误差，保证数据准确可比。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c2-0016",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "设计用微型检测站比较教室课间与上课时CO₂浓度变化的方案，并说明可能的结论。",
+    "answer": "固定测点、定时记录、多次取平均；上课时CO₂较高说明通风不足",
+    "scaffold_hints": [
+      "L1 考虑控制变量与数据采集。",
+      "L2 比较不同时段CO₂反映通风状况。",
+      "L3 方案：在同一测点，分别记录课间与上课多个时刻的CO₂浓度，每时刻多次读数取平均，绘制变化曲线。若上课时CO₂持续升高，说明教室内通风不足，需开窗换气。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c2-0017",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "AQI数值从50上升到150，说明空气质量（　）\nA. 变好　B. 变差　C. 不变　D. 无法判断",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 理解AQI含义。",
+      "L2 AQI越大污染越重。",
+      "L3 AQI数值越大表示空气污染越严重、空气质量越差。由50升到150，空气质量变差。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c2-0018",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "空气中导致酸雨的主要污染物是二氧化硫和____________。",
+    "answer": "氮氧化物（NOₓ）",
+    "scaffold_hints": [
+      "L1 回忆酸雨成因。",
+      "L2 硫和氮的氧化物导致酸雨。",
+      "L3 二氧化硫和氮氧化物排放到空气中，经氧化与水反应形成硫酸、硝酸，是酸雨的主要成因。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

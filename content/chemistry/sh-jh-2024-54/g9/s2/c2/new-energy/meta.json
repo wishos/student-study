@@ -1,0 +1,22 @@
+{
+  "id": "chemistry-sh2024-g9b-c2-kp01",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 2,
+  "chapter": "专题10 化学与人类社会进步",
+  "title": "化学引领新能源的开发",
+  "prerequisites": [
+    "chemistry-sh2024-g9a-c1-kp04"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "新能源",
+    "氢能",
+    "太阳能",
+    "电池",
+    "化学与能源"
+  ],
+  "source": "沪教版（上海五四制·2024）九下 专题10 课题1 化学引领新能源的开发"
+}

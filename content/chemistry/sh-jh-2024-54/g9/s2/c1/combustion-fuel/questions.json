@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g9b-c1-0001",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "燃烧的三个条件不包括（　）\nA. 可燃物　B. 与氧气接触　C. 温度达着火点　D. 有光照",
+    "answer": "D",
+    "scaffold_hints": [
+      "L1 回忆燃烧三条件。",
+      "L2 光照不是燃烧条件。",
+      "L3 燃烧三条件是可燃物、与氧气接触、温度达到着火点，光照不是必要条件。选D。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0002",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "灭火的原理是破坏燃烧条件：清除可燃物、隔绝________、降温到________以下。",
+    "answer": "氧气（空气）；着火点",
+    "scaffold_hints": [
+      "L1 回忆灭火原理。",
+      "L2 对应三个燃烧条件。",
+      "L3 灭火原理是破坏燃烧条件之一：清除可燃物、隔绝氧气（空气）、降温到着火点以下。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0003",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "用锅盖盖灭油锅着火，主要利用的灭火原理是（　）\nA. 降温到着火点以下　B. 隔绝氧气　C. 清除可燃物　D. 降低着火点",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 分析锅盖的作用。",
+      "L2 锅盖隔绝空气。",
+      "L3 盖上锅盖使油与空气（氧气）隔绝，因缺氧而熄灭，属于隔绝氧气的灭火原理。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0004",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么煤块粉碎后燃烧更旺、更充分？",
+    "answer": "粉碎后与氧气接触面积增大，燃烧更充分，放热更多",
+    "scaffold_hints": [
+      "L1 从接触面积分析。",
+      "L2 增大接触面积促进燃烧。",
+      "L3 煤块粉碎后表面积增大，与氧气的接触面积增大，氧气供应更充分，燃烧更快更完全，放热更多、污染更少。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0005",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "请分析「釜底抽薪」和「杯水车薪」分别体现的燃烧与灭火原理。",
+    "answer": "釜底抽薪是清除可燃物灭火；杯水车薪是水量太少不足以降温到着火点以下，无法灭火",
+    "scaffold_hints": [
+      "L1 用燃烧条件解释成语。",
+      "L2 一个清除可燃物、一个降温不足。",
+      "L3 「釜底抽薪」抽走柴火即清除可燃物，使燃烧停止；「杯水车薪」水太少，吸收的热量不足以把大量柴火降温到着火点以下，故不能灭火。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0006",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列燃料中，燃烧产物最清洁（只生成水）的是（　）\nA. 煤　B. 石油　C. 天然气　D. 氢气",
+    "answer": "D",
+    "scaffold_hints": [
+      "L1 比较燃烧产物。",
+      "L2 氢气燃烧只生成水。",
+      "L3 氢气燃烧只生成水，无CO₂和污染物，是最清洁的燃料；煤、石油、天然气燃烧都会产生CO₂等。选D。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

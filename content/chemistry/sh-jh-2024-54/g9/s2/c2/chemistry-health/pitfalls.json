@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g9b-c2-003",
+    "kp_id": "chemistry-sh2024-g9b-c2-kp02",
+    "wrong_pattern": "认为含食品添加剂的食品都有害",
+    "root_cause": "忽略合法限量的安全性",
+    "fix_strategy": "按标准限量使用的添加剂是安全的，超标或非法添加才有害",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9b-c2-0008"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g9b-c2-004",
+    "kp_id": "chemistry-sh2024-g9b-c2-kp02",
+    "wrong_pattern": "认为「天然」一定比「合成」安全",
+    "root_cause": "以来源判断安全性不科学",
+    "fix_strategy": "安全性取决于物质本身和剂量，与天然或合成无必然关系",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9b-c2-0010"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "id": "chemistry-sh2024-g9b-c1-kp02",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 2,
+  "chapter": "专题9 化学反应的调控",
+  "title": "调控燃烧的方法",
+  "prerequisites": [
+    "chemistry-sh2024-g9b-c1-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "促进燃烧",
+    "爆炸",
+    "防爆",
+    "燃烧调控"
+  ],
+  "source": "沪教版（上海五四制·2024）九下 专题9 课题2 调控燃烧的方法"
+}

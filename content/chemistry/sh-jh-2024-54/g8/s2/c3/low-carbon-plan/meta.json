@@ -1,0 +1,22 @@
+{
+  "id": "chemistry-sh2024-g8b-c3-kp03",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "专题6 化学变化及其表示",
+  "title": "低碳行动方案设计",
+  "prerequisites": [
+    "chemistry-sh2024-g8b-c3-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "综合",
+  "tags": [
+    "低碳",
+    "碳中和",
+    "二氧化碳",
+    "跨学科实践",
+    "社会责任"
+  ],
+  "source": "沪教版（上海五四制·2024）八下 专题6 跨学科实践 基于碳中和理念设计低碳行动方案"
+}

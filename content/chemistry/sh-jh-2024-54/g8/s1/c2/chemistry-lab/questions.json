@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8a-c2-0001",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "取用块状固体药品应使用（　）\nA. 药匙　B. 镊子　C. 胶头滴管　D. 量筒",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 回忆固体取用工具。",
+      "L2 块状用镊子，粉末用药匙。",
+      "L3 块状固体用镊子夹取，粉末状用药匙或纸槽。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c2-0002",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "倾倒液体药品时，瓶塞应____放在桌面上，标签应朝向________。",
+    "answer": "倒；手心",
+    "scaffold_hints": [
+      "L1 回忆倾倒操作要领。",
+      "L2 防止污染试剂与腐蚀标签。",
+      "L3 瓶塞倒放防止沾污后污染试剂，标签朝手心防止残液流下腐蚀标签。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c2-0003",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "用量筒量取液体，仰视读数为20 mL，则实际体积（　）\nA. 等于20 mL　B. 大于20 mL　C. 小于20 mL　D. 无法判断",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 分析仰视对读数的影响。",
+      "L2 仰视时视线偏低，读数偏小。",
+      "L3 仰视时视线低于凹液面，读数偏小，故实际体积大于读数20 mL。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c2-0004",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么熄灭酒精灯时要用灯帽盖灭，而不能用嘴吹？",
+    "answer": "用嘴吹可能引燃灯内酒精蒸气，造成危险；灯帽盖灭可隔绝空气安全熄灭",
+    "scaffold_hints": [
+      "L1 考虑酒精蒸气与灭火原理。",
+      "L2 隔绝空气（氧气）灭火。",
+      "L3 用嘴吹可能把火焰压入灯内引燃酒精蒸气，且不易熄灭；用灯帽盖灭是隔绝空气（氧气）灭火，安全有效。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c2-0005",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "做「给试管中液体加热」实验时，请列出至少三条安全操作要点。",
+    "answer": "先预热、管口不对人、液体不超过试管容积1/3、用外焰加热",
+    "scaffold_hints": [
+      "L1 从加热安全角度列举。",
+      "L2 防止暴沸与伤人。",
+      "L3 要点：液体体积不超过试管容积的1/3；先来回预热再集中加热；试管口不对着自己或他人；用酒精灯外焰加热；试管与桌面约45°。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c2-0006",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列实验操作正确的是（　）\nA. 用手直接拿药品　B. 闻气体时把鼻子凑到瓶口　C. 熄灭酒精灯用灯帽盖灭　D. 把水倒入浓硫酸中稀释",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 逐项判断安全性。",
+      "L2 记住基本安全规范。",
+      "L3 A、B、D均违反安全规范（药品不能手拿、闻气体要扇闻、稀释浓硫酸应酸入水）；C正确。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

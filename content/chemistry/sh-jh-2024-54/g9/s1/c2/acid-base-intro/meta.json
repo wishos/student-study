@@ -1,0 +1,23 @@
+{
+  "id": "chemistry-sh2024-g9a-c2-kp01",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "chapter": "专题8 酸、碱、盐",
+  "title": "初识酸和碱",
+  "prerequisites": [
+    "chemistry-sh2024-g8b-c1-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "酸",
+    "碱",
+    "酸碱指示剂",
+    "pH",
+    "石蕊",
+    "酚酞"
+  ],
+  "source": "沪教版（上海五四制·2024）九上 专题8 课题1 初识酸和碱"
+}

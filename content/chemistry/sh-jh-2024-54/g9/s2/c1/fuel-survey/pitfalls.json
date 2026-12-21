@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g9b-c1-007",
+    "kp_id": "chemistry-sh2024-g9b-c1-kp04",
+    "wrong_pattern": "认为天然气泄漏时开窗通风可以开关电器",
+    "root_cause": "开关电器可能产生电火花引发爆炸",
+    "fix_strategy": "泄漏时应开窗通风、关闭阀门，严禁开关电器和使用明火",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9b-c1-0021"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g9b-c1-008",
+    "kp_id": "chemistry-sh2024-g9b-c1-kp04",
+    "wrong_pattern": "认为燃料燃烧产生火焰大小与是否充分燃烧无关",
+    "root_cause": "火焰与供氧有关",
+    "fix_strategy": "供氧不足时不充分燃烧，产生CO和黑烟、热值降低",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9b-c1-0020"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "id": "chemistry-sh2024-g8a-c1-kp03",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 1,
+  "chapter": "专题1 化学使生活更美好",
+  "title": "生活垃圾的分类与回收利用",
+  "prerequisites": [
+    "chemistry-sh2024-g8a-c1-kp01"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "应用",
+  "tags": [
+    "垃圾分类",
+    "可回收物",
+    "资源回收",
+    "化学与生活"
+  ],
+  "source": "沪教版（上海五四制·2024）八上 专题1 跨学科实践 生活垃圾的分类与回收利用"
+}

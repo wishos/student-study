@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8b-c3-0013",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c3-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列做法不利于低碳的是（　）\nA. 乘坐公共交通　B. 随手关灯　C. 大量使用一次性餐具　D. 垃圾分类回收",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找增加碳排放的一项。",
+      "L2 一次性用品增加生产与处理能耗。",
+      "L3 大量使用一次性餐具增加生产、运输和处理能耗与碳排放，不利于低碳；其余均为低碳做法。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c3-0014",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "碳中和是指通过减排和________等方式，使排放的二氧化碳与吸收的相抵消，实现净零排放。",
+    "answer": "吸收（如植树造林、碳捕集）",
+    "scaffold_hints": [
+      "L1 理解碳中和含义。",
+      "L2 减排+吸收。",
+      "L3 碳中和需要一手减排、一手增加吸收（植树造林、碳捕集利用等），使净排放为零。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c3-0015",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c3-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "化学在实现碳中和中的作用不包括（　）\nA. 开发氢能等新能源　B. 研究二氧化碳捕集利用　C. 提高燃烧效率减少排放　D. 无限制开采化石燃料",
+    "answer": "D",
+    "scaffold_hints": [
+      "L1 找与碳中和相悖的一项。",
+      "L2 化石燃料大量燃烧增加CO₂。",
+      "L3 无限制开采和使用化石燃料会增加CO₂排放，与碳中和背道而驰；开发新能源、碳捕集、提高效率都是化学的贡献。选D。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c3-0016",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c3-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么植树造林有助于实现碳中和？",
+    "answer": "植物光合作用吸收二氧化碳并将其固定在有机物中，增加碳汇，抵消部分排放",
+    "scaffold_hints": [
+      "L1 联系光合作用与碳吸收。",
+      "L2 植物吸收CO₂。",
+      "L3 绿色植物通过光合作用吸收大气中的二氧化碳，合成有机物并释放氧气，把碳固定在植物体内和土壤中，形成碳汇，从而抵消部分CO₂排放。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c3-0017",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c3-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "为学校设计一份「低碳校园」行动方案，要求包含三项具体措施并说明每项的化学或环境依据。",
+    "answer": "节约用电（减少化石能源消耗）、绿色出行（减少燃油排放）、垃圾分类回收（资源化减少处理能耗）",
+    "scaffold_hints": [
+      "L1 从措施到依据。",
+      "L2 每项都要有科学理由。",
+      "L3 措施示例：①随手关灯、使用节能灯——减少电能消耗，间接减少火电燃煤的CO₂排放；②鼓励公交骑行——减少燃油车尾气CO₂与污染物；③垃圾分类回收——纸、金属等资源化利用，减少原生材料生产能耗与排放。可再加植树增加碳汇。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c3-0018",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "大气中二氧化碳含量增加会引起________效应增强，导致全球气候变暖。",
+    "answer": "温室",
+    "scaffold_hints": [
+      "L1 回忆CO₂的环境影响。",
+      "L2 CO₂是主要温室气体。",
+      "L3 二氧化碳能吸收地面辐射的红外线，含量增加会使温室效应增强，引起全球变暖。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

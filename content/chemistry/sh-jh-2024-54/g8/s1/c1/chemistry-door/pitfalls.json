@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8a-c1-001",
+    "kp_id": "chemistry-sh2024-g8a-c1-kp01",
+    "wrong_pattern": "看到发光放热就判定为化学变化",
+    "root_cause": "把现象当成本质判据，灯泡通电发光放热却是物理变化",
+    "fix_strategy": "先问「有没有新物质生成」，现象只作参考",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c1-0003"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8a-c1-002",
+    "kp_id": "chemistry-sh2024-g8a-c1-kp01",
+    "wrong_pattern": "把「酒精易燃」说成化学变化",
+    "root_cause": "混淆性质（能力）与变化（过程）",
+    "fix_strategy": "带「能、易、会」是性质，描述正在发生才是变化",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c1-0004"
+    ]
+  }
+]

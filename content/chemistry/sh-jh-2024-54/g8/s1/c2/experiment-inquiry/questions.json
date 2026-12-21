@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8a-c2-0007",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "科学探究的第一步通常是（　）\nA. 得出结论　B. 提出问题　C. 做实验　D. 查阅资料",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 回忆探究流程。",
+      "L2 探究始于问题。",
+      "L3 科学探究一般从提出问题开始，进而猜想、设计实验、验证。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c2-0008",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "对照实验中，除了要研究的变量外，其他条件都应____________。",
+    "answer": "相同（保持一致）",
+    "scaffold_hints": [
+      "L1 理解单一变量原则。",
+      "L2 控制变量才能归因。",
+      "L3 对照实验要遵循单一变量原则：只改变所研究的变量，其余条件相同，才能确定结果与变量的关系。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c2-0009",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "「把燃着的木条伸入集气瓶，木条熄灭」这句话描述的是（　）\nA. 现象　B. 结论　C. 假设　D. 问题",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 区分现象与结论。",
+      "L2 现象是观察到的。",
+      "L3 这是观察到的客观现象；若据此说「瓶中是二氧化碳」才是结论（且不严谨）。选A。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c2-0010",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "探究「温度是否影响蔗糖溶解快慢」时，应如何设计对照实验？",
+    "answer": "两组除温度不同外，水量、蔗糖质量与颗粒大小、搅拌等均相同",
+    "scaffold_hints": [
+      "L1 运用单一变量原则。",
+      "L2 只改变温度。",
+      "L3 设置两组：一组用热水、一组用冷水，其余条件（水量、蔗糖质量与颗粒大小、是否搅拌）完全相同，比较溶解快慢，即可归因于温度。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c2-0011",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "蜡烛燃烧后质量似乎变少了，有同学据此认为质量不守恒。请设计一个探究方案检验这一看法。",
+    "answer": "在密闭容器中燃烧并称量前后总质量，验证质量守恒",
+    "scaffold_hints": [
+      "L1 想到气体逸散的影响。",
+      "L2 在密闭体系中称量。",
+      "L3 猜想质量守恒、敞开体系中产物气体逸散导致「变少」。方案：在密闭容器中燃烧蜡烛，称量反应前后总质量，若相等则支持质量守恒，从而纠正错误看法。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c2-0012",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 4,
+    "stem": "关于实验结论，下列说法正确的是（　）\nA. 一次实验即可得出普遍结论　B. 结论必须与猜想一致　C. 结论应基于证据，可被重复验证　D. 现象与结论是一回事",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 理解结论的科学性。",
+      "L2 结论要基于证据且可重复。",
+      "L3 科学结论应基于证据、可重复验证；一次实验不足以概括普遍规律，结论也不必与猜想一致，现象与结论不同。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

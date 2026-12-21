@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8a-c2-003",
+    "kp_id": "chemistry-sh2024-g8a-c2-kp02",
+    "wrong_pattern": "把结论当成现象描述",
+    "root_cause": "混淆观察与分析",
+    "fix_strategy": "如实描述看到的现象（如「石灰水变浑浊」），结论另行分析",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c2-0009"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8a-c2-004",
+    "kp_id": "chemistry-sh2024-g8a-c2-kp02",
+    "wrong_pattern": "设计对照实验时同时改变多个条件",
+    "root_cause": "未控制单一变量",
+    "fix_strategy": "对照实验只能改变一个变量，其余保持相同",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c2-0010"
+    ]
+  }
+]

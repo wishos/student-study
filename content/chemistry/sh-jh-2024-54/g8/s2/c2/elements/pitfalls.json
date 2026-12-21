@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8b-c2-003",
+    "kp_id": "chemistry-sh2024-g8b-c2-kp02",
+    "wrong_pattern": "说「一个氧元素」",
+    "root_cause": "元素是宏观概念只论种类",
+    "fix_strategy": "元素只讲种类，不能带个数；说「氧元素」或「一个氧原子」",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c2-0007"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8b-c2-004",
+    "kp_id": "chemistry-sh2024-g8b-c2-kp02",
+    "wrong_pattern": "把元素符号大小写写错",
+    "root_cause": "未掌握一大二小规则",
+    "fix_strategy": "一个字母大写、两个字母首大次小，如Na、Cl",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c2-0008"
+    ]
+  }
+]

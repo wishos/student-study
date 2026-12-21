@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8b-c1-0007",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列净水方法中，净化程度最高的是（　）\nA. 静置沉淀　B. 过滤　C. 吸附　D. 蒸馏",
+    "answer": "D",
+    "scaffold_hints": [
+      "L1 比较各方法除杂能力。",
+      "L2 蒸馏可得纯净水。",
+      "L3 蒸馏能除去可溶性和不溶性杂质，得到蒸馏水（纯净物），净化程度最高。选D。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0008",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "过滤操作能除去水中的____________杂质，但不能除去可溶性杂质。",
+    "answer": "不溶性（固体）",
+    "scaffold_hints": [
+      "L1 理解过滤原理。",
+      "L2 过滤分离固体与液体。",
+      "L3 过滤是分离不溶性固体与液体的方法，只能除去不溶性杂质，可溶性杂质仍留在水中。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0009",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "活性炭在净水中的作用是（　）\nA. 杀菌消毒　B. 吸附色素和异味　C. 除去所有杂质　D. 增加硬度",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 回忆活性炭性质。",
+      "L2 活性炭有吸附性。",
+      "L3 活性炭疏松多孔、有吸附性，能吸附水中的色素和异味，但不能杀菌或除去所有杂质。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0010",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "过滤操作要求「一贴二低三靠」，请说明其中「二低」的内容及原因。",
+    "answer": "滤纸边缘低于漏斗边缘、液面低于滤纸边缘；防止液体从滤纸与漏斗间流下未经过滤",
+    "scaffold_hints": [
+      "L1 回忆过滤操作要点。",
+      "L2 防止液体绕过滤纸。",
+      "L3 二低：滤纸边缘低于漏斗边缘、液面低于滤纸边缘。目的是防止液体从滤纸与漏斗壁之间流下，未经过滤直接混入滤液，使过滤失败。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0011",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "某同学取浑浊河水，请设计一套净化流程得到较洁净的水，并指出各步骤作用。",
+    "answer": "静置沉淀→加明矾吸附沉淀→过滤→活性炭吸附→消毒（必要时蒸馏）",
+    "scaffold_hints": [
+      "L1 按净化程度递进设计。",
+      "L2 先除大颗粒再除小颗粒与异味。",
+      "L3 流程：静置沉淀（除大颗粒）→加明矾（使悬浮物絮凝沉降）→过滤（除不溶杂质）→活性炭吸附（除色素异味）→消毒杀菌；若需纯净水再蒸馏。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0012",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列变化中，属于化学变化的是（　）\nA. 水蒸发　B. 过滤泥沙　C. 活性炭吸附异味　D. 用氯气消毒杀菌",
+    "answer": "D",
+    "scaffold_hints": [
+      "L1 找有新物质生成的一项。",
+      "L2 消毒杀菌发生化学反应。",
+      "L3 氯气消毒是与微生物发生化学反应将其杀死，有新物质生成，属化学变化；蒸发、过滤、吸附均为物理变化。选D。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

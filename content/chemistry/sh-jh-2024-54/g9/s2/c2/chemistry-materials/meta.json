@@ -1,0 +1,22 @@
+{
+  "id": "chemistry-sh2024-g9b-c2-kp03",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 2,
+  "chapter": "专题10 化学与人类社会进步",
+  "title": "化学为人类提供丰富的材料",
+  "prerequisites": [
+    "chemistry-sh2024-g9b-c2-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "金属材料",
+    "有机合成材料",
+    "复合材料",
+    "塑料",
+    "材料分类"
+  ],
+  "source": "沪教版（上海五四制·2024）九下 专题10 课题3 化学为人类提供丰富的材料"
+}

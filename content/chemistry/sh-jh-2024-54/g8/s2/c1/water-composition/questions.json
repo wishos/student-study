@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8b-c1-0013",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "电解水时负极产生氢气、正极产生氧气，体积比约为________（H₂:O₂）。",
+    "answer": "2:1",
+    "scaffold_hints": [
+      "L1 回忆电解水体积比。",
+      "L2 氢二氧一。",
+      "L3 电解水负极氢气与正极氧气的体积比约为2:1。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0014",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "水属于（　）\nA. 单质　B. 化合物　C. 混合物　D. 金属",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 按组成元素种类判断。",
+      "L2 由两种元素组成的纯净物是化合物。",
+      "L3 水由氢、氧两种元素组成，是纯净物中的化合物；单质只含一种元素。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0015",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "电解水实验能说明水是由氢、氧元素组成的，其理论依据是（　）\nA. 质量守恒定律　B. 化学反应前后元素种类不变　C. 能量守恒　D. 水的密度特性",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 找推断的理论依据。",
+      "L2 元素种类在反应前后不变。",
+      "L3 化学反应前后元素种类不变，产物氢气、氧气分别含氢、氧元素，故反应物水必含氢、氧元素。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0016",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "电解水生成氢气和氧气的体积比约为2:1，结合氢、氧气体的密度，如何推出水中氢、氧原子个数比约为2:1？",
+    "answer": "由体积比换算物质的量之比，结合分子构成推得原子个数比2:1",
+    "scaffold_hints": [
+      "L1 从体积比到原子个数比。",
+      "L2 同温同压气体体积比等于分子数之比。",
+      "L3 同温同压下气体体积比等于分子数（物质的量）之比，H₂:O₂=2:1；每个H₂分子含2个H原子、每个O₂分子含2个O原子，故H、O原子个数比=(2×2):(1×2)=2:1，水的化学式为H₂O。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0017",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "氢气在空气中燃烧只生成水，被认为是清洁能源。请从水的组成角度解释，并说明推广氢能需解决的问题。",
+    "answer": "氢气燃烧生成水无污染；需解决制氢能耗、储存运输安全与成本问题",
+    "scaffold_hints": [
+      "L1 联系燃烧产物与元素组成。",
+      "L2 产物只有水，清洁。",
+      "L3 氢气由氢元素组成，燃烧与氧气化合只生成水，不产生CO₂或污染物，故清洁。推广需解决：低成本制取（电解耗能）、安全储运（易燃易爆）、储存材料等问题。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0018",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "由一种元素组成的纯净物叫________，由两种或两种以上元素组成的纯净物叫________。",
+    "answer": "单质；化合物",
+    "scaffold_hints": [
+      "L1 回忆物质分类。",
+      "L2 按元素种类数分类。",
+      "L3 由一种元素组成的纯净物是单质（如O₂、H₂），由多种元素组成的纯净物是化合物（如H₂O）。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

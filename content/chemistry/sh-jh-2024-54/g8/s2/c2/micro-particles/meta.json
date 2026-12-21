@@ -1,0 +1,19 @@
+{
+  "id": "chemistry-sh2024-g8b-c2-kp01",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "专题5 物质的微观构成",
+  "title": "构成物质的微观粒子",
+  "prerequisites": [],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "分子",
+    "原子",
+    "离子",
+    "微粒性质"
+  ],
+  "source": "沪教版（上海五四制·2024）八下 专题5 课题1 构成物质的微观粒子"
+}

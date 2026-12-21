@@ -24,6 +24,14 @@ const PHYSICS_SEMESTERS: SemesterItem[] = [
   { grade: 8, semester: 2, label: "八下" },
 ];
 
+/** 化学：沪教版（上海五四制）2024，化学自八年级起独立分科 */
+const CHEMISTRY_SEMESTERS: SemesterItem[] = [
+  { grade: 8, semester: 1, label: "八上" },
+  { grade: 8, semester: 2, label: "八下" },
+  { grade: 9, semester: 1, label: "九上" },
+  { grade: 9, semester: 2, label: "九下" },
+];
+
 /** 学科注册：名称、学期表、教材口径说明 */
 export const SUBJECTS: Record<
   string,
@@ -34,6 +42,11 @@ export const SUBJECTS: Record<
     label: "物理",
     semesters: PHYSICS_SEMESTERS,
     editionNote: "物理 · 沪科版五四制 2024",
+  },
+  chemistry: {
+    label: "化学",
+    semesters: CHEMISTRY_SEMESTERS,
+    editionNote: "化学 · 沪教版五四制 2024",
   },
 };
 

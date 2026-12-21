@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8b-c2-0007",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "元素之间最本质的区别是（　）\nA. 中子数不同　B. 质子数不同　C. 电子数不同　D. 相对原子质量不同",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 回忆元素定义。",
+      "L2 质子数决定元素种类。",
+      "L3 元素是具有相同质子数（核电荷数）的一类原子的总称，故质子数是本质区别。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0008",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "元素符号书写遵循「一大二小」：钠写作____，氯写作____，碳写作____。",
+    "answer": "Na；Cl；C",
+    "scaffold_hints": [
+      "L1 回忆常见元素符号。",
+      "L2 两字母首大次小。",
+      "L3 钠Na、氯Cl为两个字母（首大次小），碳C为单个大写字母。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0009",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列物质中，由同种元素组成的是（　）\nA. 水　B. 二氧化碳　C. 氧气　D. 食盐",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找只含一种元素的物质。",
+      "L2 单质由同种元素组成。",
+      "L3 氧气只由氧元素组成，是单质；水、二氧化碳、食盐都含两种元素，是化合物。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0010",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "「水是由氢元素和氧元素组成的」与「水分子由氢原子和氧原子构成」两种说法有何区别？",
+    "answer": "前者从宏观元素角度描述组成，后者从微观粒子角度描述构成",
+    "scaffold_hints": [
+      "L1 区分宏观与微观表述。",
+      "L2 元素论组成、原子论构成。",
+      "L3 元素是宏观概念，描述物质「由什么元素组成」；原子是微观粒子，描述分子「由什么原子构成」。两种说法角度不同但相互对应。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0011",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "查阅元素周期表，找出原子序数为6、8、11的元素名称与符号，并判断其中哪些是金属元素。",
+    "answer": "6碳C、8氧O、11钠Na；钠是金属元素",
+    "scaffold_hints": [
+      "L1 运用周期表获取信息。",
+      "L2 根据元素名称偏旁判断类别。",
+      "L3 原子序数6是碳（C）、8是氧（O）、11是钠（Na）。钠带「钅」旁是金属元素，碳、氧为非金属元素。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0012",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "在元素周期表中，元素是按什么顺序排列的（　）\nA. 相对原子质量　B. 原子序数（核电荷数）　C. 发现时间　D. 名称笔画",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 回忆周期表编排原则。",
+      "L2 按原子序数递增排列。",
+      "L3 元素周期表按原子序数（即核电荷数、质子数）递增的顺序排列。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

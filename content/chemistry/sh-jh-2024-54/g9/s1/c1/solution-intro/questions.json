@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g9a-c1-0001",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列物质中，属于溶液的是（　）\nA. 泥水　B. 蒸馏水　C. 生理盐水　D. 油水混合物",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找均一稳定的混合物。",
+      "L2 溶液是均一稳定的混合物。",
+      "L3 生理盐水是氯化钠溶于水形成的均一稳定混合物，属溶液；蒸馏水是纯净物，泥水、油水不稳定。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0002",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "溶液的基本特征是________性和________性。",
+    "answer": "均一；稳定",
+    "scaffold_hints": [
+      "L1 回忆溶液特征。",
+      "L2 均一稳定。",
+      "L3 溶液具有均一性（各部分性质相同）和稳定性（条件不变不分层）。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0003",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "在碘酒溶液中，溶质和溶剂分别是（　）\nA. 碘、酒精　B. 酒精、碘　C. 碘、水　D. 酒精、水",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 判断被溶解的物质。",
+      "L2 碘被溶解、酒精起溶解作用。",
+      "L3 碘酒是碘溶解在酒精中形成的，碘是溶质、酒精是溶剂。选A。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0004",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么说溶液是混合物而不是纯净物？",
+    "answer": "因为溶液由溶质和溶剂两种或多种物质组成，各成分保持各自性质",
+    "scaffold_hints": [
+      "L1 从组成物质种类分析。",
+      "L2 混合物由多种物质组成。",
+      "L3 溶液由溶质和溶剂等多种物质组成，各成分保持各自的性质，没有固定的组成（浓度可变），因此是混合物而非纯净物。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0005",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "设计实验判断一杯未知液体是否为溶液，写出方法、现象与结论。",
+    "answer": "静置观察是否分层、取样滴在玻璃片上蒸发看是否有残留、观察是否均一",
+    "scaffold_hints": [
+      "L1 从均一性稳定性入手。",
+      "L2 静置+蒸发+均一性判断。",
+      "L3 方法：①静置一段时间，若不分层说明稳定；②取样滴在玻璃片上加热蒸发，若有固体残留说明溶有溶质；③观察各部分是否均一。若均一、稳定且含溶质，则为溶液。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0006",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列关于溶液说法正确的是（　）\nA. 溶液都是无色的　B. 溶液中只能有一种溶质　C. 溶液是均一稳定的混合物　D. 溶液静置后会分层",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 逐项判断溶液性质。",
+      "L2 均一稳定混合物是本质。",
+      "L3 溶液可有色、可含多种溶质、静置不分层；均一稳定的混合物是其本质特征。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

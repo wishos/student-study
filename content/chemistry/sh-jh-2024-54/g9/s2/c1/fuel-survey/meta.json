@@ -1,0 +1,23 @@
+{
+  "id": "chemistry-sh2024-g9b-c1-kp04",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 2,
+  "chapter": "专题9 化学反应的调控",
+  "title": "家用燃料的变迁与合理使用",
+  "prerequisites": [
+    "chemistry-sh2024-g9b-c1-kp01",
+    "chemistry-sh2024-g9b-c1-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "综合",
+  "tags": [
+    "燃料变迁",
+    "燃料选择",
+    "能源",
+    "跨学科实践",
+    "安全"
+  ],
+  "source": "沪教版（上海五四制·2024）九下 专题9 跨学科实践 调查家用燃料的变迁与合理使用"
+}

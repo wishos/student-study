@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g9a-c1-0019",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "海水晒盐利用的结晶方法是（　）\nA. 降温结晶　B. 蒸发结晶　C. 升华　D. 凝固",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 结合食盐溶解度特点。",
+      "L2 食盐溶解度受温度影响小。",
+      "L3 食盐溶解度受温度影响不大，海水晒盐靠蒸发水分使食盐析出，属蒸发结晶。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0020",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "提纯溶解度受温度影响较大的物质（如硝酸钾），宜采用____________的方法结晶。",
+    "answer": "降温结晶（冷却热饱和溶液）",
+    "scaffold_hints": [
+      "L1 回忆结晶方法选择。",
+      "L2 变化大用降温结晶。",
+      "L3 硝酸钾溶解度随温度升高显著增大，适合用冷却热饱和溶液（降温结晶）的方法获得晶体。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0021",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "海水淡化可采用的方法中，利用水沸点与盐不同进行分离的是（　）\nA. 过滤　B. 蒸馏法　C. 静置　D. 加明矾",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 找利用沸点差的方法。",
+      "L2 蒸馏利用沸点不同。",
+      "L3 蒸馏法把海水加热汽化再冷凝得到淡水，利用水与盐沸点不同；过滤、静置、加明矾都不能除去可溶性盐。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0022",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么从海水中提取食盐用蒸发结晶而不是降温结晶？",
+    "answer": "因为氯化钠的溶解度受温度变化影响很小，降温难以析出大量晶体，蒸发水分更有效",
+    "scaffold_hints": [
+      "L1 联系溶解度曲线特点。",
+      "L2 食盐溶解度随温度变化小。",
+      "L3 氯化钠溶解度随温度变化很小，降温时析出量很少；而蒸发水分可不断使溶液过饱和而析出晶体，故海水晒盐采用蒸发结晶。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0023",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "设计从粗盐中提纯食盐的实验流程，说明每步目的。",
+    "answer": "溶解→过滤（除泥沙）→蒸发结晶（除水得盐），必要时再除可溶性杂质",
+    "scaffold_hints": [
+      "L1 结合过滤与结晶操作。",
+      "L2 先除不溶杂质再结晶。",
+      "L3 流程：①溶解粗盐（使NaCl溶于水）；②过滤（除去泥沙等不溶性杂质）；③蒸发结晶（蒸发水分析出食盐晶体）。若要除去可溶性杂质（如Ca²⁺、Mg²⁺）还需加相应试剂沉淀后过滤。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0024",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列关于海水综合利用的说法错误的是（　）\nA. 海水晒盐得到粗盐　B. 海水可淡化获取淡水　C. 海水中不能提取有用元素　D. 海水可提取镁、溴等",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找错误的说法。",
+      "L2 海水中含多种可提取元素。",
+      "L3 海水中含有丰富的镁、溴、氯化钠等资源，可综合利用，故C说法错误。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g9a-c1-0013",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "溶质质量分数 = ________质量 ÷ 溶液质量 × 100%。",
+    "answer": "溶质",
+    "scaffold_hints": [
+      "L1 回忆公式。",
+      "L2 分子是溶质质量。",
+      "L3 溶质质量分数等于溶质质量除以溶液质量再乘100%。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0014",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "把10 g食盐溶于90 g水，所得溶液的溶质质量分数为（　）\nA. 10%　B. 11.1%　C. 90%　D. 无法计算",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 先算溶液总质量。",
+      "L2 溶液质量=溶质+溶剂=100 g。",
+      "L3 溶液质量=10+90=100 g，质量分数=10/100×100%=10%。选A。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0015",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "将100 g质量分数为20%的盐水稀释成10%，需加水（　）\nA. 50 g　B. 100 g　C. 200 g　D. 20 g",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 用溶质质量不变列方程。",
+      "L2 稀释前后溶质都是20 g。",
+      "L3 溶质质量=100×20%=20 g，设稀释后总质量为m：20/m=10%，m=200 g，需加水200-100=100 g。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0016",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "配制50 g质量分数为10%的氯化钠溶液，需要氯化钠和水的质量各是多少？简述配制步骤。",
+    "answer": "氯化钠5 g、水45 g；步骤：计算→称量→量取→溶解→装瓶贴签",
+    "scaffold_hints": [
+      "L1 先算质量再述步骤。",
+      "L2 溶质=50×10%=5 g，溶剂=50-5=45 g。",
+      "L3 氯化钠质量=50×10%=5 g，水的质量=50-5=45 g（约45 mL）。步骤：计算；用天平称5 g氯化钠、量筒量45 mL水；将氯化钠放入烧杯加水搅拌溶解；装入试剂瓶贴标签。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0017",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "实验室有质量分数为30%的浓盐酸，欲配制100 g质量分数为10%的稀盐酸，需浓盐酸和水各多少克？",
+    "answer": "浓盐酸约33.3 g，水约66.7 g",
+    "scaffold_hints": [
+      "L1 用稀释前后溶质守恒。",
+      "L2 溶质质量不变列方程。",
+      "L3 设需浓盐酸m g：m×30%=100×10%=10，m≈33.3 g；需水100-33.3≈66.7 g。即取33.3 g浓盐酸加66.7 g水混匀。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0018",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "配制一定溶质质量分数溶液的实验步骤依次为：计算、称量（量取）、________、装瓶贴签。",
+    "answer": "溶解",
+    "scaffold_hints": [
+      "L1 回忆配制流程。",
+      "L2 称量后在烧杯中溶解。",
+      "L3 配制步骤：计算所需质量、称量溶质和量取溶剂、在烧杯中溶解、装瓶贴标签。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

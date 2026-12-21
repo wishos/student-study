@@ -1,0 +1,23 @@
+{
+  "id": "chemistry-sh2024-g9a-c2-kp03",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "chapter": "专题8 酸、碱、盐",
+  "title": "调节土壤酸碱性与施用营养元素",
+  "prerequisites": [
+    "chemistry-sh2024-g9a-c2-kp01",
+    "chemistry-sh2024-g9a-c2-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "土壤酸碱性",
+    "化肥",
+    "营养元素",
+    "中和",
+    "改良土壤"
+  ],
+  "source": "沪教版（上海五四制·2024）九上 专题8 课题3 调节土壤酸碱性与施用营养元素"
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g9b-c1-0013",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "铁生锈的主要条件是铁与（　）同时接触。\nA. 氧气和水　B. 氮气　C. 二氧化碳　D. 酒精",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 回忆铁生锈条件。",
+      "L2 需要氧气和水。",
+      "L3 铁生锈是铁与氧气、水共同作用的结果，酸和盐会加快锈蚀。选A。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0014",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "防止铁制品生锈的原理是隔绝________和________。",
+    "answer": "氧气；水",
+    "scaffold_hints": [
+      "L1 回忆防锈原理。",
+      "L2 切断生锈条件。",
+      "L3 防锈的实质是破坏生锈条件，即隔绝氧气和水，如刷漆、涂油、电镀等。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0015",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列做法不能防止铁生锈的是（　）\nA. 表面涂油　B. 刷漆　C. 放在潮湿空气中　D. 制成不锈钢",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找加速生锈的做法。",
+      "L2 潮湿空气提供生锈条件。",
+      "L3 涂油、刷漆、制成合金都能防锈；放在潮湿空气中提供了水和氧气，会加速生锈。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0016",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用诗句「铁在潮湿空气中易生锈」说明铁生锈的条件，并解释为什么海边铁制品锈蚀更快。",
+    "answer": "铁生锈需氧气和水；海边空气潮湿且含盐，盐加快电化学腐蚀",
+    "scaffold_hints": [
+      "L1 结合环境与生锈条件。",
+      "L2 盐分加速锈蚀。",
+      "L3 铁生锈需与氧气和水同时接触。海边空气湿度大（水分充足），且含盐分（电解质），盐溶液会加快铁的锈蚀（电化学腐蚀），故海边铁制品锈蚀更快。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0017",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "设计实验探究铁生锈的条件，写出三组对比实验的设计思路。",
+    "answer": "①干燥空气（只有氧气）②煮沸冷却的水+油封（只有水无氧）③潮湿空气（水+氧气）；对比哪组生锈",
+    "scaffold_hints": [
+      "L1 用控制变量设计对照。",
+      "L2 分别隔离水和氧气。",
+      "L3 取三枚洁净铁钉：A放入盛干燥空气（内置干燥剂）的试管（只有氧气）；B放入煮沸后冷却并加油封的水中（只有水、无氧）；C一半浸水暴露在潮湿空气中（水+氧气）。一段时间后只有C生锈，说明铁生锈需要氧气和水同时存在。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0018",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列防锈措施中，属于改变金属内部结构的是（　）\nA. 刷漆　B. 涂油　C. 制成不锈钢　D. 电镀",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 区分覆盖保护与合金化。",
+      "L2 制成合金改变内部结构。",
+      "L3 制成不锈钢是加入铬、镍等制成合金，改变金属内部结构增强抗蚀性；刷漆、涂油、电镀都是在表面覆盖保护层。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

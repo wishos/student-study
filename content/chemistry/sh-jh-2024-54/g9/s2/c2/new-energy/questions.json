@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g9b-c2-0001",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列能源中，属于新能源且燃烧产物只有水的是（　）\nA. 煤　B. 石油　C. 氢气　D. 天然气",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找产物只有水的能源。",
+      "L2 氢气燃烧只生成水。",
+      "L3 氢气燃烧的产物只有水，无污染，是理想的新能源；煤、石油、天然气燃烧都产生CO₂等。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c2-0002",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "氢气作为新能源的优点是燃烧产物只有________、热值高、原料来源广。",
+    "answer": "水",
+    "scaffold_hints": [
+      "L1 回忆氢能优点。",
+      "L2 产物清洁。",
+      "L3 氢气燃烧只生成水，无污染，且热值高、可由水制取，是理想的清洁能源。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c2-0003",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "锂电池在生活中广泛应用，化学在其中的主要贡献是（　）\nA. 提供燃料　B. 研发电极与电解质材料　C. 制造外壳　D. 提供照明",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 从化学角度分析电池。",
+      "L2 电池材料是化学研究的重点。",
+      "L3 锂电池的性能取决于电极材料和电解质的化学组成，化学在研发高能、安全、长寿的电池材料中起核心作用。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c2-0004",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么氢能被称为理想的清洁能源？目前大规模推广面临哪些困难？",
+    "answer": "燃烧只生成水无污染、热值高、可再生；困难是制氢成本高、储运难、安全要求高",
+    "scaffold_hints": [
+      "L1 从优点与挑战两方面回答。",
+      "L2 优点清洁高效，难点成本储运。",
+      "L3 氢能燃烧只生成水、不产生CO₂和污染物，热值高，原料水来源丰富且可再生，故称理想清洁能源。困难：目前廉价制氢（绿氢）成本高，氢气密度小、易燃易爆，储存运输困难且安全要求高，配套基础设施不完善。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c2-0005",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "设计一份「校园绿色能源」倡议，列举两种可利用的新能源及化学在其中的作用。",
+    "answer": "太阳能（光伏材料）、风能/生物质能；化学研发转换与储能材料、制氢储氢",
+    "scaffold_hints": [
+      "L1 联系新能源与化学。",
+      "L2 说明能源与化学贡献。",
+      "L3 倡议：①在教学楼顶安装太阳能光伏板，化学提供高效、低成本的太阳能电池材料（如硅、钙钛矿）；②利用生物质（厨余、落叶）制沼气，化学研究发酵与气体净化。化学还在储能电池、氢能制备中提供关键材料与技术，支撑绿色能源利用。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c2-0006",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列不属于新能源的是（　）\nA. 氢能　B. 太阳能　C. 天然气　D. 风能",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 区分新能源与传统能源。",
+      "L2 天然气是化石能源。",
+      "L3 天然气属于传统化石能源，不可再生；氢能、太阳能、风能都属于新能源。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

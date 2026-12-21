@@ -1,0 +1,22 @@
+{
+  "id": "chemistry-sh2024-g8b-c2-kp02",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "专题5 物质的微观构成",
+  "title": "组成物质的元素",
+  "prerequisites": [
+    "chemistry-sh2024-g8b-c2-kp01"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "记忆",
+  "tags": [
+    "元素",
+    "元素符号",
+    "元素周期表",
+    "单质",
+    "化合物"
+  ],
+  "source": "沪教版（上海五四制·2024）八下 专题5 课题2 组成物质的元素"
+}

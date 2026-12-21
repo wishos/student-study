@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g9a-c1-001",
+    "kp_id": "chemistry-sh2024-g9a-c1-kp01",
+    "wrong_pattern": "认为溶液一定是无色透明的",
+    "root_cause": "忽略有色溶液的存在",
+    "fix_strategy": "溶液均一稳定但可有色，如硫酸铜溶液蓝色",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9a-c1-0003"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g9a-c1-002",
+    "kp_id": "chemistry-sh2024-g9a-c1-kp01",
+    "wrong_pattern": "把悬浊液、乳浊液当作溶液",
+    "root_cause": "混淆分散的粒子大小与稳定性",
+    "fix_strategy": "溶液是均一稳定的，泥水（悬浊液）会沉降、油水（乳浊液）会分层",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9a-c1-0004"
+    ]
+  }
+]

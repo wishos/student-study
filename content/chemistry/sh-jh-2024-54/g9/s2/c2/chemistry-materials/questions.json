@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g9b-c2-0013",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列材料属于有机合成材料的是（　）\nA. 钢铁　B. 玻璃　C. 塑料　D. 陶瓷",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找人工合成的有机高分子材料。",
+      "L2 塑料是合成材料。",
+      "L3 塑料是有机合成材料；钢铁是金属材料，玻璃、陶瓷是无机非金属材料。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c2-0014",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "塑料按受热行为可分为受热可反复重塑的________性塑料和一次成型不再熔化的热固性塑料。",
+    "answer": "热塑",
+    "scaffold_hints": [
+      "L1 回忆塑料分类。",
+      "L2 热塑性可反复熔化。",
+      "L3 聚乙烯等热塑性塑料受热熔化、冷却固化，可反复进行；电木等热固性塑料一次成型后不再熔化。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c2-0015",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "合金与组成它的纯金属相比，通常（　）\nA. 硬度更小　B. 熔点更高　C. 性能更优良（如硬度大、耐腐蚀）　D. 导电性更好",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 回忆合金特性。",
+      "L2 合金性能通常更优。",
+      "L3 合金一般比其成分金属硬度更大、熔点更低、抗腐蚀性更强，性能更优良，应用更广。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c2-0016",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么大量使用塑料会造成「白色污染」？如何减少？",
+    "answer": "塑料难降解、长期堆积污染环境；减少使用、重复使用、回收再利用、开发可降解塑料",
+    "scaffold_hints": [
+      "L1 从降解性与治理分析。",
+      "L2 难降解是关键。",
+      "L3 多数塑料化学结构稳定、自然界中难降解，废弃后长期堆积污染土壤和水体，称白色污染。减少措施：少用一次性塑料、重复使用、分类回收再利用、开发推广可降解塑料。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c2-0017",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "为学校运动器材选择一种材料并说明理由，要求从性能与环保两方面考虑。",
+    "answer": "如铝合金：质轻、强度高、耐腐蚀、可回收；或碳纤维复合材料：轻且强，但需考虑成本与回收",
+    "scaffold_hints": [
+      "L1 综合性能与环保。",
+      "L2 材料选择要权衡。",
+      "L3 以铝合金为例：质轻、强度较高、耐腐蚀、易加工，适合做运动器材框架；且铝可回收再利用、能耗低于原生铝，较环保。若用碳纤维复合材料则更轻更强，但成本高、回收难，需权衡。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c2-0018",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列材料属于复合材料的是（　）\nA. 纯铁　B. 聚乙烯塑料　C. 玻璃钢　D. 氯化钠",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找由多种材料复合而成的。",
+      "L2 玻璃钢是复合材料。",
+      "L3 玻璃钢由玻璃纤维与合成树脂复合而成，属复合材料；纯铁是金属，聚乙烯是合成材料，氯化钠是化合物。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

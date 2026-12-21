@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g9a-c2-003",
+    "kp_id": "chemistry-sh2024-g9a-c2-kp02",
+    "wrong_pattern": "认为中和反应不属于复分解反应",
+    "root_cause": "概念归类不清",
+    "fix_strategy": "中和反应是酸与碱生成盐和水的反应，属于复分解反应",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9a-c2-0008"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g9a-c2-004",
+    "kp_id": "chemistry-sh2024-g9a-c2-kp02",
+    "wrong_pattern": "判断复分解反应时忽略生成物条件",
+    "root_cause": "只看交换不看是否有沉淀气体水",
+    "fix_strategy": "必须有沉淀、气体或水生成，复分解反应才能发生",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9a-c2-0010"
+    ]
+  }
+]

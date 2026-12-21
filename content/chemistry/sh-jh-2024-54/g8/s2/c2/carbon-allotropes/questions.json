@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8b-c2-0013",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "金刚石和石墨性质差异很大的根本原因是（　）\nA. 组成元素不同　B. 碳原子排列方式不同　C. 含有杂质　D. 颜色不同",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 从微观结构找原因。",
+      "L2 结构决定性质。",
+      "L3 金刚石和石墨都由碳元素组成，性质差异源于碳原子排列方式（结构）不同。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0014",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "石墨具有优良的________性，常用作电极；其层状结构使其质________，可作铅笔芯。",
+    "answer": "导电；软",
+    "scaffold_hints": [
+      "L1 回忆石墨性质与用途。",
+      "L2 结构决定性质与用途。",
+      "L3 石墨能导电可作电极，层间易滑动、质软可作铅笔芯和润滑剂。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0015",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列各组物质中，互为同素异形体的是（　）\nA. 水和冰　B. 金刚石和石墨　C. 氧气和二氧化碳　D. 食盐和蔗糖",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 找同种元素组成的不同单质。",
+      "L2 同素异形体必须是单质。",
+      "L3 金刚石和石墨都是碳元素组成的不同单质，互为同素异形体；水和冰是同种物质不同状态。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0016",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么金刚石能切割玻璃而石墨不能？",
+    "answer": "因为金刚石硬度极大（空间网状结构），石墨质软（层状结构）",
+    "scaffold_hints": [
+      "L1 联系结构与硬度。",
+      "L2 硬度差异源于结构。",
+      "L3 金刚石中碳原子以空间网状结构紧密结合，硬度极大，可切割玻璃；石墨层状结构、层间结合弱、质软，不能切割玻璃。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0017",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "请用「结构—性质—用途」的思路，说明石墨可作电极和铅笔芯的原因，并列举一种碳单质的其他用途。",
+    "answer": "石墨层状结构→导电→电极；层间易滑动质软→铅笔芯；金刚石硬度大→切割",
+    "scaffold_hints": [
+      "L1 建立结构性质用途链条。",
+      "L2 性质决定用途。",
+      "L3 石墨层状结构中有可自由移动的电子→导电→作电极；层间结合弱、易滑动→质软→作铅笔芯、润滑剂。金刚石空间网状结构→硬度大→切割玻璃、钻探钻头。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0018",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "C₆₀是由____个碳原子构成的足球状分子，它与金刚石、石墨互为____________。",
+    "answer": "60；同素异形体",
+    "scaffold_hints": [
+      "L1 回忆C₆₀的组成。",
+      "L2 同种元素不同单质。",
+      "L3 C₆₀分子由60个碳原子构成，形似足球，与金刚石、石墨同为碳元素组成的不同单质，互为同素异形体。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

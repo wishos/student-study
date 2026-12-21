@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g9a-c2-007",
+    "kp_id": "chemistry-sh2024-g9a-c2-kp04",
+    "wrong_pattern": "测土壤pH时把pH试纸直接插入土中",
+    "root_cause": "操作不规范、无法得到溶液pH",
+    "fix_strategy": "取土样加水浸出，用玻璃棒蘸取上清液滴在试纸上",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9a-c2-0019"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g9a-c2-008",
+    "kp_id": "chemistry-sh2024-g9a-c2-kp04",
+    "wrong_pattern": "对照实验中同时改变土壤和光照条件",
+    "root_cause": "违反单一变量原则",
+    "fix_strategy": "只改变土壤酸碱性，其余条件保持一致",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9a-c2-0021"
+    ]
+  }
+]

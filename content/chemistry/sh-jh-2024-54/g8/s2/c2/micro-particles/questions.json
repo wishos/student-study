@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8b-c2-0001",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "保持物质化学性质的最小粒子是（　）\nA. 原子　B. 分子　C. 离子　D. 电子",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 回忆分子定义。",
+      "L2 分子保持化学性质。",
+      "L3 分子是保持物质化学性质的最小粒子；原子是化学变化中的最小粒子。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0002",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "微粒的基本性质包括：质量和体积都很小、总在不断________、粒子之间有________。",
+    "answer": "运动；间隔",
+    "scaffold_hints": [
+      "L1 回忆微粒性质。",
+      "L2 运动与间隔是基本性质。",
+      "L3 微粒很小、不断运动、粒子间有间隔，这三点解释了扩散、热胀冷缩等现象。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0003",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列现象能说明分子在不断运动的是（　）\nA. 水结成冰　B. 花香四溢　C. 铁块生锈　D. 玻璃破碎",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 找扩散现象。",
+      "L2 闻到气味说明分子运动。",
+      "L3 花香分子运动扩散到空气中被人闻到，说明分子不断运动；其余是状态或形状变化、化学反应。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0004",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "从微观角度解释：为什么50 mL酒精与50 mL水混合后总体积小于100 mL？",
+    "answer": "分子间有间隔，两种分子互相进入彼此间隔中，使总体积减小",
+    "scaffold_hints": [
+      "L1 用微粒间隔解释。",
+      "L2 分子相互填充空隙。",
+      "L3 分子之间存在间隔，混合时酒精分子和水分子互相进入对方的间隔中，故总体积小于二者之和。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0005",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "用微粒的观点解释「湿衣服在阳光下干得更快」，并设计实验验证温度对分子运动的影响。",
+    "answer": "温度越高分子运动越快，水蒸发越快；可对比相同水滴在不同温度下蒸发快慢",
+    "scaffold_hints": [
+      "L1 联系温度与分子运动。",
+      "L2 控制变量比较蒸发。",
+      "L3 阳光下温度高，水分子运动加快、蒸发更快，衣服干得快。实验：取等量水滴在两块相同玻璃片上，一片加热、一片常温，记录完全蒸发时间，加热的更快，说明温度越高分子运动越快。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0006",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "在化学变化中，一定发生改变的是（　）\nA. 原子的种类　B. 原子的数目　C. 分子的种类　D. 元素种类",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 分析变化中的变与不变。",
+      "L2 分子种类改变、原子不变。",
+      "L3 化学变化中分子分成原子、原子重新组合，分子种类一定改变；原子种类、数目和元素种类都不变。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

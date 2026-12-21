@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g9a-c2-0019",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "测定土壤酸碱度时，正确的做法是（　）\nA. 把pH试纸插入干土中　B. 土样加水搅拌静置后测上清液pH　C. 直接看土壤颜色　D. 用手触摸判断",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 回忆土壤pH测定方法。",
+      "L2 需制成溶液再测。",
+      "L3 取土样加水搅拌、静置后，用pH试纸测上清液的pH，才能反映土壤酸碱性。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0020",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "探究土壤酸碱性对植物生长的影响时，只能改变土壤酸碱性，其他条件都应________，这叫单一变量原则。",
+    "answer": "相同（一致）",
+    "scaffold_hints": [
+      "L1 回忆对照实验原则。",
+      "L2 控制变量。",
+      "L3 对照实验要遵循单一变量原则：只改变要研究的变量，其他条件保持相同，才能把结果归因于该变量。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0021",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "若测得某土壤浸出液pH=5，该土壤呈（　）\nA. 酸性　B. 中性　C. 碱性　D. 无法判断",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 根据pH判断。",
+      "L2 pH<7酸性。",
+      "L3 pH=5<7，土壤浸出液呈酸性，说明该土壤呈酸性，必要时可施熟石灰改良。选A。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0022",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "设计实验探究土壤酸碱性对植物生长的影响，写出主要步骤和需要控制的变量。",
+    "answer": "选同种等长植物分三组栽于酸性/中性/碱性土壤；控制光照、水分、温度相同；定期测株高叶色记录比较",
+    "scaffold_hints": [
+      "L1 围绕对照实验设计。",
+      "L2 单一变量+可观测指标。",
+      "L3 步骤：①选生长状况相同的同种植物若干，随机分三组；②分别栽种在酸性、中性、碱性土壤中；③控制光照、水分、温度、施肥等条件相同；④定期观察记录株高、叶色等；⑤比较数据得结论。控制变量：除土壤酸碱性外的所有条件。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0023",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "实验发现酸性土壤中植物生长不良，请分析原因并提出两项改进措施。",
+    "answer": "酸性过强影响根系吸收与养分有效性；施熟石灰调酸、选耐酸品种或增施有机肥",
+    "scaffold_hints": [
+      "L1 从土壤化学与植物生理分析。",
+      "L2 调酸+改土。",
+      "L3 原因：酸性过强会损害根系、使某些养分有效性降低或释放有毒离子（如铝）。改进：①施适量熟石灰中和酸性，调至适宜pH；②增施有机肥改善土壤结构、缓冲酸碱变化；③选用耐酸作物品种。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0024",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列关于实验结论的说法正确的是（　）\nA. 一次实验就能得出普遍结论　B. 数据能支持结论，且应可重复验证　C. 结论必须与猜想一致　D. 不需要记录数据",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 理解科学探究的严谨性。",
+      "L2 结论基于证据且可重复。",
+      "L3 科学结论应基于数据、可重复验证；一次实验不足以概括普遍规律，结论也不必与猜想一致，必须如实记录数据。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

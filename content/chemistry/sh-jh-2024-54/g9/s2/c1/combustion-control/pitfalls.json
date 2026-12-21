@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g9b-c1-003",
+    "kp_id": "chemistry-sh2024-g9b-c1-kp02",
+    "wrong_pattern": "认为爆炸一定是化学变化",
+    "root_cause": "爆炸有物理爆炸（如轮胎爆裂）和化学爆炸之分",
+    "fix_strategy": "由燃烧引起的爆炸是化学变化，但也有物理爆炸",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9b-c1-0009"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g9b-c1-004",
+    "kp_id": "chemistry-sh2024-g9b-c1-kp02",
+    "wrong_pattern": "认为混合气体任何浓度遇火都会爆炸",
+    "root_cause": "忽略爆炸极限",
+    "fix_strategy": "只有在爆炸极限范围内遇明火才可能爆炸",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9b-c1-0010"
+    ]
+  }
+]

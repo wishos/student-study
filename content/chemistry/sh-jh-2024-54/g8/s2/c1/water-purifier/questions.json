@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8b-c1-0019",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "自制净水器中，活性炭主要起________作用，可除去水中的色素和异味。",
+    "answer": "吸附",
+    "scaffold_hints": [
+      "L1 回忆活性炭作用。",
+      "L2 活性炭多孔、有吸附性。",
+      "L3 活性炭疏松多孔、比表面积大，能吸附水中的色素和异味，起吸附作用。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0020",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "自制净水器中蓬松棉的主要作用是（　）\nA. 吸附色素　B. 过滤细小颗粒、防止滤材漏出　C. 杀菌　D. 增加硬度",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 分析蓬松棉的位置与作用。",
+      "L2 蓬松棉作精细过滤层。",
+      "L3 蓬松棉纤维细密，可过滤细小颗粒并防止上层滤材漏出，起精滤作用。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0021",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "用肥皂水检验水样，泡沫少、浮渣多，说明该水样是（　）\nA. 软水　B. 硬水　C. 纯净水　D. 蒸馏水",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 回忆硬软水检验。",
+      "L2 硬水与肥皂水反应浮渣多。",
+      "L3 硬水含较多可溶性钙镁化合物，与肥皂水反应泡沫少、浮渣多；软水泡沫丰富。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0022",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么自制净水器净化后的水仍不能直接饮用？",
+    "answer": "因为过滤吸附不能杀菌、不能除去可溶性杂质和重金属，微生物仍可能存在",
+    "scaffold_hints": [
+      "L1 分析净化方法的局限。",
+      "L2 净水器功能有限。",
+      "L3 自制净水器只能除不溶性杂质和部分色素异味，不能杀菌消毒、不能除去可溶性重金属与有害离子，微生物可能仍存在，故须煮沸或消毒后才能饮用。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0023",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "设计并评价一个自制净水器：写出材料分层顺序、各层作用，并提出两项改进以提升净化效果。",
+    "answer": "卵石/石英砂过滤、活性炭吸附、蓬松棉精滤；改进如增加消毒步骤、优化分层、定期更换滤材",
+    "scaffold_hints": [
+      "L1 从材料、原理到改进。",
+      "L2 兼顾过滤吸附与卫生。",
+      "L3 分层（自上而下）：小卵石/石英砂（过滤大颗粒）→活性炭（吸附色素异味）→蓬松棉（精滤、防漏）。改进：增加煮沸或消毒环节杀菌；按颗粒由大到小优化分层并定期更换滤材，避免二次污染。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0024",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "硬水软化的方法中，生活中常用的是（　）\nA. 过滤　B. 静置　C. 煮沸　D. 加明矾",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 回忆硬水软化方法。",
+      "L2 煮沸可降低暂时硬度。",
+      "L3 生活中常用煮沸的方法降低水的硬度；实验室常用蒸馏。过滤、静置、加明矾都不能有效软化硬水。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

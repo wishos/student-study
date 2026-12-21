@@ -1,0 +1,21 @@
+{
+  "id": "chemistry-sh2024-g9b-c1-kp03",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 2,
+  "chapter": "专题9 化学反应的调控",
+  "title": "防止金属腐蚀的措施",
+  "prerequisites": [
+    "chemistry-sh2024-g8b-c2-kp03"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "金属腐蚀",
+    "铁生锈",
+    "防锈",
+    "条件控制"
+  ],
+  "source": "沪教版（上海五四制·2024）九下 专题9 课题3 防止金属腐蚀的措施"
+}

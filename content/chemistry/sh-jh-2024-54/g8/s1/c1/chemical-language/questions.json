@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8a-c1-0007",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "元素符号书写遵循「一大二小」：铁写作____，铜写作____，氧写作____。",
+    "answer": "Fe；Cu；O",
+    "scaffold_hints": [
+      "L1 回忆常见元素符号。",
+      "L2 两个字母首大次小。",
+      "L3 铁 Fe、铜 Cu 均为两个字母（首大次小），氧只有一个字母且大写。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c1-0008",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "符号「2H」表示（　）\nA. 两个氢元素　B. 两个氢原子　C. 氢气　D. 氢离子",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 元素符号前的数字表示原子个数。",
+      "L2 元素只论种类不论个数。",
+      "L3 元素符号前加数字表示原子个数，2H 表示两个氢原子；元素不讲个数，氢气是 H₂。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c1-0009",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "化学式 H₂O 中，数字「2」表示________________________。",
+    "answer": "一个水分子中含有2个氢原子",
+    "scaffold_hints": [
+      "L1 看下标的位置。",
+      "L2 右下角数字表示原子个数。",
+      "L3 H 右下角的2表示一个水分子中含2个氢原子，而非2个水分子。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c1-0010",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c1-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用文字表达式表示「木炭在氧气中燃烧生成二氧化碳」，并指出反应物和生成物。",
+    "answer": "碳+氧气 —点燃→ 二氧化碳；反应物是碳和氧气，生成物是二氧化碳",
+    "scaffold_hints": [
+      "L1 左边写反应物，右边写生成物。",
+      "L2 箭头上方写反应条件。",
+      "L3 文字表达式：碳+氧气 —点燃→ 二氧化碳。箭头左边（碳、氧气）是反应物，右边（二氧化碳）是生成物，点燃是反应条件。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c1-0011",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c1-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "某同学记录实验时写道：「mg 与氧气反应生成 mgo」。请指出其中的化学语言错误并改正。",
+    "answer": "镁符号应为 Mg、氧化镁为 MgO；元素符号大小写要规范",
+    "scaffold_hints": [
+      "L1 检查元素符号的大小写。",
+      "L2 一大二小，化学式要规范。",
+      "L3 镁的元素符号应为 Mg（首字母大写第二个小写），不能写成 mg；氧化镁化学式为 MgO，不能写成 mgo。化学语言必须使用规范的符号。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c1-0012",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 4,
+    "stem": "关于元素符号「O」的含义，下列说法错误的是（　）\nA. 表示氧元素　B. 表示一个氧原子　C. 表示一个氧分子　D. 是国际通用的化学符号",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 回忆元素符号的两层含义。",
+      "L2 一个氧分子是 O₂。",
+      "L3 O 表示氧元素和一个氧原子；一个氧分子应写作 O₂。故C错误。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

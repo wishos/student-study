@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8a-c3-007",
+    "kp_id": "chemistry-sh2024-g8a-c3-kp04",
+    "wrong_pattern": "只追求产氧快而不考虑可控性",
+    "root_cause": "忽视供氧需稳定持续",
+    "fix_strategy": "应设置控制滴加的装置，使产氧速率平稳可调",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c3-0020"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8a-c3-008",
+    "kp_id": "chemistry-sh2024-g8a-c3-kp04",
+    "wrong_pattern": "忽略气体净化直接使用",
+    "root_cause": "产物可能夹带反应物或杂质",
+    "fix_strategy": "应加净化（洗气）装置除去杂质与粉尘",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c3-0021"
+    ]
+  }
+]

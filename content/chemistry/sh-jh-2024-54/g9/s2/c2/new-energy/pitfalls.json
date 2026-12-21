@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g9b-c2-001",
+    "kp_id": "chemistry-sh2024-g9b-c2-kp01",
+    "wrong_pattern": "认为氢能目前已被广泛应用",
+    "root_cause": "忽略制氢成本与储运难题",
+    "fix_strategy": "氢能前景广阔但受成本、储运安全限制，尚未大规模普及",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9b-c2-0003"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g9b-c2-002",
+    "kp_id": "chemistry-sh2024-g9b-c2-kp01",
+    "wrong_pattern": "把太阳能、风能都归为化学能源",
+    "root_cause": "分类不清",
+    "fix_strategy": "太阳能、风能是物理能源，化学主要负责能量转换与储存材料",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9b-c2-0004"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "id": "chemistry-sh2024-g9a-c1-kp01",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "chapter": "专题7 溶液",
+  "title": "初探溶液",
+  "prerequisites": [
+    "chemistry-sh2024-g8b-c1-kp01"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "溶液",
+    "溶质",
+    "溶剂",
+    "均一",
+    "稳定"
+  ],
+  "source": "沪教版（上海五四制·2024）九上 专题7 课题1 初探溶液"
+}

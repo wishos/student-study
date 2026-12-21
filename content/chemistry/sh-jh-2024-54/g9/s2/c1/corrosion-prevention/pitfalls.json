@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g9b-c1-005",
+    "kp_id": "chemistry-sh2024-g9b-c1-kp03",
+    "wrong_pattern": "认为铁生锈只需要水",
+    "root_cause": "忽略氧气的作用",
+    "fix_strategy": "铁生锈需要氧气和水同时存在",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9b-c1-0013"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g9b-c1-006",
+    "kp_id": "chemistry-sh2024-g9b-c1-kp03",
+    "wrong_pattern": "认为涂漆生锈是物理变化",
+    "root_cause": "生锈生成铁锈（新物质）是化学变化",
+    "fix_strategy": "铁锈蚀生成氧化铁等新物质，属化学变化",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9b-c1-0015"
+    ]
+  }
+]

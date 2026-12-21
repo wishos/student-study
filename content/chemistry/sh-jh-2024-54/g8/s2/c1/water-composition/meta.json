@@ -1,0 +1,22 @@
+{
+  "id": "chemistry-sh2024-g8b-c1-kp03",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "专题4 水",
+  "title": "水的组成",
+  "prerequisites": [
+    "chemistry-sh2024-g8b-c1-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "水的组成",
+    "电解水",
+    "氢气",
+    "元素",
+    "化学式"
+  ],
+  "source": "沪教版（上海五四制·2024）八下 专题4 课题3 水的组成"
+}

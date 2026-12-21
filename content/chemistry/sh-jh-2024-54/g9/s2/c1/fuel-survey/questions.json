@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g9b-c1-0019",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "家用燃料不充分燃烧时，可能产生的有毒气体是（　）\nA. 二氧化碳　B. 一氧化碳　C. 氧气　D. 氮气",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 回忆不充分燃烧产物。",
+      "L2 不完全燃烧产生CO。",
+      "L3 含碳燃料不充分燃烧会产生一氧化碳（CO），CO有毒，能与血红蛋白结合使人缺氧中毒。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0020",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "为防止燃气泄漏引发事故，家用燃气中通常加入有臭味的物质，目的是____________。",
+    "answer": "便于及时发现燃气泄漏",
+    "scaffold_hints": [
+      "L1 理解加臭的作用。",
+      "L2 燃气本身无色无味。",
+      "L3 天然气、液化气本身无色无味，加入有臭味的物质（加臭剂）后，一旦泄漏人们能及时察觉，避免事故。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0021",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "发现家中天然气泄漏，下列做法正确的是（　）\nA. 立即开灯查看　B. 打开抽油烟机　C. 关闭阀门、开窗通风，不动电器　D. 打电话报警在室内进行",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 分析各做法是否产生火花。",
+      "L2 开关电器可能产生电火花。",
+      "L3 泄漏时开关电器、抽油烟机、室内打电话都可能产生电火花引发爆炸；应关闭阀门、开窗通风，到室外再打电话。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0022",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么用燃气热水器时要注意通风？",
+    "answer": "燃料燃烧需要氧气，通风不足会使燃烧不充分产生一氧化碳，且消耗室内氧气，易导致中毒窒息",
+    "scaffold_hints": [
+      "L1 从燃烧条件与CO毒性分析。",
+      "L2 缺氧→不充分燃烧→CO中毒。",
+      "L3 燃烧需要氧气，通风不足时室内氧气减少，燃气不充分燃烧产生有毒的一氧化碳，同时氧气被消耗，人易中毒或窒息，故必须保持通风。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0023",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "调查你家或学校食堂使用的燃料，从热值、清洁性、安全性、便利性四方面评价，并提出合理使用建议。",
+    "answer": "如天然气：热值高、较清洁、需防泄漏防爆、管道使用方便；建议通风、检漏、充分燃烧",
+    "scaffold_hints": [
+      "L1 多维度评价燃料。",
+      "L2 结合燃烧与安全知识。",
+      "L3 以天然气为例：热值较高、燃烧产物主要是CO₂和水较清洁、管道输送使用方便，但易燃易爆需防泄漏。建议：保持通风使燃烧充分、定期检查管路和阀门泄漏、装燃气报警器、选用安全燃烧器具、人走关阀。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9b-c1-0024",
+    "kp_ids": [
+      "chemistry-sh2024-g9b-c1-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "从柴草到天然气的燃料变迁，体现的趋势不包括（　）\nA. 更清洁　B. 热值更高　C. 使用更方便　D. 产生更多污染物",
+    "answer": "D",
+    "scaffold_hints": [
+      "L1 找与趋势相反的说法。",
+      "L2 趋势是更清洁高效。",
+      "L3 燃料变迁的趋势是更清洁、热值更高、使用更方便安全，而非产生更多污染物。选D。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9b-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8a-c2-001",
+    "kp_id": "chemistry-sh2024-g8a-c2-kp01",
+    "wrong_pattern": "量筒读数时仰视或俯视",
+    "root_cause": "视线未与凹液面最低处相平",
+    "fix_strategy": "视线与凹液面最低处保持水平再读数",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c2-0002"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8a-c2-002",
+    "kp_id": "chemistry-sh2024-g8a-c2-kp01",
+    "wrong_pattern": "用燃着的酒精灯去点燃另一盏",
+    "root_cause": "违反安全规范，易失火",
+    "fix_strategy": "必须用火柴点燃，禁止对点；用灯帽盖灭",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c2-0003"
+    ]
+  }
+]

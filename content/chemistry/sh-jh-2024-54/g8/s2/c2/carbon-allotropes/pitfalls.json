@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8b-c2-005",
+    "kp_id": "chemistry-sh2024-g8b-c2-kp03",
+    "wrong_pattern": "认为金刚石和石墨是同一种物质",
+    "root_cause": "只看组成元素，忽略结构差异",
+    "fix_strategy": "它们是同种元素组成的不同单质（同素异形体），性质不同",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c2-0014"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8b-c2-006",
+    "kp_id": "chemistry-sh2024-g8b-c2-kp03",
+    "wrong_pattern": "把石墨能导电归因于含杂质",
+    "root_cause": "不了解石墨结构特点",
+    "fix_strategy": "石墨层状结构中有自由移动的电子，故能导电",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c2-0015"
+    ]
+  }
+]

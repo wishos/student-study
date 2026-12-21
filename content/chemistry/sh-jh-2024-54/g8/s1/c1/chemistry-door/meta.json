@@ -1,0 +1,19 @@
+{
+  "id": "chemistry-sh2024-g8a-c1-kp01",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 1,
+  "chapter": "专题1 化学使生活更美好",
+  "title": "开启化学之门",
+  "prerequisites": [],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "化学",
+    "物理变化",
+    "化学变化",
+    "性质"
+  ],
+  "source": "沪教版（上海五四制·2024）八上 专题1 课题1 开启化学之门"
+}

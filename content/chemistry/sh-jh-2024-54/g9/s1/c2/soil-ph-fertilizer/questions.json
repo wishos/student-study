@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g9a-c2-0013",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "改良酸性土壤常用的物质是____________（填俗称），它属于碱。",
+    "answer": "熟石灰（消石灰）",
+    "scaffold_hints": [
+      "L1 回忆土壤改良剂。",
+      "L2 熟石灰碱性适中、价廉。",
+      "L3 改良酸性土壤常用熟石灰（氢氧化钙），利用其中和土壤中的酸性物质。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0014",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "植物生长需要量最大的三种营养元素（肥料三要素）是（　）\nA. 碳氢氧　B. 氮磷钾　C. 钙镁硫　D. 铁锌铜",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 回忆肥料三要素。",
+      "L2 氮磷钾。",
+      "L3 植物需求量最大的是氮、磷、钾，称肥料三要素，对应氮肥、磷肥、钾肥。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0015",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "氮肥的主要作用是（　）\nA. 促进枝叶生长茂盛　B. 促进开花结果　C. 增强抗倒伏　D. 只提供能量",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 回忆氮肥作用。",
+      "L2 氮促枝叶。",
+      "L3 氮肥促进植物茎叶生长茂盛、叶色浓绿；磷肥促根系与花果，钾肥增强抗倒伏。选A。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0016",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么改良酸性土壤用熟石灰而不用氢氧化钠？",
+    "answer": "熟石灰碱性适中、价格低、对作物和土壤较安全；氢氧化钠是强碱、腐蚀性强、成本高，会伤害作物",
+    "scaffold_hints": [
+      "L1 从安全性与成本分析。",
+      "L2 强碱腐蚀性太强。",
+      "L3 熟石灰Ca(OH)₂碱性适中、价廉易得，能中和土壤酸性且较安全；氢氧化钠是强碱，腐蚀性强、成本高，会灼伤作物根系、破坏土壤结构，故不宜使用。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0017",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "某农田土壤呈酸性且作物枝叶发黄，请提出改良与施肥建议并说明依据。",
+    "answer": "施熟石灰中和酸性；追施氮肥促进枝叶生长；合理用量防污染",
+    "scaffold_hints": [
+      "L1 结合酸碱中和与营养元素。",
+      "L2 先调酸碱性再补氮。",
+      "L3 建议：①施适量熟石灰中和土壤酸性（酸碱中和），改善作物生长环境；②枝叶发黄可能是缺氮，追施氮肥（如尿素）促进茎叶生长；③控制用量，避免过量造成烧苗和水体富营养化。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0018",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "过量施用化肥可能造成的环境问题是（　）\nA. 水体富营养化　B. 臭氧层变厚　C. 土壤碱性降低　D. 空气质量改善",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 分析化肥过量危害。",
+      "L2 氮磷流失导致水体富营养化。",
+      "L3 过量化肥中的氮、磷随水流入水体，造成富营养化、藻类大量繁殖、水质恶化。选A。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

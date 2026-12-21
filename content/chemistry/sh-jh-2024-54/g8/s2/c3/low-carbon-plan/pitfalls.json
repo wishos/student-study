@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8b-c3-005",
+    "kp_id": "chemistry-sh2024-g8b-c3-kp03",
+    "wrong_pattern": "认为碳中和就是不排放二氧化碳",
+    "root_cause": "忽略「排放与吸收相抵」的含义",
+    "fix_strategy": "碳中和是净零排放，允许排放但需等量吸收抵消",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c3-0014"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8b-c3-006",
+    "kp_id": "chemistry-sh2024-g8b-c3-kp03",
+    "wrong_pattern": "把植树造林当作唯一减排手段",
+    "root_cause": "忽略源头减排更重要",
+    "fix_strategy": "应优先减排，同时通过植树等增加吸收",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c3-0015"
+    ]
+  }
+]

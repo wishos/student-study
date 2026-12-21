@@ -1,0 +1,118 @@
+{
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "research_date": "2026-12-21",
+  "source_doc": "docs/research/textbook-catalog-2024-chemistry.md",
+  "cohorts": {
+    "2028届起": "全新教材（本目录适用；化学自八年级起独立分科）"
+  },
+  "chapters": [
+    {
+      "code": "c1",
+      "title": "专题4 水",
+      "sections": [
+        {
+          "no": "4.1",
+          "title": "水的性质",
+          "kp_ids": [
+            "chemistry-sh2024-g8b-c1-kp01"
+          ]
+        },
+        {
+          "no": "4.2",
+          "title": "水的自然循环与人工净化",
+          "kp_ids": [
+            "chemistry-sh2024-g8b-c1-kp02"
+          ]
+        },
+        {
+          "no": "4.3",
+          "title": "水的组成",
+          "kp_ids": [
+            "chemistry-sh2024-g8b-c1-kp03"
+          ]
+        },
+        {
+          "no": "实践",
+          "title": "水质检测及自制净水器",
+          "kp_ids": [
+            "chemistry-sh2024-g8b-c1-kp04"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c2",
+      "title": "专题5 物质的微观构成",
+      "sections": [
+        {
+          "no": "5.1",
+          "title": "构成物质的微观粒子",
+          "kp_ids": [
+            "chemistry-sh2024-g8b-c2-kp01"
+          ]
+        },
+        {
+          "no": "5.2",
+          "title": "组成物质的元素",
+          "kp_ids": [
+            "chemistry-sh2024-g8b-c2-kp02"
+          ]
+        },
+        {
+          "no": "5.3",
+          "title": "结构多样的碳单质",
+          "kp_ids": [
+            "chemistry-sh2024-g8b-c2-kp03"
+          ]
+        },
+        {
+          "no": "实践",
+          "title": "物质组成与结构模型的制作",
+          "kp_ids": [
+            "chemistry-sh2024-g8b-c2-kp04"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c3",
+      "title": "专题6 化学变化及其表示",
+      "sections": [
+        {
+          "no": "6.1",
+          "title": "化学反应中的定量关系",
+          "kp_ids": [
+            "chemistry-sh2024-g8b-c3-kp01"
+          ]
+        },
+        {
+          "no": "6.2",
+          "title": "化学反应的表示及基本类型",
+          "kp_ids": [
+            "chemistry-sh2024-g8b-c3-kp02"
+          ]
+        },
+        {
+          "no": "实践",
+          "title": "低碳行动方案设计",
+          "kp_ids": [
+            "chemistry-sh2024-g8b-c3-kp03"
+          ]
+        }
+      ]
+    }
+  ],
+  "version_diff": [
+    {
+      "old": "全国版沪教版化学按第1章开启化学之门…第9章编排（章—节结构）",
+      "new": "上海五四制沪教版按主题—专题—课题编排：八上专题1-3、八下专题4-6、九上专题7-8、九下专题9-10"
+    }
+  ],
+  "pending_verification": [
+    "课题精确用字以纸质教材为准",
+    "化学自八年级起独立分科，六、七年级为科学课，本学科不建 g6/g7"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "chemistry-sh2024-g9b-c2-kp04",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 2,
+  "chapter": "专题10 化学与人类社会进步",
+  "title": "航天科技中的新材料新能源",
+  "prerequisites": [
+    "chemistry-sh2024-g9b-c2-kp01",
+    "chemistry-sh2024-g9a-c1-kp04"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "综合",
+  "tags": [
+    "航天材料",
+    "新能源",
+    "复合材料",
+    "跨学科实践",
+    "科技前沿"
+  ],
+  "source": "沪教版（上海五四制·2024）九下 专题10 跨学科实践 调查我国航天科技领域中新型材料、新型能源的应用"
+}

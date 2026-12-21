@@ -1,0 +1,21 @@
+{
+  "id": "chemistry-sh2024-g8a-c3-kp04",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 1,
+  "chapter": "专题3 空气、氧气、二氧化碳",
+  "title": "简易供氧器的设计与制作",
+  "prerequisites": [
+    "chemistry-sh2024-g8a-c3-kp03"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "综合",
+  "tags": [
+    "供氧器",
+    "跨学科实践",
+    "化学与工程",
+    "安全"
+  ],
+  "source": "沪教版（上海五四制·2024）八上 专题3 跨学科实践 基于特定需求设计和制作简易供氧器"
+}

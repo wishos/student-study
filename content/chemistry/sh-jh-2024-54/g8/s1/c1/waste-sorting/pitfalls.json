@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8a-c1-005",
+    "kp_id": "chemistry-sh2024-g8a-c1-kp03",
+    "wrong_pattern": "把废电池当作普通可回收物混投",
+    "root_cause": "只看到金属外壳，忽略其中的有害物质",
+    "fix_strategy": "废电池含重金属，属有害垃圾，须单独投放",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c1-0014"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8a-c1-006",
+    "kp_id": "chemistry-sh2024-g8a-c1-kp03",
+    "wrong_pattern": "认为所有塑料都不可回收",
+    "root_cause": "以偏概全，不了解塑料种类差异",
+    "fix_strategy": "多数塑料（如PET瓶）可回收，应查看回收标志分类",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c1-0015"
+    ]
+  }
+]

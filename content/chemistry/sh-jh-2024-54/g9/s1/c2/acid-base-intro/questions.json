@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g9a-c2-0001",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "紫色石蕊试液遇酸性溶液变____色，遇碱性溶液变____色。",
+    "answer": "红；蓝",
+    "scaffold_hints": [
+      "L1 回忆石蕊变色规律。",
+      "L2 酸红碱蓝。",
+      "L3 紫色石蕊遇酸变红、遇碱变蓝；无色酚酞遇碱变红、遇酸不变色。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0002",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列物质属于碱的是（　）\nA. 盐酸　B. 氢氧化钠　C. 食盐　D. 二氧化碳",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 找电离出OH⁻的化合物。",
+      "L2 碱含氢氧根。",
+      "L3 氢氧化钠电离出的阴离子全部是OH⁻，属碱；盐酸是酸，食盐是盐，二氧化碳是氧化物。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0003",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "某溶液的pH=3，下列判断正确的是（　）\nA. 呈酸性　B. 呈碱性　C. 呈中性　D. 无法判断",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 根据pH判断酸碱性。",
+      "L2 pH<7呈酸性。",
+      "L3 pH=3<7，溶液呈酸性，且pH越小酸性越强。选A。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0004",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "稀盐酸和氢氧化钠溶液都能使指示剂变色，请说明它们分别使石蕊、酚酞变成什么颜色。",
+    "answer": "盐酸使石蕊变红、酚酞不变色；氢氧化钠使石蕊变蓝、酚酞变红",
+    "scaffold_hints": [
+      "L1 分别考虑酸碱对两种指示剂的作用。",
+      "L2 石蕊酸红碱蓝，酚酞遇碱红。",
+      "L3 稀盐酸（酸性）使紫色石蕊变红、无色酚酞不变色；氢氧化钠溶液（碱性）使石蕊变蓝、使酚酞变红。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0005",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "有两瓶失去标签的无色溶液，分别是稀盐酸和氢氧化钠溶液。请设计至少两种方法进行鉴别。",
+    "answer": "用紫色石蕊（红为酸、蓝为碱）、无色酚酞（变红为碱）、测pH（<7酸、>7碱）",
+    "scaffold_hints": [
+      "L1 利用酸碱性差异。",
+      "L2 指示剂或pH。",
+      "L3 方法一：滴加紫色石蕊，变红的是盐酸、变蓝的是氢氧化钠。方法二：滴加无色酚酞，变红的是氢氧化钠、不变色的是盐酸。方法三：用pH试纸，pH<7为盐酸、>7为氢氧化钠。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0006",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "测定溶液pH的正确操作是（　）\nA. 把pH试纸直接浸入溶液　B. 先用水润湿试纸再测　C. 用玻璃棒蘸取溶液滴在干燥pH试纸上，与标准比色卡对照　D. 用肉眼直接观察溶液颜色",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 回忆pH测定规范。",
+      "L2 不能污染试剂、不能稀释。",
+      "L3 正确操作是用玻璃棒蘸取待测液滴在干燥pH试纸上，显色后与标准比色卡对照；直接浸入会污染试剂，预先润湿会稀释溶液影响结果。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g9a-c1-0007",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "判断某溶液是否为饱和溶液，最可靠的方法是（　）\nA. 看颜色深浅　B. 看是否透明　C. 加入少量该溶质看是否继续溶解　D. 称量溶液质量",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 回忆饱和的判断方法。",
+      "L2 看能否继续溶解。",
+      "L3 在一定温度下加入少量该溶质，若能继续溶解是不饱和溶液，不能溶解则是饱和溶液。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0008",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "多数固体物质的溶解度随温度升高而________；气体溶解度随温度升高而________。",
+    "answer": "增大；减小",
+    "scaffold_hints": [
+      "L1 回忆温度对溶解度的影响。",
+      "L2 固体多增大、气体减小。",
+      "L3 多数固体溶解度随温度升高而增大，气体溶解度随温度升高而减小（升温气体易逸出）。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0009",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "将不饱和的硝酸钾溶液变为饱和溶液，不可采用的方法是（　）\nA. 加入硝酸钾　B. 恒温蒸发水　C. 升高温度　D. 降低温度",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 分析各方法对溶解度的影响。",
+      "L2 KNO₃溶解度随温度升高而增大。",
+      "L3 硝酸钾溶解度随温度升高而增大，升温会使溶液更不饱和；加溶质、蒸发水、降温都可使它变饱和。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0010",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "什么是溶解度？理解溶解度概念时必须抓住哪四个要点？",
+    "answer": "一定温度、100 g溶剂、达到饱和、所溶解溶质的质量（单位g）",
+    "scaffold_hints": [
+      "L1 回忆溶解度定义。",
+      "L2 四要素缺一不可。",
+      "L3 溶解度指在一定温度下，某固态物质在100 g溶剂里达到饱和状态时所溶解的质量（单位g）。四要点：一定温度、100 g溶剂、饱和状态、溶解的溶质质量。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0011",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "查阅硝酸钾和熟石灰的溶解度曲线，说明如何从硝酸钾饱和溶液中获得晶体，以及如何让熟石灰饱和溶液变不饱和。",
+    "answer": "硝酸钾降温结晶（冷却热饱和溶液）；熟石灰升温可增大溶解度变不饱和",
+    "scaffold_hints": [
+      "L1 结合曲线趋势分析。",
+      "L2 利用溶解度随温度变化的差异。",
+      "L3 硝酸钾溶解度随温度升高显著增大，可用冷却热饱和溶液（降温结晶）析出晶体。熟石灰溶解度随温度升高而减小，故升高温度可使其溶解度增大，饱和溶液变为不饱和。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c1-0012",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "关于饱和溶液，下列说法正确的是（　）\nA. 饱和溶液一定是浓溶液　B. 饱和溶液不能再溶解任何物质　C. 一定温度下某种溶质的饱和溶液不能再溶解该溶质　D. 饱和溶液降温一定析出晶体",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 辨析饱和溶液概念。",
+      "L2 饱和是针对某种溶质而言。",
+      "L3 饱和溶液只针对某种溶质不能再溶解，但可溶解其他物质；饱和与浓稀无关；降温是否析晶取决于溶解度变化。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

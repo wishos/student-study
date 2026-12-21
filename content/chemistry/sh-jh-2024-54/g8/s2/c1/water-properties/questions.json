@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8b-c1-0001",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "电解水时，正极产生的是________，负极产生的是________，二者体积比约为________。",
+    "answer": "氧气；氢气；1:2（氢:氧=2:1）",
+    "scaffold_hints": [
+      "L1 回忆电解水结论。",
+      "L2 正氧负氢、氢二氧一。",
+      "L3 电解水正极得氧气、负极得氢气，氢气与氧气体积比约为2:1。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0002",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "水是一种良好的溶剂，下列物质不能溶于水形成溶液的是（　）\nA. 食盐　B. 蔗糖　C. 食用油　D. 酒精",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找不溶于水的一项。",
+      "L2 油与水不互溶。",
+      "L3 食用油不溶于水，会分层；食盐、蔗糖、酒精都能溶于水。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0003",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "关于水的性质，下列说法正确的是（　）\nA. 水的沸点随海拔升高而升高　B. 水在4℃时密度最大　C. 冰比水密度大　D. 水不能导电",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 逐项判断。",
+      "L2 4℃密度最大是水的特性。",
+      "L3 水在4℃时密度最大，冰因密度小浮于水面；海拔越高气压越低沸点越低；水能微弱导电。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0004",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "电解水生成氢气和氧气，由此能说明水是由什么组成的？",
+    "answer": "水是由氢元素和氧元素组成的",
+    "scaffold_hints": [
+      "L1 从化学反应前后元素种类不变分析。",
+      "L2 产物含氢、氧元素，反应物水必含这两种元素。",
+      "L3 化学反应前后元素种类不变。产物氢气含氢元素、氧气含氧元素，故水由氢元素和氧元素组成。注意不能说水由氢气和氧气组成。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0005",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "冬天湖面结冰而水下仍有鱼存活，请用水的密度特性解释。",
+    "answer": "水4℃密度最大沉于底部，冰浮于表面形成隔热层，水下保持约4℃",
+    "scaffold_hints": [
+      "L1 联系密度反常与保温。",
+      "L2 冰浮水面、底部水温约4℃。",
+      "L3 水在4℃密度最大，降温时4℃的水沉底；冰密度比水小而浮于表面，形成隔热层，使水下保持约4℃，鱼得以越冬。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c1-0006",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "水通电分解的文字表达式为：水 —通电→ 氢气+________。",
+    "answer": "氧气",
+    "scaffold_hints": [
+      "L1 回忆电解产物。",
+      "L2 水分解为氢气和氧气。",
+      "L3 水在通电条件下分解生成氢气和氧气两种气体。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

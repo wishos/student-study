@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8a-c1-0001",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列变化中，属于化学变化的是（　）\nA. 冰雪融化　B. 玻璃破碎　C. 蜡烛燃烧　D. 酒精挥发",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找有没有新物质生成。",
+      "L2 物理变化只改形状状态。",
+      "L3 蜡烛燃烧生成二氧化碳和水等新物质，是化学变化；其余仅是状态或形状改变。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c1-0002",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "化学变化的本质特征是____________；判断时不能只看现象，因为有些物理变化也会____________。",
+    "answer": "有新物质生成；发光放热",
+    "scaffold_hints": [
+      "L1 回忆化学变化的定义。",
+      "L2 现象不是本质判据。",
+      "L3 本质特征是有新物质生成；灯泡通电也发光放热却是物理变化，故现象不能作为依据。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c1-0003",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列描述中，属于物质化学性质的是（　）\nA. 水结成冰　B. 铜能导电　C. 铁易生锈　D. 蔗糖溶于水",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 看是否描述「能力」。",
+      "L2 化学性质需通过化学变化表现。",
+      "L3 「铁易生锈」描述铁发生化学变化的能力，是化学性质；铜导电是物理性质；A、D是变化。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c1-0004",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "燃烧的蜡烛过程中，蜡油熔化与蜡蒸气燃烧分别属于什么变化？说明理由。",
+    "answer": "前者物理变化，后者化学变化",
+    "scaffold_hints": [
+      "L1 分别看两个过程有无新物质。",
+      "L2 熔化只改状态，燃烧生成新物质。",
+      "L3 蜡油熔化只是固态变液态，无新物质，是物理变化；蜡蒸气燃烧生成二氧化碳和水，有新物质，是化学变化。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c1-0005",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c1-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "厨房里发生着许多变化：①淘米 ②煮饭 ③切菜 ④菜刀生锈 ⑤开水沸腾。请按变化类型分类并说明依据。",
+    "answer": "物理变化①③⑤；化学变化②④",
+    "scaffold_hints": [
+      "L1 逐个问「有无新物质」。",
+      "L2 分类依据是有无新物质生成。",
+      "L3 淘米、切菜、开水沸腾都没有新物质生成，属物理变化；煮饭（淀粉糊化等生成新物质）、菜刀生锈（生成铁锈）属化学变化。依据是是否有新物质生成。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c1-0006",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "某固体受热后由白色变为黑色，据此判断它发生了化学变化。这一判断（　）\nA. 一定正确　B. 一定错误　C. 证据不足，需检验是否有新物质　D. 无法研究",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 颜色改变只是现象。",
+      "L2 判断化学变化要看本质。",
+      "L3 变色是常见现象但也可能由物理原因引起，必须进一步检验是否生成新物质才能下结论。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

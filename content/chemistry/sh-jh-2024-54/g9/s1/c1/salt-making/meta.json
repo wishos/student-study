@@ -1,0 +1,23 @@
+{
+  "id": "chemistry-sh2024-g9a-c1-kp04",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "chapter": "专题7 溶液",
+  "title": "海洋资源的综合利用与制盐",
+  "prerequisites": [
+    "chemistry-sh2024-g9a-c1-kp01",
+    "chemistry-sh2024-g9a-c1-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "综合",
+  "tags": [
+    "海水晒盐",
+    "结晶",
+    "海水淡化",
+    "跨学科实践",
+    "资源利用"
+  ],
+  "source": "沪教版（上海五四制·2024）九上 专题7 跨学科实践 海洋资源的综合利用与制盐"
+}

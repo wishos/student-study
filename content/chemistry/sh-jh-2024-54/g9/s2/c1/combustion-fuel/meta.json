@@ -1,0 +1,22 @@
+{
+  "id": "chemistry-sh2024-g9b-c1-kp01",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 2,
+  "chapter": "专题9 化学反应的调控",
+  "title": "认识燃烧与燃料",
+  "prerequisites": [
+    "chemistry-sh2024-g8a-c3-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "燃烧条件",
+    "灭火原理",
+    "燃料",
+    "化石燃料",
+    "完全燃烧"
+  ],
+  "source": "沪教版（上海五四制·2024）九下 专题9 课题1 认识燃烧与燃料"
+}

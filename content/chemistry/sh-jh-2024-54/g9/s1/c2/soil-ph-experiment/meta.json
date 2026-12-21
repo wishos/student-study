@@ -1,0 +1,22 @@
+{
+  "id": "chemistry-sh2024-g9a-c2-kp04",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "chapter": "专题8 酸、碱、盐",
+  "title": "探究土壤酸碱性对植物生长的影响",
+  "prerequisites": [
+    "chemistry-sh2024-g9a-c2-kp01",
+    "chemistry-sh2024-g9a-c2-kp03"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "综合",
+  "tags": [
+    "土壤酸碱性",
+    "实验探究",
+    "对照实验",
+    "跨学科实践"
+  ],
+  "source": "沪教版（上海五四制·2024）九上 专题8 跨学科实践 探究土壤酸碱性对植物生长的影响"
+}

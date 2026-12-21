@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8a-c1-003",
+    "kp_id": "chemistry-sh2024-g8a-c1-kp02",
+    "wrong_pattern": "把两个字母的元素符号都小写（如 fe、cu）",
+    "root_cause": "未掌握「一大二小」规则",
+    "fix_strategy": "第一个字母大写、第二个小写：Fe、Cu",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c1-0008"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8a-c1-004",
+    "kp_id": "chemistry-sh2024-g8a-c1-kp02",
+    "wrong_pattern": "把化学式中元素符号大小写或下标写错",
+    "root_cause": "混淆元素符号与原子个数下标",
+    "fix_strategy": "下标表示原子个数，写在元素符号右下角，如 H₂O 不可写成 H2O 的 2 平齐",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c1-0009"
+    ]
+  }
+]

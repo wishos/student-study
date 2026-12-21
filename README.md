@@ -2,7 +2,7 @@
 
 面向上海版中学的**静态学习内容 + 中考题型展示**平台。以知识点为最小单元、以教材目录为骨架、以中考题型为练习入口，不记录作答、不计算掌握度。
 
-数学（沪教版·五四制·2024）为首个落地子项目，覆盖六至九年级；物理为第二个子项目，覆盖八年级。后续学科复用同一套知识点图谱、内容契约与展示方式。
+数学（沪教版·五四制·2024）为首个落地子项目，覆盖六至九年级；物理（沪科版·五四制·2024）覆盖八年级；化学（沪教版·上海五四制·2024）覆盖八至九年级。后续学科复用同一套知识点图谱、内容契约与展示方式。
 
 > 在线预览：https://shanghai-math-study.app.workbuddy.host/?sharecode=HRO3YR4CGX
 
@@ -12,6 +12,7 @@
 |---|---|---|---|---|---|
 | 数学 | 沪教版五四制 2024 | 6–9 年级 | 140 | 291 | 948 |
 | 物理 | 沪科版五四制 2024 | 8 年级 | 41 | 82 | 246 |
+| 化学 | 沪教版上海五四制 2024 | 8–9 年级 | 37 | 74 | 222 |
 
 ## 功能
 
@@ -57,6 +58,7 @@ lib/                     内容加载、类型定义、路由辅助
 content/                 内容数据（按学科/版本/年级/学期/章节/知识点组织）
   math/sh-jh-2024-54/
   physics/sh-jh-2024-54/
+  chemistry/sh-jh-2024-54/
 scripts/                 内容生成、校验与构建部署脚本
   data/                  各学期教学要素数据
 docs/                    产品设计文档
@@ -78,6 +80,6 @@ content/{subject}/{edition}/{grade}/{semester}/{chapter}/{kp-slug}/
 └── scaffold.md       脚手架素材：提问阶梯与针对性追问
 ```
 
-新增内容由 `scripts/data/` 下的学期数据驱动，`scripts/gen_semester.py` 生成内容包，`scripts/generate_catalogs.py` / `generate_physics_catalogs.py` 生成教材目录，`scripts/validate_all.py` 做全量校验。
+新增内容由 `scripts/data/` 下的学期数据驱动，`scripts/gen_semester.py` 生成内容包，`scripts/generate_catalogs.py` / `generate_physics_catalogs.py` / `generate_chemistry_catalogs.py` 生成各学科教材目录，`scripts/validate_all.py` 做全量校验。
 
 详细规范见 `docs/ARCHITECTURE.md` 与 `docs/CONTENT_RULES.md`。

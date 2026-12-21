@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8b-c3-0001",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "质量守恒定律指出：参加化学反应的各物质的________总和，等于反应后生成的各物质的质量总和。",
+    "answer": "质量",
+    "scaffold_hints": [
+      "L1 回忆定律表述。",
+      "L2 关键词是质量。",
+      "L3 质量守恒定律的关键词是「质量总和」相等，且强调「参加反应」的各物质。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c3-0002",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c3-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "化学反应前后，一定不变的是（　）\nA. 分子种类　B. 物质种类　C. 原子种类　D. 分子数目",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 分析变与不变。",
+      "L2 原子种类数目不变。",
+      "L3 化学反应前后原子种类、数目、质量都不变；分子种类、物质种类一定改变，分子数目可能改变。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c3-0003",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c3-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "用红磷燃烧验证质量守恒定律，若装置不密闭，称量结果会（　）\nA. 偏大　B. 偏小　C. 不变　D. 无法称量",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 分析气体参与的影响。",
+      "L2 氧气参与反应使固体质量增加，但敞口体系若生成物逸散则复杂",
+      "L3 红磷燃烧消耗空气中的氧气，敞口时外界氧气进入未被计入，若按固体称量会变化；有气体参与应在密闭体系中验证，否则结果不可靠。中学标准结论：敞口装置称量结果不准确。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c3-0004",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "从微观角度解释质量守恒定律成立的原因。",
+    "answer": "化学反应前后原子的种类、数目、质量都不变，只是重新组合，故总质量守恒",
+    "scaffold_hints": [
+      "L1 从原子层面分析。",
+      "L2 原子是守恒的基础。",
+      "L3 化学反应的实质是原子重新组合。反应前后原子的种类、数目、质量都没有改变，所以各物质的质量总和必然守恒。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c3-0005",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c3-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "某同学认为「蜡烛燃烧后质量变小，说明质量不守恒」。请设计实验说明这一看法错在哪里。",
+    "answer": "在密闭容器中燃烧蜡烛并称量反应前后总质量，验证守恒；敞开时气体逸散才表观变小",
+    "scaffold_hints": [
+      "L1 考虑气体逸散的影响。",
+      "L2 密闭体系验证守恒。",
+      "L3 错误在于忽略蜡烛燃烧生成CO₂和水蒸气逸散到空气中。实验：在密闭容器中燃烧蜡烛，称量反应前后总质量，若相等则证明守恒；敞开体系因产物逸散才表观变小。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c3-0006",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "质量守恒定律是书写____________和进行化学计算的理论基础。",
+    "answer": "化学方程式",
+    "scaffold_hints": [
+      "L1 回忆定律应用。",
+      "L2 方程式依据守恒。",
+      "L3 化学方程式必须配平，其理论依据就是质量守恒定律；化学计算也以此为基础。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

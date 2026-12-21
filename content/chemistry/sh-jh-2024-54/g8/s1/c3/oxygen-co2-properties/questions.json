@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8a-c3-0007",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "检验一瓶气体是否为氧气，最可靠的方法是（　）\nA. 闻气味　B. 看颜色　C. 伸入带火星木条　D. 倒入石灰水",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 回忆氧气的检验。",
+      "L2 氧气使带火星木条复燃。",
+      "L3 氧气能使带火星的木条复燃，是其特性的检验方法；氧气无色无味，石灰水用于检验CO₂。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0008",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "二氧化碳能使澄清石灰水变浑浊，是因为生成了____________（填物质名称）。",
+    "answer": "碳酸钙",
+    "scaffold_hints": [
+      "L1 回忆CO₂与石灰水反应。",
+      "L2 生成难溶的碳酸钙沉淀。",
+      "L3 CO₂与氢氧化钙反应生成难溶的碳酸钙沉淀和水，使石灰水变浑浊。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0009",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "二氧化碳能用于灭火，主要利用了它的哪些性质（　）\nA. 密度小、可燃　B. 密度比空气大、不支持燃烧　C. 有味、有毒　D. 易溶于水、助燃",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 联系性质与用途。",
+      "L2 密度大可覆盖、不助燃可隔绝氧气。",
+      "L3 CO₂密度比空气大，能覆盖在可燃物表面，且本身不燃烧、不支持燃烧，从而隔绝氧气灭火。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0010",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "向盛有二氧化碳的软塑料瓶中倒入少量水，立即旋紧瓶盖振荡，瓶子变瘪。解释这一现象。",
+    "answer": "CO₂溶于水使瓶内气体减少、气压降低，外界大气压把瓶子压瘪",
+    "scaffold_hints": [
+      "L1 从气体量与压强分析。",
+      "L2 CO₂溶于水→瓶内压强减小。",
+      "L3 CO₂能溶于水，振荡后大量CO₂溶解，瓶内气体量减少、压强降低，小于外界大气压，瓶子被压瘪。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0011",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "设计实验比较氧气和二氧化碳的某些性质（至少两点），写出操作与现象。",
+    "answer": "带火星木条（O₂复燃、CO₂熄灭）；澄清石灰水（CO₂浑浊、O₂无变化）",
+    "scaffold_hints": [
+      "L1 选能区分二者的特征反应。",
+      "L2 利用助燃性与石灰水反应差异。",
+      "L3 ①伸入带火星木条：氧气中复燃，二氧化碳中熄灭（说明O₂助燃、CO₂不助燃）；②倒入澄清石灰水振荡：二氧化碳中变浑浊，氧气中无变化（说明CO₂能与石灰水反应）。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0012",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 4,
+    "stem": "关于氧气和二氧化碳，下列说法正确的是（　）\nA. 都有毒　B. 都能使石灰水变浑浊　C. 氧气可供给呼吸，二氧化碳不能供给呼吸　D. 都支持燃烧",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 逐项比较二者性质。",
+      "L2 氧气供呼吸，CO₂不供呼吸。",
+      "L3 氧气能供给呼吸；二氧化碳不能供给呼吸（浓度高会窒息）。二者都无毒，只有CO₂使石灰水浑浊，只有O₂支持燃烧。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

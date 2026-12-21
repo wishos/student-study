@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8a-c3-001",
+    "kp_id": "chemistry-sh2024-g8a-c3-kp01",
+    "wrong_pattern": "把空气中氧气含量记成质量分数",
+    "root_cause": "混淆体积分数与质量分数",
+    "fix_strategy": "教材给的是体积分数约21%（约1/5）",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c3-0001"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8a-c3-002",
+    "kp_id": "chemistry-sh2024-g8a-c3-kp01",
+    "wrong_pattern": "测氧实验中红磷量不足或装置漏气仍得正确结论",
+    "root_cause": "未理解实验误差来源",
+    "fix_strategy": "红磷不足、漏气、未冷却就读数都会使结果偏小",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c3-0003"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8b-c1-005",
+    "kp_id": "chemistry-sh2024-g8b-c1-kp03",
+    "wrong_pattern": "说「水由氢气和氧气组成」",
+    "root_cause": "混淆物质组成（元素）与混合物",
+    "fix_strategy": "水由氢元素和氧元素组成，是纯净物，不含氢气氧气",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c1-0014"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8b-c1-006",
+    "kp_id": "chemistry-sh2024-g8b-c1-kp03",
+    "wrong_pattern": "把氢气氧气体积比写成质量比",
+    "root_cause": "混淆体积比与质量比",
+    "fix_strategy": "体积比H₂:O₂=2:1，质量比为1:8",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c1-0015"
+    ]
+  }
+]

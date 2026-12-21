@@ -1,0 +1,111 @@
+{
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 1,
+  "research_date": "2026-12-21",
+  "source_doc": "docs/research/textbook-catalog-2024-chemistry.md",
+  "cohorts": {
+    "2028届起": "全新教材（本目录适用；化学自八年级起独立分科）"
+  },
+  "chapters": [
+    {
+      "code": "c1",
+      "title": "专题1 化学使生活更美好",
+      "sections": [
+        {
+          "no": "1.1",
+          "title": "开启化学之门",
+          "kp_ids": [
+            "chemistry-sh2024-g8a-c1-kp01"
+          ]
+        },
+        {
+          "no": "1.2",
+          "title": "通用的化学语言",
+          "kp_ids": [
+            "chemistry-sh2024-g8a-c1-kp02"
+          ]
+        },
+        {
+          "no": "实践",
+          "title": "生活垃圾的分类与回收利用",
+          "kp_ids": [
+            "chemistry-sh2024-g8a-c1-kp03"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c2",
+      "title": "专题2 体验化学实验探究",
+      "sections": [
+        {
+          "no": "2.1",
+          "title": "走进化学实验室",
+          "kp_ids": [
+            "chemistry-sh2024-g8a-c2-kp01"
+          ]
+        },
+        {
+          "no": "2.2",
+          "title": "学习开展化学实验探究",
+          "kp_ids": [
+            "chemistry-sh2024-g8a-c2-kp02"
+          ]
+        },
+        {
+          "no": "实践",
+          "title": "微型空气质量检测站的组装与使用",
+          "kp_ids": [
+            "chemistry-sh2024-g8a-c2-kp03"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c3",
+      "title": "专题3 空气、氧气、二氧化碳",
+      "sections": [
+        {
+          "no": "3.1",
+          "title": "空气的成分",
+          "kp_ids": [
+            "chemistry-sh2024-g8a-c3-kp01"
+          ]
+        },
+        {
+          "no": "3.2",
+          "title": "氧气和二氧化碳的性质",
+          "kp_ids": [
+            "chemistry-sh2024-g8a-c3-kp02"
+          ]
+        },
+        {
+          "no": "3.3",
+          "title": "氧气和二氧化碳的制备",
+          "kp_ids": [
+            "chemistry-sh2024-g8a-c3-kp03"
+          ]
+        },
+        {
+          "no": "实践",
+          "title": "简易供氧器的设计与制作",
+          "kp_ids": [
+            "chemistry-sh2024-g8a-c3-kp04"
+          ]
+        }
+      ]
+    }
+  ],
+  "version_diff": [
+    {
+      "old": "全国版沪教版化学按第1章开启化学之门…第9章编排（章—节结构）",
+      "new": "上海五四制沪教版按主题—专题—课题编排：八上专题1-3、八下专题4-6、九上专题7-8、九下专题9-10"
+    }
+  ],
+  "pending_verification": [
+    "课题精确用字以纸质教材为准",
+    "化学自八年级起独立分科，六、七年级为科学课，本学科不建 g6/g7"
+  ]
+}

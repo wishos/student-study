@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g9a-c1-007",
+    "kp_id": "chemistry-sh2024-g9a-c1-kp04",
+    "wrong_pattern": "认为海水晒盐是降温结晶",
+    "root_cause": "混淆两种结晶方法的适用条件",
+    "fix_strategy": "食盐溶解度受温度影响小，晒盐靠蒸发结晶",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9a-c1-0019"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g9a-c1-008",
+    "kp_id": "chemistry-sh2024-g9a-c1-kp04",
+    "wrong_pattern": "认为结晶后得到的盐就是纯净物",
+    "root_cause": "忽略晶体仍可能含杂质",
+    "fix_strategy": "粗盐含泥沙和可溶性杂质，需提纯才能得到较纯的盐",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9a-c1-0021"
+    ]
+  }
+]

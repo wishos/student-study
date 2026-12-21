@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g9a-c2-0007",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列反应属于中和反应的是（　）\nA. 铁与盐酸　B. 二氧化碳与石灰水　C. 盐酸与氢氧化钠　D. 碳酸钙高温分解",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找酸与碱生成盐和水的反应。",
+      "L2 中和反应是酸+碱。",
+      "L3 盐酸与氢氧化钠反应生成氯化钠和水，是中和反应；铁与盐酸是置换，其余不是酸碱反应。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0008",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "酸与碱作用生成________和水的反应，叫做中和反应。",
+    "answer": "盐",
+    "scaffold_hints": [
+      "L1 回忆中和反应定义。",
+      "L2 酸+碱→盐+水。",
+      "L3 中和反应是酸与碱反应生成盐和水，其实质是H⁺与OH⁻结合生成水。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0009",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "用稀盐酸除铁锈（主要成分Fe₂O₃），反应的化学方程式正确的是（　）\nA. Fe₂O₃+HCl→FeCl₂+H₂O　B. Fe₂O₃+6HCl→2FeCl₃+3H₂O　C. Fe₂O₃+3HCl→FeCl₃+H₂O　D. Fe₂O₃+NaCl→FeCl₃+NaOH",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 注意配平与铁的价态。",
+      "L2 Fe₂O₃中铁为+3价，生成FeCl₃。",
+      "L3 铁锈Fe₂O₃中铁为+3价，与盐酸反应生成氯化铁FeCl₃和水，配平后为Fe₂O₃+6HCl→2FeCl₃+3H₂O。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0010",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "复分解反应发生的条件是什么？请各举一例说明。",
+    "answer": "两种化合物交换成分后有沉淀、气体或水生成时反应发生",
+    "scaffold_hints": [
+      "L1 从生成物特征回答。",
+      "L2 沉淀/气体/水三者具其一。",
+      "L3 复分解反应发生的条件是交换成分后有沉淀、气体或水生成。例如：NaCl+AgNO₃→AgCl↓+NaNO₃（生成沉淀）；Na₂CO₃+2HCl→2NaCl+H₂O+CO₂↑（生成气体和水）；HCl+NaOH→NaCl+H₂O（生成水）。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0011",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "胃酸（含盐酸）过多时可服用含氢氧化铝的药物。请写出反应的化学方程式，并说明为什么不用氢氧化钠。",
+    "answer": "Al(OH)₃+3HCl→AlCl₃+3H₂O；NaOH腐蚀性强，不能服用",
+    "scaffold_hints": [
+      "L1 联系中和反应与安全性。",
+      "L2 氢氧化铝碱性弱、无强腐蚀性。",
+      "L3 反应：Al(OH)₃+3HCl→AlCl₃+3H₂O，中和多余胃酸。氢氧化铝碱性弱、对胃刺激小；氢氧化钠是强碱、腐蚀性极强，会损伤消化道，故不能使用。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g9a-c2-0012",
+    "kp_ids": [
+      "chemistry-sh2024-g9a-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列物质中，属于盐的是（　）\nA. 氢氧化钠　B. 硫酸　C. 碳酸钠　D. 氧化钙",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找金属离子与酸根构成的化合物。",
+      "L2 盐=金属离子+酸根离子。",
+      "L3 碳酸钠由钠离子和碳酸根离子构成，属盐；氢氧化钠是碱，硫酸是酸，氧化钙是氧化物。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g9a-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

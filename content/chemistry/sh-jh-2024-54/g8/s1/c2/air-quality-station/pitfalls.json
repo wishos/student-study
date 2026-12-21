@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8a-c2-005",
+    "kp_id": "chemistry-sh2024-g8a-c2-kp03",
+    "wrong_pattern": "把传感器读数当成绝对准确值",
+    "root_cause": "忽略仪器误差与校准",
+    "fix_strategy": "读数需校准并多次取平均，注意误差范围",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c2-0014"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8a-c2-006",
+    "kp_id": "chemistry-sh2024-g8a-c2-kp03",
+    "wrong_pattern": "认为CO₂浓度高就是空气有毒污染",
+    "root_cause": "混淆CO₂与有毒污染物",
+    "fix_strategy": "CO₂本身无毒，浓度高主要反映通风不良，与CO等有毒气体不同",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c2-0015"
+    ]
+  }
+]

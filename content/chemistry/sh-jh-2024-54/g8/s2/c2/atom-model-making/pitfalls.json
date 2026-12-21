@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8b-c2-007",
+    "kp_id": "chemistry-sh2024-g8b-c2-kp04",
+    "wrong_pattern": "制作模型时随意改变原子个数比",
+    "root_cause": "违背化学式事实",
+    "fix_strategy": "严格按化学式确定原子种类和个数比，如H₂O为2氢1氧",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c2-0019"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8b-c2-008",
+    "kp_id": "chemistry-sh2024-g8b-c2-kp04",
+    "wrong_pattern": "把模型当成真实结构的完全复制",
+    "root_cause": "忽略模型的简化性",
+    "fix_strategy": "模型是抓主要特征的近似，不代表真实大小与运动细节",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c2-0021"
+    ]
+  }
+]

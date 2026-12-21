@@ -1,0 +1,22 @@
+{
+  "id": "chemistry-sh2024-g9b-c2-kp02",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 2,
+  "chapter": "专题10 化学与人类社会进步",
+  "title": "健康生活离不开化学",
+  "prerequisites": [
+    "chemistry-sh2024-g9a-c2-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "营养元素",
+    "食品添加剂",
+    "药物",
+    "有害物质",
+    "化学与健康"
+  ],
+  "source": "沪教版（上海五四制·2024）九下 专题10 课题2 健康生活离不开化学"
+}

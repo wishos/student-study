@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8a-c3-0019",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "简易供氧器中控制产氧速率的常用方法是（　）\nA. 多加催化剂　B. 控制反应物的滴加速度　C. 升高到任意高温　D. 密封所有出口",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 从可控性角度思考。",
+      "L2 控制反应物接触速率即可控产氧。",
+      "L3 通过控制液体反应物滴加速度可平稳调节产氧速率；多加催化剂或高温会使反应过快失控，密封出口有危险。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0020",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "供氧器输出的氧气通常要经过____________装置除去杂质，并进行湿润以免刺激呼吸道。",
+    "answer": "净化（洗气）",
+    "scaffold_hints": [
+      "L1 回忆供氧器模块。",
+      "L2 先净化再湿润。",
+      "L3 发生装置产生的气体可能夹带杂质或粉尘，需经洗气净化，再湿润后输出使用。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0021",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么简易供氧器要设置防倒吸的安全瓶？",
+    "answer": "防止停止制气或压强变化时液体倒流进入热的反应装置，避免危险",
+    "scaffold_hints": [
+      "L1 从压强变化分析。",
+      "L2 倒吸会引起装置破裂等危险。",
+      "L3 当制气停止或温度下降使装置内压强减小时，水可能倒流进入仍在发热的反应容器，导致破裂或危险；安全瓶可缓冲、防止倒吸。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0022",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "为高原旅行设计一个便携式简易供氧方案，说明原理、装置组成与两项安全措施。",
+    "answer": "用过氧化物催化分解产氧；发生+净化+湿润+输出；防倒吸、控制放热、防泄漏",
+    "scaffold_hints": [
+      "L1 从原理到装置到安全。",
+      "L2 兼顾便携、可控与安全。",
+      "L3 原理：过氧化氢在二氧化锰催化下分解放氧。装置：小型发生瓶（可控滴加）+洗气净化+湿润+导气管面罩。安全措施：设安全瓶防倒吸、控制滴加速度防剧烈放热与过量、检查气密性防泄漏。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0023",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "供氧器中使用催化剂的作用是（　）\nA. 增加氧气总量　B. 加快反应、使产氧平稳可控　C. 改变氧气性质　D. 被消耗掉",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 回忆催化剂作用。",
+      "L2 催化剂改变速率不改变产量。",
+      "L3 催化剂加快反应速率、使产氧更易控制，但不改变最终氧气总量，反应前后自身不变。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8a-c3-0024",
+    "kp_ids": [
+      "chemistry-sh2024-g8a-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 4,
+    "stem": "评价一个简易供氧器优劣，可从产氧速率可控性、气体纯度、____________和便携性等角度进行。",
+    "answer": "安全性",
+    "scaffold_hints": [
+      "L1 从多维度评价装置。",
+      "L2 安全是重要指标。",
+      "L3 评价供氧器应综合考虑产氧可控性、气体纯度、安全性（防倒吸、防泄漏、防过热）和便携性、成本等。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8a-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

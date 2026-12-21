@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8b-c1-003",
+    "kp_id": "chemistry-sh2024-g8b-c1-kp02",
+    "wrong_pattern": "认为过滤后的水就是纯净水",
+    "root_cause": "忽略可溶性杂质仍在",
+    "fix_strategy": "过滤只除不溶物，要得纯净水需蒸馏",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c1-0008"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8b-c1-004",
+    "kp_id": "chemistry-sh2024-g8b-c1-kp02",
+    "wrong_pattern": "把蒸馏与过滤的净化程度排反",
+    "root_cause": "不了解各方法原理差异",
+    "fix_strategy": "蒸馏净化程度最高，过滤较低",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c1-0010"
+    ]
+  }
+]

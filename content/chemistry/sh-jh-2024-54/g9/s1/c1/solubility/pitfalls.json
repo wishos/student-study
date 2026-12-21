@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g9a-c1-003",
+    "kp_id": "chemistry-sh2024-g9a-c1-kp02",
+    "wrong_pattern": "说饱和溶液就是浓溶液",
+    "root_cause": "混淆饱和（能否再溶）与浓稀（溶质多少）",
+    "fix_strategy": "饱和与浓稀是两个概念，饱和溶液不一定浓",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9a-c1-0008"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g9a-c1-004",
+    "kp_id": "chemistry-sh2024-g9a-c1-kp02",
+    "wrong_pattern": "认为所有固体溶解度都随温度升高而增大",
+    "root_cause": "以偏概全，忽略例外",
+    "fix_strategy": "多数固体如此，但熟石灰等少数物质溶解度随温度升高而减小",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9a-c1-0010"
+    ]
+  }
+]

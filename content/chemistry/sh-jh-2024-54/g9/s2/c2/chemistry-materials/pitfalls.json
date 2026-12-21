@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g9b-c2-005",
+    "kp_id": "chemistry-sh2024-g9b-c2-kp03",
+    "wrong_pattern": "认为合金是纯净物",
+    "root_cause": "合金是金属与其他物质熔合的混合物",
+    "fix_strategy": "合金属于混合物，性能往往优于纯金属",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9b-c2-0014"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g9b-c2-006",
+    "kp_id": "chemistry-sh2024-g9b-c2-kp03",
+    "wrong_pattern": "把所有塑料都归为热固性",
+    "root_cause": "混淆两类塑料受热行为",
+    "fix_strategy": "聚乙烯等受热熔化可重塑是热塑性，电木等一次成型是热固性",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9b-c2-0016"
+    ]
+  }
+]

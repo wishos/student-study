@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8b-c1-007",
+    "kp_id": "chemistry-sh2024-g8b-c1-kp04",
+    "wrong_pattern": "认为自制净水器净化后的水可直接饮用",
+    "root_cause": "忽略杀菌与可溶性杂质",
+    "fix_strategy": "净化后仍需煮沸或消毒，不能保证直饮",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c1-0020"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8b-c1-008",
+    "kp_id": "chemistry-sh2024-g8b-c1-kp04",
+    "wrong_pattern": "把净水材料顺序随意堆放",
+    "root_cause": "未按颗粒大小分层，影响过滤效果",
+    "fix_strategy": "应按颗粒由大到小分层，先粗滤后精滤",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8b-c1-0019"
+    ]
+  }
+]

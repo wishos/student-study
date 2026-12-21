@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-chemistry-g8b-c2-0019",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "制作水分子（H₂O）模型时，氢、氧原子的个数比应为（　）\nA. 1:1　B. 2:1　C. 1:2　D. 3:1",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 根据化学式确定个数比。",
+      "L2 H₂O表示2氢1氧。",
+      "L3 水的化学式H₂O表示一个水分子含2个氢原子和1个氧原子，故氢氧个数比为2:1。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0020",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "用模型表示化学变化时，反应前后原子的种类和________不变，只是重新组合。",
+    "answer": "数目",
+    "scaffold_hints": [
+      "L1 联系质量守恒的微观本质。",
+      "L2 原子种类数目都不变。",
+      "L3 化学变化中原子分成后重新组合，原子的种类和数目都不改变，只是结合方式变化。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0021",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "关于科学模型，下列说法正确的是（　）\nA. 模型与真实结构完全相同　B. 模型一旦建立就不再改变　C. 模型是对原型的简化和近似　D. 模型没有科学价值",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 理解模型的本质。",
+      "L2 模型是简化的近似。",
+      "L3 模型是对原型的简化和近似，会随认识深入而修正，具有重要科学价值，但不等同于真实结构。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0022",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用球棍模型表示「氢气在氧气中燃烧生成水」时，如何体现质量守恒定律？",
+    "answer": "保证反应前后各类原子的个数相等，只是重新组合成水分子",
+    "scaffold_hints": [
+      "L1 从原子守恒角度说明。",
+      "L2 原子种类数目不变即守恒。",
+      "L3 制作时数清反应物中H、O原子总数，生成的水分子中H、O原子总数与之相等，只是原子重新组合，体现反应前后原子种类、数目不变，即质量守恒。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0023",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "制作氧气（O₂）、二氧化碳（CO₂）和水（H₂O）的分子模型，并说明制作依据与模型的局限。",
+    "answer": "按化学式确定原子种类个数与连接；局限是简化、不反映真实大小与电子运动",
+    "scaffold_hints": [
+      "L1 依据化学式制作并反思。",
+      "L2 个数比与连接方式要正确。",
+      "L3 依据化学式：O₂为两个氧原子相连，CO₂为一个碳连两个氧（直线形），H₂O为一个氧连两个氢（V形）。原子个数比和连接方式要符合事实。局限：模型是简化的静态近似，不能反映原子真实大小、电子运动和动态变化。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-chemistry-g8b-c2-0024",
+    "kp_ids": [
+      "chemistry-sh2024-g8b-c2-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "科学史上原子模型不断演进（道尔顿→汤姆孙→卢瑟福），这说明（　）\nA. 科学模型会被新证据修正完善　B. 科学家可以随意想象　C. 模型没有依据　D. 早期模型毫无价值",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 理解科学模型的发展性。",
+      "L2 模型随证据修正。",
+      "L3 原子模型的演进说明科学模型会随新证据不断修正完善；早期模型在当时有重要价值，并非随意想象。选A。"
+    ],
+    "pitfall_ids": [
+      "pf-chemistry-g8b-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

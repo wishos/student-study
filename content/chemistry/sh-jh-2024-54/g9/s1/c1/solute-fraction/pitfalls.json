@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g9a-c1-005",
+    "kp_id": "chemistry-sh2024-g9a-c1-kp03",
+    "wrong_pattern": "把溶液质量当成溶剂质量计算",
+    "root_cause": "忘记溶液=溶质+溶剂",
+    "fix_strategy": "质量分数=溶质/(溶质+溶剂)×100%",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9a-c1-0013"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g9a-c1-006",
+    "kp_id": "chemistry-sh2024-g9a-c1-kp03",
+    "wrong_pattern": "稀释时认为溶质质量也改变",
+    "root_cause": "误以为加水稀释溶质变少",
+    "fix_strategy": "稀释只加溶剂，溶质质量不变",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9a-c1-0015"
+    ]
+  }
+]

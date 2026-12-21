@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g8a-c3-005",
+    "kp_id": "chemistry-sh2024-g8a-c3-kp03",
+    "wrong_pattern": "用浓盐酸或硫酸与大理石制二氧化碳",
+    "root_cause": "浓盐酸挥发使气体不纯、硫酸生成微溶硫酸钙覆盖阻止反应",
+    "fix_strategy": "用稀盐酸与大理石（石灰石）制CO₂",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c3-0014"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g8a-c3-006",
+    "kp_id": "chemistry-sh2024-g8a-c3-kp03",
+    "wrong_pattern": "收集二氧化碳用排水法",
+    "root_cause": "忽略CO₂能溶于水",
+    "fix_strategy": "CO₂能溶于水，应使用向上排空气法收集",
+    "countermeasure_q_ids": [
+      "q-chemistry-g8a-c3-0015"
+    ]
+  }
+]

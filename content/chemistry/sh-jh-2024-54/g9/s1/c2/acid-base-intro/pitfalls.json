@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-chemistry-g9a-c2-001",
+    "kp_id": "chemistry-sh2024-g9a-c2-kp01",
+    "wrong_pattern": "认为能使石蕊变红的一定是酸溶液",
+    "root_cause": "酸性溶液不等于酸（某些盐也显酸性）",
+    "fix_strategy": "显酸性只能说明含较多H⁺，可能是酸或某些盐溶液",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9a-c2-0002"
+    ]
+  },
+  {
+    "id": "pf-chemistry-g9a-c2-002",
+    "kp_id": "chemistry-sh2024-g9a-c2-kp01",
+    "wrong_pattern": "把pH=0理解为没有酸性",
+    "root_cause": "不理解pH越小酸性越强",
+    "fix_strategy": "pH=0是酸性很强，pH范围通常0-14，越小酸性越强",
+    "countermeasure_q_ids": [
+      "q-chemistry-g9a-c2-0004"
+    ]
+  }
+]

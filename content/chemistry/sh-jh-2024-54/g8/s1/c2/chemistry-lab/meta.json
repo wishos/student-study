@@ -1,0 +1,21 @@
+{
+  "id": "chemistry-sh2024-g8a-c2-kp01",
+  "subject": "chemistry",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 1,
+  "chapter": "专题2 体验化学实验探究",
+  "title": "走进化学实验室",
+  "prerequisites": [
+    "chemistry-sh2024-g8a-c1-kp01"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "实验仪器",
+    "药品取用",
+    "安全规范",
+    "加热"
+  ],
+  "source": "沪教版（上海五四制·2024）八上 专题2 课题1 走进化学实验室"
+}
