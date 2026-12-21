@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g7a-c2-007",
+    "kp_id": "english-sh2024-g7a-c2-kp04",
+    "wrong_pattern": "把 sign 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 sign 与 exit",
+    "fix_strategy": "sign 的正确含义是「标志」，结合例句记忆：You may use this sign.",
+    "countermeasure_q_ids": [
+      "q-english-g7a-c2-0019"
+    ]
+  },
+  {
+    "id": "pf-english-g7a-c2-008",
+    "kp_id": "english-sh2024-g7a-c2-kp04",
+    "wrong_pattern": "情态动词 may 表许可 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：may + 动词原形，表示「可以」请求许可。套用例句结构：You may use this sign.",
+    "countermeasure_q_ids": [
+      "q-english-g7a-c2-0021"
+    ]
+  }
+]

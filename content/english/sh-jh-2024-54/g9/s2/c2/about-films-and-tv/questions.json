@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g9b-c2-0007",
+    "kp_ids": [
+      "english-sh2024-g9b-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “film” 的中文意思是（　）\nA. 导演　B. 演员　C. 电影　D. 银幕",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 All about films and TV，先想 film 属于哪一类词。",
+      "L2 回忆核心词汇表：film = 电影。",
+      "L3 film 意为「电影」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g9b-c2-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）9年级第2学期 Module 2 Recreation and entertainment · All about films and TV，All about films and TV）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g9b-c2-0008",
+    "kp_ids": [
+      "english-sh2024-g9b-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：电影 → ________（本单元核心词）",
+    "answer": "film",
+    "scaffold_hints": [
+      "L1 看中文义「电影」，回忆对应的英文词。",
+      "L2 核心词汇表中 电影 对应 film。",
+      "L3 答案为 film，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g9b-c2-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）9年级第2学期 Module 2 Recreation and entertainment · All about films and TV，All about films and TV）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g9b-c2-0009",
+    "kp_ids": [
+      "english-sh2024-g9b-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “被动语态表制作” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「被动语态表制作」。",
+      "L2 is/are made 表示被制作",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g9b-c2-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）9年级第2学期 Module 2 Recreation and entertainment · All about films and TV，All about films and TV）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g9b-c2-0010",
+    "kp_ids": [
+      "english-sh2024-g9b-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：导演 → ________；并写出 film 的词义 ________。",
+    "answer": "director；电影",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 导演 的英文。",
+      "L2 导演 对应 director；film 意为「电影」。",
+      "L3 依次为 director 与「电影」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g9b-c2-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）9年级第2学期 Module 2 Recreation and entertainment · All about films and TV，All about films and TV）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g9b-c2-0011",
+    "kp_ids": [
+      "english-sh2024-g9b-c2-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 film 和 director 各造一个句子，并说明 被动语态表制作 的作用。",
+    "answer": "示例：This film is made by a famous director.；被动语态表制作 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：is/are made 表示被制作。",
+      "L3 参考例句 This film is made by a famous director.，用 film（电影）与 director（导演）造句，并指出 被动语态表制作 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g9b-c2-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）9年级第2学期 Module 2 Recreation and entertainment · All about films and TV，All about films and TV）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g9b-c2-0012",
+    "kp_ids": [
+      "english-sh2024-g9b-c2-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “All about films and TV”，写 3—5 句话的小短文，至少使用 film、director 两个核心词，并正确运用 被动语态表制作。",
+    "answer": "要点：含 film（电影）、director（导演）；正确运用 被动语态表制作；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 All about films and TV 要表达的要点，再选核心词。",
+      "L2 布局：用 film/director 展开，遵循「is/are made 表示被制作」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 film、director，并运用 被动语态表制作（is/are made 表示被制作），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g9b-c2-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）9年级第2学期 Module 2 Recreation and entertainment · All about films and TV，All about films and TV）",
+    "edition": "sh-jh-2024-54"
+  }
+]

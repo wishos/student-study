@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g8b-c3-001",
+    "kp_id": "english-sh2024-g8b-c3-kp01",
+    "wrong_pattern": "把 travel 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 travel 与 experience",
+    "fix_strategy": "travel 的正确含义是「旅行」，结合例句记忆：I have travelled to many places.",
+    "countermeasure_q_ids": [
+      "q-english-g8b-c3-0001"
+    ]
+  },
+  {
+    "id": "pf-english-g8b-c3-002",
+    "kp_id": "english-sh2024-g8b-c3-kp01",
+    "wrong_pattern": "现在完成时 have been to 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：have been to 表示去过某地。套用例句结构：I have travelled to many places.",
+    "countermeasure_q_ids": [
+      "q-english-g8b-c3-0003"
+    ]
+  }
+]

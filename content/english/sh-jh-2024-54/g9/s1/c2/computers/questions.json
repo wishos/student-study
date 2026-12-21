@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g9a-c2-0001",
+    "kp_ids": [
+      "english-sh2024-g9a-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “computer” 的中文意思是（　）\nA. 使用　B. 信息　C. 电脑　D. 屏幕",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 Computers，先想 computer 属于哪一类词。",
+      "L2 回忆核心词汇表：computer = 电脑。",
+      "L3 computer 意为「电脑」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g9a-c2-001"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）9年级第1学期 Module 2 Computers vs humans · Computers，Computers）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g9a-c2-0002",
+    "kp_ids": [
+      "english-sh2024-g9a-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：电脑 → ________（本单元核心词）",
+    "answer": "computer",
+    "scaffold_hints": [
+      "L1 看中文义「电脑」，回忆对应的英文词。",
+      "L2 核心词汇表中 电脑 对应 computer。",
+      "L3 答案为 computer，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g9a-c2-001"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）9年级第1学期 Module 2 Computers vs humans · Computers，Computers）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g9a-c2-0003",
+    "kp_ids": [
+      "english-sh2024-g9a-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “被动语态表用途” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「被动语态表用途」。",
+      "L2 is/are used to do 表示被用于做",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g9a-c2-002"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）9年级第1学期 Module 2 Computers vs humans · Computers，Computers）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g9a-c2-0004",
+    "kp_ids": [
+      "english-sh2024-g9a-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：使用 → ________；并写出 computer 的词义 ________。",
+    "answer": "use；电脑",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 使用 的英文。",
+      "L2 使用 对应 use；computer 意为「电脑」。",
+      "L3 依次为 use 与「电脑」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g9a-c2-001"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）9年级第1学期 Module 2 Computers vs humans · Computers，Computers）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g9a-c2-0005",
+    "kp_ids": [
+      "english-sh2024-g9a-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 computer 和 use 各造一个句子，并说明 被动语态表用途 的作用。",
+    "answer": "示例：Computers are used to store information.；被动语态表用途 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：is/are used to do 表示被用于做。",
+      "L3 参考例句 Computers are used to store information.，用 computer（电脑）与 use（使用）造句，并指出 被动语态表用途 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g9a-c2-002"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）9年级第1学期 Module 2 Computers vs humans · Computers，Computers）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g9a-c2-0006",
+    "kp_ids": [
+      "english-sh2024-g9a-c2-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “Computers”，写 3—5 句话的小短文，至少使用 computer、use 两个核心词，并正确运用 被动语态表用途。",
+    "answer": "要点：含 computer（电脑）、use（使用）；正确运用 被动语态表用途；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 Computers 要表达的要点，再选核心词。",
+      "L2 布局：用 computer/use 展开，遵循「is/are used to do 表示被用于做」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 computer、use，并运用 被动语态表用途（is/are used to do 表示被用于做），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g9a-c2-002"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）9年级第1学期 Module 2 Computers vs humans · Computers，Computers）",
+    "edition": "sh-jh-2024-54"
+  }
+]

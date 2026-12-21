@@ -1,0 +1,90 @@
+{
+  "subject": "english",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "research_date": "2026-12-21",
+  "source_doc": "docs/research/textbook-catalog-english.md",
+  "cohorts": {
+    "六年级起分科": "英语自六年级（预备年级）起为独立学科，覆盖六至九年级八学期"
+  },
+  "chapters": [
+    {
+      "code": "c1",
+      "title": "Module 1 Myths, traditions and opinions",
+      "sections": [
+        {
+          "no": "Unit 1",
+          "title": "Ancient Greece",
+          "kp_ids": [
+            "english-sh2024-g9a-c1-kp01"
+          ]
+        },
+        {
+          "no": "Unit 2",
+          "title": "Traditional skills",
+          "kp_ids": [
+            "english-sh2024-g9a-c1-kp02"
+          ]
+        },
+        {
+          "no": "Unit 3",
+          "title": "Pets",
+          "kp_ids": [
+            "english-sh2024-g9a-c1-kp03"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c2",
+      "title": "Module 2 Computers vs humans",
+      "sections": [
+        {
+          "no": "Unit 4",
+          "title": "Computers",
+          "kp_ids": [
+            "english-sh2024-g9a-c2-kp01"
+          ]
+        },
+        {
+          "no": "Unit 5",
+          "title": "The human brain",
+          "kp_ids": [
+            "english-sh2024-g9a-c2-kp02"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c3",
+      "title": "Module 3 Fighting crime",
+      "sections": [
+        {
+          "no": "Unit 6",
+          "title": "Detectives",
+          "kp_ids": [
+            "english-sh2024-g9a-c3-kp01"
+          ]
+        },
+        {
+          "no": "Unit 7",
+          "title": "Escaping from kidnappers",
+          "kp_ids": [
+            "english-sh2024-g9a-c3-kp02"
+          ]
+        }
+      ]
+    }
+  ],
+  "version_diff": [
+    {
+      "old": "7B 旧版按 Food and drinks / Garden City / Change / Natural elements 编排",
+      "new": "现行修订版按 Garden City and its neighbours / Better future / Natural elements 编排；2024 新版六上起改为板块式 Unit 结构"
+    }
+  ],
+  "pending_verification": [
+    "单元内板块标题以纸质教材为准",
+    "2024 新版逐年铺开，本目录采用现行修订版 Module→Unit 结构保持八学期口径一致"
+  ]
+}

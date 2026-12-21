@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g7b-c2-007",
+    "kp_id": "english-sh2024-g7b-c2-kp04",
+    "wrong_pattern": "把 enjoyable 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 enjoyable 与 activity",
+    "fix_strategy": "enjoyable 的正确含义是「愉快的」，结合例句记忆：We have a more enjoyable school life.",
+    "countermeasure_q_ids": [
+      "q-english-g7b-c2-0019"
+    ]
+  },
+  {
+    "id": "pf-english-g7b-c2-008",
+    "kp_id": "english-sh2024-g7b-c2-kp04",
+    "wrong_pattern": "more + 形容词构成比较级 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：多音节形容词比较级用 more + 原级。套用例句结构：We have a more enjoyable school life.",
+    "countermeasure_q_ids": [
+      "q-english-g7b-c2-0021"
+    ]
+  }
+]

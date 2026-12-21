@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g8a-c3-0007",
+    "kp_ids": [
+      "english-sh2024-g8a-c3-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “win” 的中文意思是（　）\nA. 当…时候　B. 结尾　C. 赢　D. 读者",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 Nobody wins (II)，先想 win 属于哪一类词。",
+      "L2 回忆核心词汇表：win = 赢。",
+      "L3 win 意为「赢」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c3-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 3 Science fiction · Nobody wins (II)，Nobody wins (II)）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c3-0008",
+    "kp_ids": [
+      "english-sh2024-g8a-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：赢 → ________（本单元核心词）",
+    "answer": "win",
+    "scaffold_hints": [
+      "L1 看中文义「赢」，回忆对应的英文词。",
+      "L2 核心词汇表中 赢 对应 win。",
+      "L3 答案为 win，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c3-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 3 Science fiction · Nobody wins (II)，Nobody wins (II)）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c3-0009",
+    "kp_ids": [
+      "english-sh2024-g8a-c3-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “一般过去时与过去进行时结合” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「一般过去时与过去进行时结合」。",
+      "L2 长动作进行时用过去进行，打断动作用过去式",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c3-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 3 Science fiction · Nobody wins (II)，Nobody wins (II)）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c3-0010",
+    "kp_ids": [
+      "english-sh2024-g8a-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：当…时候 → ________；并写出 win 的词义 ________。",
+    "answer": "while；赢",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 当…时候 的英文。",
+      "L2 当…时候 对应 while；win 意为「赢」。",
+      "L3 依次为 while 与「赢」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c3-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 3 Science fiction · Nobody wins (II)，Nobody wins (II)）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c3-0011",
+    "kp_ids": [
+      "english-sh2024-g8a-c3-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 win 和 while 各造一个句子，并说明 一般过去时与过去进行时结合 的作用。",
+    "answer": "示例：While he was reading, the light went out.；一般过去时与过去进行时结合 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：长动作进行时用过去进行，打断动作用过去式。",
+      "L3 参考例句 While he was reading, the light went out.，用 win（赢）与 while（当…时候）造句，并指出 一般过去时与过去进行时结合 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c3-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 3 Science fiction · Nobody wins (II)，Nobody wins (II)）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c3-0012",
+    "kp_ids": [
+      "english-sh2024-g8a-c3-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “Nobody wins (II)”，写 3—5 句话的小短文，至少使用 win、while 两个核心词，并正确运用 一般过去时与过去进行时结合。",
+    "answer": "要点：含 win（赢）、while（当…时候）；正确运用 一般过去时与过去进行时结合；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 Nobody wins (II) 要表达的要点，再选核心词。",
+      "L2 布局：用 win/while 展开，遵循「长动作进行时用过去进行，打断动作用过去式」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 win、while，并运用 一般过去时与过去进行时结合（长动作进行时用过去进行，打断动作用过去式），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c3-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 3 Science fiction · Nobody wins (II)，Nobody wins (II)）",
+    "edition": "sh-jh-2024-54"
+  }
+]

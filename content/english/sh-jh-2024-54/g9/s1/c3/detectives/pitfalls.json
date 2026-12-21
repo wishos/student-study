@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g9a-c3-001",
+    "kp_id": "english-sh2024-g9a-c3-kp01",
+    "wrong_pattern": "把 detective 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 detective 与 crime",
+    "fix_strategy": "detective 的正确含义是「侦探」，结合例句记忆：The detective had found the clue.",
+    "countermeasure_q_ids": [
+      "q-english-g9a-c3-0001"
+    ]
+  },
+  {
+    "id": "pf-english-g9a-c3-002",
+    "kp_id": "english-sh2024-g9a-c3-kp01",
+    "wrong_pattern": "过去完成时 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：had + 过去分词，表示过去的过去。套用例句结构：The detective had found the clue.",
+    "countermeasure_q_ids": [
+      "q-english-g9a-c3-0003"
+    ]
+  }
+]

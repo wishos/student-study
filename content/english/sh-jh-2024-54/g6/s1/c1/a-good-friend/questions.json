@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g6a-c1-0007",
+    "kp_ids": [
+      "english-sh2024-g6a-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “friend” 的中文意思是（　）\nA. 同学　B. 乐于助人的　C. 朋友　D. 友善的",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 I have a good friend，先想 friend 属于哪一类词。",
+      "L2 回忆核心词汇表：friend = 朋友。",
+      "L3 friend 意为「朋友」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c1-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 1 Family and friends · I have a good friend，I have a good friend）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6a-c1-0008",
+    "kp_ids": [
+      "english-sh2024-g6a-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：朋友 → ________（本单元核心词）",
+    "answer": "friend",
+    "scaffold_hints": [
+      "L1 看中文义「朋友」，回忆对应的英文词。",
+      "L2 核心词汇表中 朋友 对应 friend。",
+      "L3 答案为 friend，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c1-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 1 Family and friends · I have a good friend，I have a good friend）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6a-c1-0009",
+    "kp_ids": [
+      "english-sh2024-g6a-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “人称代词主格与宾格” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「人称代词主格与宾格」。",
+      "L2 I/He/She 作主语，me/him/her 作宾语",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c1-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 1 Family and friends · I have a good friend，I have a good friend）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6a-c1-0010",
+    "kp_ids": [
+      "english-sh2024-g6a-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：同学 → ________；并写出 friend 的词义 ________。",
+    "answer": "classmate；朋友",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 同学 的英文。",
+      "L2 同学 对应 classmate；friend 意为「朋友」。",
+      "L3 依次为 classmate 与「朋友」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c1-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 1 Family and friends · I have a good friend，I have a good friend）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6a-c1-0011",
+    "kp_ids": [
+      "english-sh2024-g6a-c1-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 friend 和 classmate 各造一个句子，并说明 人称代词主格与宾格 的作用。",
+    "answer": "示例：She is my good friend.；人称代词主格与宾格 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：I/He/She 作主语，me/him/her 作宾语。",
+      "L3 参考例句 She is my good friend.，用 friend（朋友）与 classmate（同学）造句，并指出 人称代词主格与宾格 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c1-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 1 Family and friends · I have a good friend，I have a good friend）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6a-c1-0012",
+    "kp_ids": [
+      "english-sh2024-g6a-c1-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “I have a good friend”，写 3—5 句话的小短文，至少使用 friend、classmate 两个核心词，并正确运用 人称代词主格与宾格。",
+    "answer": "要点：含 friend（朋友）、classmate（同学）；正确运用 人称代词主格与宾格；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 I have a good friend 要表达的要点，再选核心词。",
+      "L2 布局：用 friend/classmate 展开，遵循「I/He/She 作主语，me/him/her 作宾语」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 friend、classmate，并运用 人称代词主格与宾格（I/He/She 作主语，me/him/her 作宾语），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c1-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 1 Family and friends · I have a good friend，I have a good friend）",
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g8a-c2-0007",
+    "kp_ids": [
+      "english-sh2024-g8a-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “encyclopaedia” 的中文意思是（　）\nA. 信息　B. 知识　C. 百科全书　D. 搜索",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 Encyclopaedias，先想 encyclopaedia 属于哪一类词。",
+      "L2 回忆核心词汇表：encyclopaedia = 百科全书。",
+      "L3 encyclopaedia 意为「百科全书」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c2-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 2 Amazing things · Encyclopaedias，Encyclopaedias）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c2-0008",
+    "kp_ids": [
+      "english-sh2024-g8a-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：百科全书 → ________（本单元核心词）",
+    "answer": "encyclopaedia",
+    "scaffold_hints": [
+      "L1 看中文义「百科全书」，回忆对应的英文词。",
+      "L2 核心词汇表中 百科全书 对应 encyclopaedia。",
+      "L3 答案为 encyclopaedia，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c2-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 2 Amazing things · Encyclopaedias，Encyclopaedias）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c2-0009",
+    "kp_ids": [
+      "english-sh2024-g8a-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “定语从句 who/which” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「定语从句 who/which」。",
+      "L2 who 指人，which 指物，引导定语从句",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c2-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 2 Amazing things · Encyclopaedias，Encyclopaedias）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c2-0010",
+    "kp_ids": [
+      "english-sh2024-g8a-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：信息 → ________；并写出 encyclopaedia 的词义 ________。",
+    "answer": "information；百科全书",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 信息 的英文。",
+      "L2 信息 对应 information；encyclopaedia 意为「百科全书」。",
+      "L3 依次为 information 与「百科全书」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c2-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 2 Amazing things · Encyclopaedias，Encyclopaedias）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c2-0011",
+    "kp_ids": [
+      "english-sh2024-g8a-c2-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 encyclopaedia 和 information 各造一个句子，并说明 定语从句 who/which 的作用。",
+    "answer": "示例：This is a book which tells stories.；定语从句 who/which 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：who 指人，which 指物，引导定语从句。",
+      "L3 参考例句 This is a book which tells stories.，用 encyclopaedia（百科全书）与 information（信息）造句，并指出 定语从句 who/which 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c2-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 2 Amazing things · Encyclopaedias，Encyclopaedias）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c2-0012",
+    "kp_ids": [
+      "english-sh2024-g8a-c2-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “Encyclopaedias”，写 3—5 句话的小短文，至少使用 encyclopaedia、information 两个核心词，并正确运用 定语从句 who/which。",
+    "answer": "要点：含 encyclopaedia（百科全书）、information（信息）；正确运用 定语从句 who/which；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 Encyclopaedias 要表达的要点，再选核心词。",
+      "L2 布局：用 encyclopaedia/information 展开，遵循「who 指人，which 指物，引导定语从句」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 encyclopaedia、information，并运用 定语从句 who/which（who 指人，which 指物，引导定语从句），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c2-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 2 Amazing things · Encyclopaedias，Encyclopaedias）",
+    "edition": "sh-jh-2024-54"
+  }
+]

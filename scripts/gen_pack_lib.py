@@ -16,6 +16,7 @@ SUBJECTS = {
     "math": {"prefix": "math-sh2024", "label": "沪教版"},
     "physics": {"prefix": "physics-sh2024", "label": "沪科版"},
     "chemistry": {"prefix": "chemistry-sh2024", "label": "沪教版"},
+    "english": {"prefix": "english-sh2024", "label": "牛津上海版"},
 }
 DEFAULT_SUBJECT = "math"
 

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g6b-c1-0001",
+    "kp_ids": [
+      "english-sh2024-g6b-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “city” 的中文意思是（　）\nA. 亚洲　B. 首都　C. 城市　D. 人口",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 Great cities in Asia，先想 city 属于哪一类词。",
+      "L2 回忆核心词汇表：city = 城市。",
+      "L3 city 意为「城市」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c1-001"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 1 City life · Great cities in Asia，Great cities in Asia）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6b-c1-0002",
+    "kp_ids": [
+      "english-sh2024-g6b-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：城市 → ________（本单元核心词）",
+    "answer": "city",
+    "scaffold_hints": [
+      "L1 看中文义「城市」，回忆对应的英文词。",
+      "L2 核心词汇表中 城市 对应 city。",
+      "L3 答案为 city，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c1-001"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 1 City life · Great cities in Asia，Great cities in Asia）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6b-c1-0003",
+    "kp_ids": [
+      "english-sh2024-g6b-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “形容词比较级基本式” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「形容词比较级基本式」。",
+      "L2 两者比较用 -er than，表示「比…更」",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c1-002"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 1 City life · Great cities in Asia，Great cities in Asia）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6b-c1-0004",
+    "kp_ids": [
+      "english-sh2024-g6b-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：亚洲 → ________；并写出 city 的词义 ________。",
+    "answer": "Asia；城市",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 亚洲 的英文。",
+      "L2 亚洲 对应 Asia；city 意为「城市」。",
+      "L3 依次为 Asia 与「城市」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c1-001"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 1 City life · Great cities in Asia，Great cities in Asia）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6b-c1-0005",
+    "kp_ids": [
+      "english-sh2024-g6b-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 city 和 Asia 各造一个句子，并说明 形容词比较级基本式 的作用。",
+    "answer": "示例：Shanghai is bigger than that city.；形容词比较级基本式 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：两者比较用 -er than，表示「比…更」。",
+      "L3 参考例句 Shanghai is bigger than that city.，用 city（城市）与 Asia（亚洲）造句，并指出 形容词比较级基本式 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c1-002"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 1 City life · Great cities in Asia，Great cities in Asia）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6b-c1-0006",
+    "kp_ids": [
+      "english-sh2024-g6b-c1-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “Great cities in Asia”，写 3—5 句话的小短文，至少使用 city、Asia 两个核心词，并正确运用 形容词比较级基本式。",
+    "answer": "要点：含 city（城市）、Asia（亚洲）；正确运用 形容词比较级基本式；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 Great cities in Asia 要表达的要点，再选核心词。",
+      "L2 布局：用 city/Asia 展开，遵循「两者比较用 -er than，表示「比…更」」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 city、Asia，并运用 形容词比较级基本式（两者比较用 -er than，表示「比…更」），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c1-002"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 1 City life · Great cities in Asia，Great cities in Asia）",
+    "edition": "sh-jh-2024-54"
+  }
+]

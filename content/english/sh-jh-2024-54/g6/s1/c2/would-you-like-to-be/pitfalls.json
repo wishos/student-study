@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g6a-c2-001",
+    "kp_id": "english-sh2024-g6a-c2-kp01",
+    "wrong_pattern": "把 job 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 job 与 driver",
+    "fix_strategy": "job 的正确含义是「工作」，结合例句记忆：I would like to be a doctor.",
+    "countermeasure_q_ids": [
+      "q-english-g6a-c2-0001"
+    ]
+  },
+  {
+    "id": "pf-english-g6a-c2-002",
+    "kp_id": "english-sh2024-g6a-c2-kp01",
+    "wrong_pattern": "would like to do 结构 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：would like to + 动词原形，表示「想要」。套用例句结构：I would like to be a doctor.",
+    "countermeasure_q_ids": [
+      "q-english-g6a-c2-0003"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g7a-c3-007",
+    "kp_id": "english-sh2024-g7a-c3-kp04",
+    "wrong_pattern": "把 project 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 project 与 report",
+    "fix_strategy": "project 的正确含义是「课题」，结合例句记忆：I have finished my food project.",
+    "countermeasure_q_ids": [
+      "q-english-g7a-c3-0019"
+    ]
+  },
+  {
+    "id": "pf-english-g7a-c3-008",
+    "kp_id": "english-sh2024-g7a-c3-kp04",
+    "wrong_pattern": "现在完成时 have done 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：have/has + 过去分词，表示已完成。套用例句结构：I have finished my food project.",
+    "countermeasure_q_ids": [
+      "q-english-g7a-c3-0021"
+    ]
+  }
+]

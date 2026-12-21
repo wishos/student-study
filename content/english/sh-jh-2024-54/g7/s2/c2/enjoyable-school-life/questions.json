@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g7b-c2-0019",
+    "kp_ids": [
+      "english-sh2024-g7b-c2-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “enjoyable” 的中文意思是（　）\nA. 学校　B. 生活　C. 愉快的　D. 活动",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 A more enjoyable school life，先想 enjoyable 属于哪一类词。",
+      "L2 回忆核心词汇表：enjoyable = 愉快的。",
+      "L3 enjoyable 意为「愉快的」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c2-007"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 2 Better future · A more enjoyable school life，A more enjoyable school life）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c2-0020",
+    "kp_ids": [
+      "english-sh2024-g7b-c2-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：愉快的 → ________（本单元核心词）",
+    "answer": "enjoyable",
+    "scaffold_hints": [
+      "L1 看中文义「愉快的」，回忆对应的英文词。",
+      "L2 核心词汇表中 愉快的 对应 enjoyable。",
+      "L3 答案为 enjoyable，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c2-007"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 2 Better future · A more enjoyable school life，A more enjoyable school life）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c2-0021",
+    "kp_ids": [
+      "english-sh2024-g7b-c2-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “more + 形容词构成比较级” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「more + 形容词构成比较级」。",
+      "L2 多音节形容词比较级用 more + 原级",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c2-008"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 2 Better future · A more enjoyable school life，A more enjoyable school life）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c2-0022",
+    "kp_ids": [
+      "english-sh2024-g7b-c2-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：学校 → ________；并写出 enjoyable 的词义 ________。",
+    "answer": "school；愉快的",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 学校 的英文。",
+      "L2 学校 对应 school；enjoyable 意为「愉快的」。",
+      "L3 依次为 school 与「愉快的」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c2-007"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 2 Better future · A more enjoyable school life，A more enjoyable school life）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c2-0023",
+    "kp_ids": [
+      "english-sh2024-g7b-c2-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 enjoyable 和 school 各造一个句子，并说明 more + 形容词构成比较级 的作用。",
+    "answer": "示例：We have a more enjoyable school life.；more + 形容词构成比较级 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：多音节形容词比较级用 more + 原级。",
+      "L3 参考例句 We have a more enjoyable school life.，用 enjoyable（愉快的）与 school（学校）造句，并指出 more + 形容词构成比较级 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c2-008"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 2 Better future · A more enjoyable school life，A more enjoyable school life）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c2-0024",
+    "kp_ids": [
+      "english-sh2024-g7b-c2-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “A more enjoyable school life”，写 3—5 句话的小短文，至少使用 enjoyable、school 两个核心词，并正确运用 more + 形容词构成比较级。",
+    "answer": "要点：含 enjoyable（愉快的）、school（学校）；正确运用 more + 形容词构成比较级；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 A more enjoyable school life 要表达的要点，再选核心词。",
+      "L2 布局：用 enjoyable/school 展开，遵循「多音节形容词比较级用 more + 原级」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 enjoyable、school，并运用 more + 形容词构成比较级（多音节形容词比较级用 more + 原级），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c2-008"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 2 Better future · A more enjoyable school life，A more enjoyable school life）",
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g6b-c2-001",
+    "kp_id": "english-sh2024-g6b-c2-kp01",
+    "wrong_pattern": "把 future 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 future 与 dream",
+    "fix_strategy": "future 的正确含义是「将来」，结合例句记忆：I will be taller in the future.",
+    "countermeasure_q_ids": [
+      "q-english-g6b-c2-0001"
+    ]
+  },
+  {
+    "id": "pf-english-g6b-c2-002",
+    "kp_id": "english-sh2024-g6b-c2-kp01",
+    "wrong_pattern": "一般将来时 will 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：will + 动词原形，表示将来。套用例句结构：I will be taller in the future.",
+    "countermeasure_q_ids": [
+      "q-english-g6b-c2-0003"
+    ]
+  }
+]

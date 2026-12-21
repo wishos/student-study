@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g8b-c2-001",
+    "kp_id": "english-sh2024-g8b-c2-kp01",
+    "wrong_pattern": "把 newspaper 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 newspaper 与 article",
+    "fix_strategy": "newspaper 的正确含义是「报纸」，结合例句记忆：This is a newspaper printed today.",
+    "countermeasure_q_ids": [
+      "q-english-g8b-c2-0001"
+    ]
+  },
+  {
+    "id": "pf-english-g8b-c2-002",
+    "kp_id": "english-sh2024-g8b-c2-kp01",
+    "wrong_pattern": "过去分词作定语 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：过去分词可修饰名词，表示被动。套用例句结构：This is a newspaper printed today.",
+    "countermeasure_q_ids": [
+      "q-english-g8b-c2-0003"
+    ]
+  }
+]

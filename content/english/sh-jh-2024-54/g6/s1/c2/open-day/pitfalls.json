@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g6a-c2-003",
+    "kp_id": "english-sh2024-g6a-c2-kp02",
+    "wrong_pattern": "把 school 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 school 与 welcome",
+    "fix_strategy": "school 的正确含义是「学校」，结合例句记忆：There are many rooms in our school.",
+    "countermeasure_q_ids": [
+      "q-english-g6a-c2-0007"
+    ]
+  },
+  {
+    "id": "pf-english-g6a-c2-004",
+    "kp_id": "english-sh2024-g6a-c2-kp02",
+    "wrong_pattern": "there be 句型 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：there is + 单数，there are + 复数，表示「有」。套用例句结构：There are many rooms in our school.",
+    "countermeasure_q_ids": [
+      "q-english-g6a-c2-0009"
+    ]
+  }
+]

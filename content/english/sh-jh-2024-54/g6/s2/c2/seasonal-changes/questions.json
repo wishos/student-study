@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g6b-c2-0007",
+    "kp_ids": [
+      "english-sh2024-g6b-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “season” 的中文意思是（　）\nA. 春天　B. 秋天　C. 季节　D. 变化",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 Seasonal changes，先想 season 属于哪一类词。",
+      "L2 回忆核心词汇表：season = 季节。",
+      "L3 season 意为「季节」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c2-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 2 Changes · Seasonal changes，Seasonal changes）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6b-c2-0008",
+    "kp_ids": [
+      "english-sh2024-g6b-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：季节 → ________（本单元核心词）",
+    "answer": "season",
+    "scaffold_hints": [
+      "L1 看中文义「季节」，回忆对应的英文词。",
+      "L2 核心词汇表中 季节 对应 season。",
+      "L3 答案为 season，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c2-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 2 Changes · Seasonal changes，Seasonal changes）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6b-c2-0009",
+    "kp_ids": [
+      "english-sh2024-g6b-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “形容词比较级描述变化” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「形容词比较级描述变化」。",
+      "L2 描述变化用比较级 more/-er",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c2-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 2 Changes · Seasonal changes，Seasonal changes）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6b-c2-0010",
+    "kp_ids": [
+      "english-sh2024-g6b-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：春天 → ________；并写出 season 的词义 ________。",
+    "answer": "spring；季节",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 春天 的英文。",
+      "L2 春天 对应 spring；season 意为「季节」。",
+      "L3 依次为 spring 与「季节」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c2-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 2 Changes · Seasonal changes，Seasonal changes）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6b-c2-0011",
+    "kp_ids": [
+      "english-sh2024-g6b-c2-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 season 和 spring 各造一个句子，并说明 形容词比较级描述变化 的作用。",
+    "answer": "示例：Days are getting longer.；形容词比较级描述变化 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：描述变化用比较级 more/-er。",
+      "L3 参考例句 Days are getting longer.，用 season（季节）与 spring（春天）造句，并指出 形容词比较级描述变化 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c2-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 2 Changes · Seasonal changes，Seasonal changes）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6b-c2-0012",
+    "kp_ids": [
+      "english-sh2024-g6b-c2-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “Seasonal changes”，写 3—5 句话的小短文，至少使用 season、spring 两个核心词，并正确运用 形容词比较级描述变化。",
+    "answer": "要点：含 season（季节）、spring（春天）；正确运用 形容词比较级描述变化；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 Seasonal changes 要表达的要点，再选核心词。",
+      "L2 布局：用 season/spring 展开，遵循「描述变化用比较级 more/-er」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 season、spring，并运用 形容词比较级描述变化（描述变化用比较级 more/-er），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c2-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 2 Changes · Seasonal changes，Seasonal changes）",
+    "edition": "sh-jh-2024-54"
+  }
+]

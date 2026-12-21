@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g7a-c1-003",
+    "kp_id": "english-sh2024-g7a-c1-kp02",
+    "wrong_pattern": "把 animal 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 animal 与 feed",
+    "fix_strategy": "animal 的正确含义是「动物」，结合例句记忆：A dog can run fast.",
+    "countermeasure_q_ids": [
+      "q-english-g7a-c1-0007"
+    ]
+  },
+  {
+    "id": "pf-english-g7a-c1-004",
+    "kp_id": "english-sh2024-g7a-c1-kp02",
+    "wrong_pattern": "情态动词 can 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：can + 动词原形，表示能力。套用例句结构：A dog can run fast.",
+    "countermeasure_q_ids": [
+      "q-english-g7a-c1-0009"
+    ]
+  }
+]

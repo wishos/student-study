@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g7a-c2-005",
+    "kp_id": "english-sh2024-g7a-c2-kp03",
+    "wrong_pattern": "把 place 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 place 与 noisy",
+    "fix_strategy": "place 的正确含义是「地方」，结合例句记忆：This place is bigger than that one.",
+    "countermeasure_q_ids": [
+      "q-english-g7a-c2-0013"
+    ]
+  },
+  {
+    "id": "pf-english-g7a-c2-006",
+    "kp_id": "english-sh2024-g7a-c2-kp03",
+    "wrong_pattern": "形容词比较级 than 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：比较级 + than 引出比较对象。套用例句结构：This place is bigger than that one.",
+    "countermeasure_q_ids": [
+      "q-english-g7a-c2-0015"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g6b-c1-007",
+    "kp_id": "english-sh2024-g6b-c1-kp04",
+    "wrong_pattern": "把 healthy 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 healthy 与 habit",
+    "fix_strategy": "healthy 的正确含义是「健康的」，结合例句记忆：Staying healthy is important.",
+    "countermeasure_q_ids": [
+      "q-english-g6b-c1-0019"
+    ]
+  },
+  {
+    "id": "pf-english-g6b-c1-008",
+    "kp_id": "english-sh2024-g6b-c1-kp04",
+    "wrong_pattern": "动名词作主语 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：动词-ing 可作主语，视为单数。套用例句结构：Staying healthy is important.",
+    "countermeasure_q_ids": [
+      "q-english-g6b-c1-0021"
+    ]
+  }
+]

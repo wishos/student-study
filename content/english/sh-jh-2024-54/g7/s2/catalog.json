@@ -1,0 +1,118 @@
+{
+  "subject": "english",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 2,
+  "research_date": "2026-12-21",
+  "source_doc": "docs/research/textbook-catalog-english.md",
+  "cohorts": {
+    "六年级起分科": "英语自六年级（预备年级）起为独立学科，覆盖六至九年级八学期"
+  },
+  "chapters": [
+    {
+      "code": "c1",
+      "title": "Module 1 Garden City and its neighbours",
+      "sections": [
+        {
+          "no": "Unit 1",
+          "title": "Writing a travel guide",
+          "kp_ids": [
+            "english-sh2024-g7b-c1-kp01"
+          ]
+        },
+        {
+          "no": "Unit 2",
+          "title": "Going to see a film",
+          "kp_ids": [
+            "english-sh2024-g7b-c1-kp02"
+          ]
+        },
+        {
+          "no": "Unit 3",
+          "title": "A visit to Garden City",
+          "kp_ids": [
+            "english-sh2024-g7b-c1-kp03"
+          ]
+        },
+        {
+          "no": "Unit 4",
+          "title": "Let's go shopping",
+          "kp_ids": [
+            "english-sh2024-g7b-c1-kp04"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c2",
+      "title": "Module 2 Better future",
+      "sections": [
+        {
+          "no": "Unit 5",
+          "title": "What can we learn from others?",
+          "kp_ids": [
+            "english-sh2024-g7b-c2-kp01"
+          ]
+        },
+        {
+          "no": "Unit 6",
+          "title": "Hard work for a better life",
+          "kp_ids": [
+            "english-sh2024-g7b-c2-kp02"
+          ]
+        },
+        {
+          "no": "Unit 7",
+          "title": "In the future",
+          "kp_ids": [
+            "english-sh2024-g7b-c2-kp03"
+          ]
+        },
+        {
+          "no": "Unit 8",
+          "title": "A more enjoyable school life",
+          "kp_ids": [
+            "english-sh2024-g7b-c2-kp04"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c3",
+      "title": "Module 3 The natural elements",
+      "sections": [
+        {
+          "no": "Unit 9",
+          "title": "The wind is blowing",
+          "kp_ids": [
+            "english-sh2024-g7b-c3-kp01"
+          ]
+        },
+        {
+          "no": "Unit 10",
+          "title": "Water Festival",
+          "kp_ids": [
+            "english-sh2024-g7b-c3-kp02"
+          ]
+        },
+        {
+          "no": "Unit 11",
+          "title": "Electricity",
+          "kp_ids": [
+            "english-sh2024-g7b-c3-kp03"
+          ]
+        }
+      ]
+    }
+  ],
+  "version_diff": [
+    {
+      "old": "7B 旧版按 Food and drinks / Garden City / Change / Natural elements 编排",
+      "new": "现行修订版按 Garden City and its neighbours / Better future / Natural elements 编排；2024 新版六上起改为板块式 Unit 结构"
+    }
+  ],
+  "pending_verification": [
+    "单元内板块标题以纸质教材为准",
+    "2024 新版逐年铺开，本目录采用现行修订版 Module→Unit 结构保持八学期口径一致"
+  ]
+}

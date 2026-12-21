@@ -1,0 +1,90 @@
+{
+  "subject": "english",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 1,
+  "research_date": "2026-12-21",
+  "source_doc": "docs/research/textbook-catalog-english.md",
+  "cohorts": {
+    "六年级起分科": "英语自六年级（预备年级）起为独立学科，覆盖六至九年级八学期"
+  },
+  "chapters": [
+    {
+      "code": "c1",
+      "title": "Module 1 My life",
+      "sections": [
+        {
+          "no": "Unit 1",
+          "title": "Penfriends",
+          "kp_ids": [
+            "english-sh2024-g8a-c1-kp01"
+          ]
+        },
+        {
+          "no": "Unit 2",
+          "title": "Work and play",
+          "kp_ids": [
+            "english-sh2024-g8a-c1-kp02"
+          ]
+        },
+        {
+          "no": "Unit 3",
+          "title": "Trouble!",
+          "kp_ids": [
+            "english-sh2024-g8a-c1-kp03"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c2",
+      "title": "Module 2 Amazing things",
+      "sections": [
+        {
+          "no": "Unit 4",
+          "title": "Numbers",
+          "kp_ids": [
+            "english-sh2024-g8a-c2-kp01"
+          ]
+        },
+        {
+          "no": "Unit 5",
+          "title": "Encyclopaedias",
+          "kp_ids": [
+            "english-sh2024-g8a-c2-kp02"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c3",
+      "title": "Module 3 Science fiction",
+      "sections": [
+        {
+          "no": "Unit 6",
+          "title": "Nobody wins (I)",
+          "kp_ids": [
+            "english-sh2024-g8a-c3-kp01"
+          ]
+        },
+        {
+          "no": "Unit 7",
+          "title": "Nobody wins (II)",
+          "kp_ids": [
+            "english-sh2024-g8a-c3-kp02"
+          ]
+        }
+      ]
+    }
+  ],
+  "version_diff": [
+    {
+      "old": "7B 旧版按 Food and drinks / Garden City / Change / Natural elements 编排",
+      "new": "现行修订版按 Garden City and its neighbours / Better future / Natural elements 编排；2024 新版六上起改为板块式 Unit 结构"
+    }
+  ],
+  "pending_verification": [
+    "单元内板块标题以纸质教材为准",
+    "2024 新版逐年铺开，本目录采用现行修订版 Module→Unit 结构保持八学期口径一致"
+  ]
+}

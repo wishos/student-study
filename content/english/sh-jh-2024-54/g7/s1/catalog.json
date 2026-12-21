@@ -1,0 +1,118 @@
+{
+  "subject": "english",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 1,
+  "research_date": "2026-12-21",
+  "source_doc": "docs/research/textbook-catalog-english.md",
+  "cohorts": {
+    "六年级起分科": "英语自六年级（预备年级）起为独立学科，覆盖六至九年级八学期"
+  },
+  "chapters": [
+    {
+      "code": "c1",
+      "title": "Module 1 Relationships",
+      "sections": [
+        {
+          "no": "Unit 1",
+          "title": "Relatives in Beijing",
+          "kp_ids": [
+            "english-sh2024-g7a-c1-kp01"
+          ]
+        },
+        {
+          "no": "Unit 2",
+          "title": "Our animal friends",
+          "kp_ids": [
+            "english-sh2024-g7a-c1-kp02"
+          ]
+        },
+        {
+          "no": "Unit 3",
+          "title": "Friends from other countries",
+          "kp_ids": [
+            "english-sh2024-g7a-c1-kp03"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c2",
+      "title": "Module 2 My neighbourhood",
+      "sections": [
+        {
+          "no": "Unit 4",
+          "title": "Jobs people do",
+          "kp_ids": [
+            "english-sh2024-g7a-c2-kp01"
+          ]
+        },
+        {
+          "no": "Unit 5",
+          "title": "Choosing a new flat",
+          "kp_ids": [
+            "english-sh2024-g7a-c2-kp02"
+          ]
+        },
+        {
+          "no": "Unit 6",
+          "title": "Different places",
+          "kp_ids": [
+            "english-sh2024-g7a-c2-kp03"
+          ]
+        },
+        {
+          "no": "Unit 7",
+          "title": "Signs around us",
+          "kp_ids": [
+            "english-sh2024-g7a-c2-kp04"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c3",
+      "title": "Module 3 Diet and health",
+      "sections": [
+        {
+          "no": "Unit 8",
+          "title": "Growing healthy, growing strong",
+          "kp_ids": [
+            "english-sh2024-g7a-c3-kp01"
+          ]
+        },
+        {
+          "no": "Unit 9",
+          "title": "International Food Festival",
+          "kp_ids": [
+            "english-sh2024-g7a-c3-kp02"
+          ]
+        },
+        {
+          "no": "Unit 10",
+          "title": "A birthday party",
+          "kp_ids": [
+            "english-sh2024-g7a-c3-kp03"
+          ]
+        },
+        {
+          "no": "Unit 11",
+          "title": "My food project",
+          "kp_ids": [
+            "english-sh2024-g7a-c3-kp04"
+          ]
+        }
+      ]
+    }
+  ],
+  "version_diff": [
+    {
+      "old": "7B 旧版按 Food and drinks / Garden City / Change / Natural elements 编排",
+      "new": "现行修订版按 Garden City and its neighbours / Better future / Natural elements 编排；2024 新版六上起改为板块式 Unit 结构"
+    }
+  ],
+  "pending_verification": [
+    "单元内板块标题以纸质教材为准",
+    "2024 新版逐年铺开，本目录采用现行修订版 Module→Unit 结构保持八学期口径一致"
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g7b-c2-003",
+    "kp_id": "english-sh2024-g7b-c2-kp02",
+    "wrong_pattern": "把 hard 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 hard 与 life",
+    "fix_strategy": "hard 的正确含义是「努力的」，结合例句记忆：Hard work leads to a better life.",
+    "countermeasure_q_ids": [
+      "q-english-g7b-c2-0007"
+    ]
+  },
+  {
+    "id": "pf-english-g7b-c2-004",
+    "kp_id": "english-sh2024-g7b-c2-kp02",
+    "wrong_pattern": "比较级 better 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：good 的比较级是 better，表示更好。套用例句结构：Hard work leads to a better life.",
+    "countermeasure_q_ids": [
+      "q-english-g7b-c2-0009"
+    ]
+  }
+]

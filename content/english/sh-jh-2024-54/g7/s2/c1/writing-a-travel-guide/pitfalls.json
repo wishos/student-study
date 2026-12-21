@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g7b-c1-001",
+    "kp_id": "english-sh2024-g7b-c1-kp01",
+    "wrong_pattern": "把 travel 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 travel 与 visitor",
+    "fix_strategy": "travel 的正确含义是「旅行」，结合例句记忆：Visit the Great Wall!",
+    "countermeasure_q_ids": [
+      "q-english-g7b-c1-0001"
+    ]
+  },
+  {
+    "id": "pf-english-g7b-c1-002",
+    "kp_id": "english-sh2024-g7b-c1-kp01",
+    "wrong_pattern": "祈使句表建议 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：动词原形开头，表示建议或指令。套用例句结构：Visit the Great Wall!",
+    "countermeasure_q_ids": [
+      "q-english-g7b-c1-0003"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g7b-c2-001",
+    "kp_id": "english-sh2024-g7b-c2-kp01",
+    "wrong_pattern": "把 learn 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 learn 与 example",
+    "fix_strategy": "learn 的正确含义是「学习」，结合例句记忆：We can learn from others.",
+    "countermeasure_q_ids": [
+      "q-english-g7b-c2-0001"
+    ]
+  },
+  {
+    "id": "pf-english-g7b-c2-002",
+    "kp_id": "english-sh2024-g7b-c2-kp01",
+    "wrong_pattern": "learn from 结构 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：learn from + 人，表示向某人学习。套用例句结构：We can learn from others.",
+    "countermeasure_q_ids": [
+      "q-english-g7b-c2-0003"
+    ]
+  }
+]

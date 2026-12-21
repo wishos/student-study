@@ -32,6 +32,18 @@ const CHEMISTRY_SEMESTERS: SemesterItem[] = [
   { grade: 9, semester: 2, label: "九下" },
 ];
 
+/** 英语：牛津上海版五四制，英语自六年级起为独立分科，覆盖六至九年级 */
+const ENGLISH_SEMESTERS: SemesterItem[] = [
+  { grade: 6, semester: 1, label: "六上" },
+  { grade: 6, semester: 2, label: "六下" },
+  { grade: 7, semester: 1, label: "七上" },
+  { grade: 7, semester: 2, label: "七下" },
+  { grade: 8, semester: 1, label: "八上" },
+  { grade: 8, semester: 2, label: "八下" },
+  { grade: 9, semester: 1, label: "九上" },
+  { grade: 9, semester: 2, label: "九下" },
+];
+
 /** 学科注册：名称、学期表、教材口径说明 */
 export const SUBJECTS: Record<
   string,
@@ -47,6 +59,11 @@ export const SUBJECTS: Record<
     label: "化学",
     semesters: CHEMISTRY_SEMESTERS,
     editionNote: "化学 · 沪教版五四制 2024",
+  },
+  english: {
+    label: "英语",
+    semesters: ENGLISH_SEMESTERS,
+    editionNote: "英语 · 牛津上海版五四制",
   },
 };
 

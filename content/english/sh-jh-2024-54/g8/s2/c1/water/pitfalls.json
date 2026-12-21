@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g8b-c1-003",
+    "kp_id": "english-sh2024-g8b-c1-kp02",
+    "wrong_pattern": "把 water 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 water 与 waste",
+    "fix_strategy": "water 的正确含义是「水」，结合例句记忆：Water is used every day.",
+    "countermeasure_q_ids": [
+      "q-english-g8b-c1-0007"
+    ]
+  },
+  {
+    "id": "pf-english-g8b-c1-004",
+    "kp_id": "english-sh2024-g8b-c1-kp02",
+    "wrong_pattern": "被动语态与不可数名词 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：不可数名词作主语，be 动词用 is。套用例句结构：Water is used every day.",
+    "countermeasure_q_ids": [
+      "q-english-g8b-c1-0009"
+    ]
+  }
+]

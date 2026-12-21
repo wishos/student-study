@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g6a-c3-003",
+    "kp_id": "english-sh2024-g6a-c3-kp02",
+    "wrong_pattern": "把 picnic 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 picnic 与 sandwich",
+    "fix_strategy": "picnic 的正确含义是「野餐」，结合例句记忆：A picnic is fun.",
+    "countermeasure_q_ids": [
+      "q-english-g6a-c3-0007"
+    ]
+  },
+  {
+    "id": "pf-english-g6a-c3-004",
+    "kp_id": "english-sh2024-g6a-c3-kp02",
+    "wrong_pattern": "形容词作表语 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：be + 形容词，描述主语性质，如 is fun。套用例句结构：A picnic is fun.",
+    "countermeasure_q_ids": [
+      "q-english-g6a-c3-0009"
+    ]
+  }
+]

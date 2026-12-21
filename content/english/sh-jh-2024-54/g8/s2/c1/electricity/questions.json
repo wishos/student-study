@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g8b-c1-0013",
+    "kp_ids": [
+      "english-sh2024-g8b-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “electricity” 的中文意思是（　）\nA. 小心的　B. 危险的　C. 电　D. 电线",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 Electricity，先想 electricity 属于哪一类词。",
+      "L2 回忆核心词汇表：electricity = 电。",
+      "L3 electricity 意为「电」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8b-c1-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第2学期 Module 1 Nature and environment · Electricity，Electricity）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8b-c1-0014",
+    "kp_ids": [
+      "english-sh2024-g8b-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：电 → ________（本单元核心词）",
+    "answer": "electricity",
+    "scaffold_hints": [
+      "L1 看中文义「电」，回忆对应的英文词。",
+      "L2 核心词汇表中 电 对应 electricity。",
+      "L3 答案为 electricity，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8b-c1-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第2学期 Module 1 Nature and environment · Electricity，Electricity）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8b-c1-0015",
+    "kp_ids": [
+      "english-sh2024-g8b-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “情态动词表安全规则” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「情态动词表安全规则」。",
+      "L2 must/mustn't + 动词原形，表必须或禁止",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8b-c1-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第2学期 Module 1 Nature and environment · Electricity，Electricity）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8b-c1-0016",
+    "kp_ids": [
+      "english-sh2024-g8b-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：小心的 → ________；并写出 electricity 的词义 ________。",
+    "answer": "careful；电",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 小心的 的英文。",
+      "L2 小心的 对应 careful；electricity 意为「电」。",
+      "L3 依次为 careful 与「电」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8b-c1-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第2学期 Module 1 Nature and environment · Electricity，Electricity）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8b-c1-0017",
+    "kp_ids": [
+      "english-sh2024-g8b-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 electricity 和 careful 各造一个句子，并说明 情态动词表安全规则 的作用。",
+    "answer": "示例：We must be careful with electricity.；情态动词表安全规则 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：must/mustn't + 动词原形，表必须或禁止。",
+      "L3 参考例句 We must be careful with electricity.，用 electricity（电）与 careful（小心的）造句，并指出 情态动词表安全规则 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8b-c1-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第2学期 Module 1 Nature and environment · Electricity，Electricity）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8b-c1-0018",
+    "kp_ids": [
+      "english-sh2024-g8b-c1-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “Electricity”，写 3—5 句话的小短文，至少使用 electricity、careful 两个核心词，并正确运用 情态动词表安全规则。",
+    "answer": "要点：含 electricity（电）、careful（小心的）；正确运用 情态动词表安全规则；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 Electricity 要表达的要点，再选核心词。",
+      "L2 布局：用 electricity/careful 展开，遵循「must/mustn't + 动词原形，表必须或禁止」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 electricity、careful，并运用 情态动词表安全规则（must/mustn't + 动词原形，表必须或禁止），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8b-c1-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第2学期 Module 1 Nature and environment · Electricity，Electricity）",
+    "edition": "sh-jh-2024-54"
+  }
+]

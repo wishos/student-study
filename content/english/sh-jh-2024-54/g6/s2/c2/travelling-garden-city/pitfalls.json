@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g6b-c2-005",
+    "kp_id": "english-sh2024-g6b-c2-kp03",
+    "wrong_pattern": "把 travel 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 travel 与 journey",
+    "fix_strategy": "travel 的正确含义是「旅行」，结合例句记忆：We travel in Garden City by underground.",
+    "countermeasure_q_ids": [
+      "q-english-g6b-c2-0013"
+    ]
+  },
+  {
+    "id": "pf-english-g6b-c2-006",
+    "kp_id": "english-sh2024-g6b-c2-kp03",
+    "wrong_pattern": "by + 交通工具 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：by bus/car/train 表乘坐方式。套用例句结构：We travel in Garden City by underground.",
+    "countermeasure_q_ids": [
+      "q-english-g6b-c2-0015"
+    ]
+  }
+]

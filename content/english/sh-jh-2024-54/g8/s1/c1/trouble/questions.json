@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g8a-c1-0013",
+    "kp_ids": [
+      "english-sh2024-g8a-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “trouble” 的中文意思是（　）\nA. 问题　B. 帮助　C. 麻烦　D. 解决",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 Trouble!，先想 trouble 属于哪一类词。",
+      "L2 回忆核心词汇表：trouble = 麻烦。",
+      "L3 trouble 意为「麻烦」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c1-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 1 My life · Trouble!，Trouble!）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c1-0014",
+    "kp_ids": [
+      "english-sh2024-g8a-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：麻烦 → ________（本单元核心词）",
+    "answer": "trouble",
+    "scaffold_hints": [
+      "L1 看中文义「麻烦」，回忆对应的英文词。",
+      "L2 核心词汇表中 麻烦 对应 trouble。",
+      "L3 答案为 trouble，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c1-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 1 My life · Trouble!，Trouble!）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c1-0015",
+    "kp_ids": [
+      "english-sh2024-g8a-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “一般过去时叙事” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「一般过去时叙事」。",
+      "L2 讲述过去事件用过去式",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c1-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 1 My life · Trouble!，Trouble!）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c1-0016",
+    "kp_ids": [
+      "english-sh2024-g8a-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：问题 → ________；并写出 trouble 的词义 ________。",
+    "answer": "problem；麻烦",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 问题 的英文。",
+      "L2 问题 对应 problem；trouble 意为「麻烦」。",
+      "L3 依次为 problem 与「麻烦」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c1-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 1 My life · Trouble!，Trouble!）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c1-0017",
+    "kp_ids": [
+      "english-sh2024-g8a-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 trouble 和 problem 各造一个句子，并说明 一般过去时叙事 的作用。",
+    "answer": "示例：He had trouble with his car.；一般过去时叙事 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：讲述过去事件用过去式。",
+      "L3 参考例句 He had trouble with his car.，用 trouble（麻烦）与 problem（问题）造句，并指出 一般过去时叙事 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c1-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 1 My life · Trouble!，Trouble!）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c1-0018",
+    "kp_ids": [
+      "english-sh2024-g8a-c1-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “Trouble!”，写 3—5 句话的小短文，至少使用 trouble、problem 两个核心词，并正确运用 一般过去时叙事。",
+    "answer": "要点：含 trouble（麻烦）、problem（问题）；正确运用 一般过去时叙事；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 Trouble! 要表达的要点，再选核心词。",
+      "L2 布局：用 trouble/problem 展开，遵循「讲述过去事件用过去式」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 trouble、problem，并运用 一般过去时叙事（讲述过去事件用过去式），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c1-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 1 My life · Trouble!，Trouble!）",
+    "edition": "sh-jh-2024-54"
+  }
+]

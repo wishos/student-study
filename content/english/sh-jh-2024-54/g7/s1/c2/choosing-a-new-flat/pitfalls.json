@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g7a-c2-003",
+    "kp_id": "english-sh2024-g7a-c2-kp02",
+    "wrong_pattern": "把 flat 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 flat 与 kitchen",
+    "fix_strategy": "flat 的正确含义是「公寓」，结合例句记忆：I would like a new flat.",
+    "countermeasure_q_ids": [
+      "q-english-g7a-c2-0007"
+    ]
+  },
+  {
+    "id": "pf-english-g7a-c2-004",
+    "kp_id": "english-sh2024-g7a-c2-kp02",
+    "wrong_pattern": "would like 表偏好 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：would like + 名词/to do，表示想要。套用例句结构：I would like a new flat.",
+    "countermeasure_q_ids": [
+      "q-english-g7a-c2-0009"
+    ]
+  }
+]

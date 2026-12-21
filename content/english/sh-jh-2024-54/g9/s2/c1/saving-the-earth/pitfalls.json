@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g9b-c1-001",
+    "kp_id": "english-sh2024-g9b-c1-kp01",
+    "wrong_pattern": "把 earth 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 earth 与 recycle",
+    "fix_strategy": "earth 的正确含义是「地球」，结合例句记忆：We must save the Earth.",
+    "countermeasure_q_ids": [
+      "q-english-g9b-c1-0001"
+    ]
+  },
+  {
+    "id": "pf-english-g9b-c1-002",
+    "kp_id": "english-sh2024-g9b-c1-kp01",
+    "wrong_pattern": "情态动词 must 表义务 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：must + 动词原形，表示必须。套用例句结构：We must save the Earth.",
+    "countermeasure_q_ids": [
+      "q-english-g9b-c1-0003"
+    ]
+  }
+]

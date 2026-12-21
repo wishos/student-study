@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g7a-c3-0013",
+    "kp_ids": [
+      "english-sh2024-g7a-c3-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “birthday” 的中文意思是（　）\nA. 聚会　B. 邀请　C. 生日　D. 礼物",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 A birthday party，先想 birthday 属于哪一类词。",
+      "L2 回忆核心词汇表：birthday = 生日。",
+      "L3 birthday 意为「生日」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c3-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 3 Diet and health · A birthday party，A birthday party）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c3-0014",
+    "kp_ids": [
+      "english-sh2024-g7a-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：生日 → ________（本单元核心词）",
+    "answer": "birthday",
+    "scaffold_hints": [
+      "L1 看中文义「生日」，回忆对应的英文词。",
+      "L2 核心词汇表中 生日 对应 birthday。",
+      "L3 答案为 birthday，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c3-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 3 Diet and health · A birthday party，A birthday party）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c3-0015",
+    "kp_ids": [
+      "english-sh2024-g7a-c3-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “一般过去时不规则动词” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「一般过去时不规则动词」。",
+      "L2 不规则动词需单独记忆过去式",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c3-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 3 Diet and health · A birthday party，A birthday party）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c3-0016",
+    "kp_ids": [
+      "english-sh2024-g7a-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：聚会 → ________；并写出 birthday 的词义 ________。",
+    "answer": "party；生日",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 聚会 的英文。",
+      "L2 聚会 对应 party；birthday 意为「生日」。",
+      "L3 依次为 party 与「生日」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c3-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 3 Diet and health · A birthday party，A birthday party）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c3-0017",
+    "kp_ids": [
+      "english-sh2024-g7a-c3-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 birthday 和 party 各造一个句子，并说明 一般过去时不规则动词 的作用。",
+    "answer": "示例：We had a birthday party yesterday.；一般过去时不规则动词 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：不规则动词需单独记忆过去式。",
+      "L3 参考例句 We had a birthday party yesterday.，用 birthday（生日）与 party（聚会）造句，并指出 一般过去时不规则动词 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c3-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 3 Diet and health · A birthday party，A birthday party）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c3-0018",
+    "kp_ids": [
+      "english-sh2024-g7a-c3-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “A birthday party”，写 3—5 句话的小短文，至少使用 birthday、party 两个核心词，并正确运用 一般过去时不规则动词。",
+    "answer": "要点：含 birthday（生日）、party（聚会）；正确运用 一般过去时不规则动词；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 A birthday party 要表达的要点，再选核心词。",
+      "L2 布局：用 birthday/party 展开，遵循「不规则动词需单独记忆过去式」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 birthday、party，并运用 一般过去时不规则动词（不规则动词需单独记忆过去式），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c3-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 3 Diet and health · A birthday party，A birthday party）",
+    "edition": "sh-jh-2024-54"
+  }
+]

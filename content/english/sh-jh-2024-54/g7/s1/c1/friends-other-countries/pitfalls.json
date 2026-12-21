@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g7a-c1-005",
+    "kp_id": "english-sh2024-g7a-c1-kp03",
+    "wrong_pattern": "把 country 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 country 与 language",
+    "fix_strategy": "country 的正确含义是「国家」，结合例句记忆：She is from other countries.",
+    "countermeasure_q_ids": [
+      "q-english-g7a-c1-0013"
+    ]
+  },
+  {
+    "id": "pf-english-g7a-c1-006",
+    "kp_id": "english-sh2024-g7a-c1-kp03",
+    "wrong_pattern": "be from 句型 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：be from 表示「来自」，后接地点。套用例句结构：She is from other countries.",
+    "countermeasure_q_ids": [
+      "q-english-g7a-c1-0015"
+    ]
+  }
+]

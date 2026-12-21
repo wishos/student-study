@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g9a-c1-005",
+    "kp_id": "english-sh2024-g9a-c1-kp03",
+    "wrong_pattern": "把 pet 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 pet 与 responsible",
+    "fix_strategy": "pet 的正确含义是「宠物」，结合例句记忆：We should look after our pets.",
+    "countermeasure_q_ids": [
+      "q-english-g9a-c1-0013"
+    ]
+  },
+  {
+    "id": "pf-english-g9a-c1-006",
+    "kp_id": "english-sh2024-g9a-c1-kp03",
+    "wrong_pattern": "情态动词 should 表责任 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：should + 动词原形，表示应该。套用例句结构：We should look after our pets.",
+    "countermeasure_q_ids": [
+      "q-english-g9a-c1-0015"
+    ]
+  }
+]

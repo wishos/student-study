@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g7b-c1-007",
+    "kp_id": "english-sh2024-g7b-c1-kp04",
+    "wrong_pattern": "把 shop 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 shop 与 choose",
+    "fix_strategy": "shop 的正确含义是「购物」，结合例句记忆：Let's go shopping.",
+    "countermeasure_q_ids": [
+      "q-english-g7b-c1-0019"
+    ]
+  },
+  {
+    "id": "pf-english-g7b-c1-008",
+    "kp_id": "english-sh2024-g7b-c1-kp04",
+    "wrong_pattern": "go + doing 表活动 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：go shopping/swimming 表示去做某事。套用例句结构：Let's go shopping.",
+    "countermeasure_q_ids": [
+      "q-english-g7b-c1-0021"
+    ]
+  }
+]

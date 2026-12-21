@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g6a-c3-001",
+    "kp_id": "english-sh2024-g6a-c3-kp01",
+    "wrong_pattern": "把 food 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 food 与 fruit",
+    "fix_strategy": "food 的正确含义是「食物」，结合例句记忆：I eat rice and vegetables.",
+    "countermeasure_q_ids": [
+      "q-english-g6a-c3-0001"
+    ]
+  },
+  {
+    "id": "pf-english-g6a-c3-002",
+    "kp_id": "english-sh2024-g6a-c3-kp01",
+    "wrong_pattern": "可数与不可数名词 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：可数名词有复数，不可数名词用 some/much 修饰。套用例句结构：I eat rice and vegetables.",
+    "countermeasure_q_ids": [
+      "q-english-g6a-c3-0003"
+    ]
+  }
+]

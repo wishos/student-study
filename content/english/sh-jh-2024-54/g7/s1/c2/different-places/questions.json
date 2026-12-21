@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g7a-c2-0013",
+    "kp_ids": [
+      "english-sh2024-g7a-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “place” 的中文意思是（　）\nA. 不同的　B. 安静的　C. 地方　D. 吵闹的",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 Different places，先想 place 属于哪一类词。",
+      "L2 回忆核心词汇表：place = 地方。",
+      "L3 place 意为「地方」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c2-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 2 My neighbourhood · Different places，Different places）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c2-0014",
+    "kp_ids": [
+      "english-sh2024-g7a-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：地方 → ________（本单元核心词）",
+    "answer": "place",
+    "scaffold_hints": [
+      "L1 看中文义「地方」，回忆对应的英文词。",
+      "L2 核心词汇表中 地方 对应 place。",
+      "L3 答案为 place，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c2-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 2 My neighbourhood · Different places，Different places）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c2-0015",
+    "kp_ids": [
+      "english-sh2024-g7a-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “形容词比较级 than” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「形容词比较级 than」。",
+      "L2 比较级 + than 引出比较对象",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c2-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 2 My neighbourhood · Different places，Different places）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c2-0016",
+    "kp_ids": [
+      "english-sh2024-g7a-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：不同的 → ________；并写出 place 的词义 ________。",
+    "answer": "different；地方",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 不同的 的英文。",
+      "L2 不同的 对应 different；place 意为「地方」。",
+      "L3 依次为 different 与「地方」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c2-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 2 My neighbourhood · Different places，Different places）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c2-0017",
+    "kp_ids": [
+      "english-sh2024-g7a-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 place 和 different 各造一个句子，并说明 形容词比较级 than 的作用。",
+    "answer": "示例：This place is bigger than that one.；形容词比较级 than 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：比较级 + than 引出比较对象。",
+      "L3 参考例句 This place is bigger than that one.，用 place（地方）与 different（不同的）造句，并指出 形容词比较级 than 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c2-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 2 My neighbourhood · Different places，Different places）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c2-0018",
+    "kp_ids": [
+      "english-sh2024-g7a-c2-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “Different places”，写 3—5 句话的小短文，至少使用 place、different 两个核心词，并正确运用 形容词比较级 than。",
+    "answer": "要点：含 place（地方）、different（不同的）；正确运用 形容词比较级 than；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 Different places 要表达的要点，再选核心词。",
+      "L2 布局：用 place/different 展开，遵循「比较级 + than 引出比较对象」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 place、different，并运用 形容词比较级 than（比较级 + than 引出比较对象），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c2-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 2 My neighbourhood · Different places，Different places）",
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g6a-c2-0013",
+    "kp_ids": [
+      "english-sh2024-g6a-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “school” 的中文意思是（　）\nA. 公共汽车　B. 自行车　C. 学校　D. 步行",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 Going to school，先想 school 属于哪一类词。",
+      "L2 回忆核心词汇表：school = 学校。",
+      "L3 school 意为「学校」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c2-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 2 Places and activities · Going to school，Going to school）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6a-c2-0014",
+    "kp_ids": [
+      "english-sh2024-g6a-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：学校 → ________（本单元核心词）",
+    "answer": "school",
+    "scaffold_hints": [
+      "L1 看中文义「学校」，回忆对应的英文词。",
+      "L2 核心词汇表中 学校 对应 school。",
+      "L3 答案为 school，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c2-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 2 Places and activities · Going to school，Going to school）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6a-c2-0015",
+    "kp_ids": [
+      "english-sh2024-g6a-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “how 引导的特殊疑问句” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「how 引导的特殊疑问句」。",
+      "L2 How do you go to school? 问方式",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c2-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 2 Places and activities · Going to school，Going to school）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6a-c2-0016",
+    "kp_ids": [
+      "english-sh2024-g6a-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：公共汽车 → ________；并写出 school 的词义 ________。",
+    "answer": "bus；学校",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 公共汽车 的英文。",
+      "L2 公共汽车 对应 bus；school 意为「学校」。",
+      "L3 依次为 bus 与「学校」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c2-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 2 Places and activities · Going to school，Going to school）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6a-c2-0017",
+    "kp_ids": [
+      "english-sh2024-g6a-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 school 和 bus 各造一个句子，并说明 how 引导的特殊疑问句 的作用。",
+    "answer": "示例：I go to school by bus.；how 引导的特殊疑问句 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：How do you go to school? 问方式。",
+      "L3 参考例句 I go to school by bus.，用 school（学校）与 bus（公共汽车）造句，并指出 how 引导的特殊疑问句 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c2-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 2 Places and activities · Going to school，Going to school）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6a-c2-0018",
+    "kp_ids": [
+      "english-sh2024-g6a-c2-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “Going to school”，写 3—5 句话的小短文，至少使用 school、bus 两个核心词，并正确运用 how 引导的特殊疑问句。",
+    "answer": "要点：含 school（学校）、bus（公共汽车）；正确运用 how 引导的特殊疑问句；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 Going to school 要表达的要点，再选核心词。",
+      "L2 布局：用 school/bus 展开，遵循「How do you go to school? 问方式」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 school、bus，并运用 how 引导的特殊疑问句（How do you go to school? 问方式），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c2-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 2 Places and activities · Going to school，Going to school）",
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,118 @@
+{
+  "subject": "english",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 1,
+  "research_date": "2026-12-21",
+  "source_doc": "docs/research/textbook-catalog-english.md",
+  "cohorts": {
+    "六年级起分科": "英语自六年级（预备年级）起为独立学科，覆盖六至九年级八学期"
+  },
+  "chapters": [
+    {
+      "code": "c1",
+      "title": "Module 1 Family and friends",
+      "sections": [
+        {
+          "no": "Unit 1",
+          "title": "Family and relatives",
+          "kp_ids": [
+            "english-sh2024-g6a-c1-kp01"
+          ]
+        },
+        {
+          "no": "Unit 2",
+          "title": "I have a good friend",
+          "kp_ids": [
+            "english-sh2024-g6a-c1-kp02"
+          ]
+        },
+        {
+          "no": "Unit 3",
+          "title": "Spending a day out together",
+          "kp_ids": [
+            "english-sh2024-g6a-c1-kp03"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c2",
+      "title": "Module 2 Places and activities",
+      "sections": [
+        {
+          "no": "Unit 4",
+          "title": "What would you like to be?",
+          "kp_ids": [
+            "english-sh2024-g6a-c2-kp01"
+          ]
+        },
+        {
+          "no": "Unit 5",
+          "title": "Open Day",
+          "kp_ids": [
+            "english-sh2024-g6a-c2-kp02"
+          ]
+        },
+        {
+          "no": "Unit 6",
+          "title": "Going to school",
+          "kp_ids": [
+            "english-sh2024-g6a-c2-kp03"
+          ]
+        },
+        {
+          "no": "Unit 7",
+          "title": "Rules round us",
+          "kp_ids": [
+            "english-sh2024-g6a-c2-kp04"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c3",
+      "title": "Module 3 Food and drink",
+      "sections": [
+        {
+          "no": "Unit 8",
+          "title": "The food we eat",
+          "kp_ids": [
+            "english-sh2024-g6a-c3-kp01"
+          ]
+        },
+        {
+          "no": "Unit 9",
+          "title": "Picnics are fun",
+          "kp_ids": [
+            "english-sh2024-g6a-c3-kp02"
+          ]
+        },
+        {
+          "no": "Unit 10",
+          "title": "Healthy eating",
+          "kp_ids": [
+            "english-sh2024-g6a-c3-kp03"
+          ]
+        },
+        {
+          "no": "Unit 11",
+          "title": "Let's make a pizza",
+          "kp_ids": [
+            "english-sh2024-g6a-c3-kp04"
+          ]
+        }
+      ]
+    }
+  ],
+  "version_diff": [
+    {
+      "old": "7B 旧版按 Food and drinks / Garden City / Change / Natural elements 编排",
+      "new": "现行修订版按 Garden City and its neighbours / Better future / Natural elements 编排；2024 新版六上起改为板块式 Unit 结构"
+    }
+  ],
+  "pending_verification": [
+    "单元内板块标题以纸质教材为准",
+    "2024 新版逐年铺开，本目录采用现行修订版 Module→Unit 结构保持八学期口径一致"
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g9b-c2-005",
+    "kp_id": "english-sh2024-g9b-c2-kp03",
+    "wrong_pattern": "把 story 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 story 与 write",
+    "fix_strategy": "story 的正确含义是「故事」，结合例句记忆：Mark Twain wrote this famous story.",
+    "countermeasure_q_ids": [
+      "q-english-g9b-c2-0013"
+    ]
+  },
+  {
+    "id": "pf-english-g9b-c2-006",
+    "kp_id": "english-sh2024-g9b-c2-kp03",
+    "wrong_pattern": "一般过去时表文学情节 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：讲述故事情节用过去式。套用例句结构：Mark Twain wrote this famous story.",
+    "countermeasure_q_ids": [
+      "q-english-g9b-c2-0015"
+    ]
+  }
+]

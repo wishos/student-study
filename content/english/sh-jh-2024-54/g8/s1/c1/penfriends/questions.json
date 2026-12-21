@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g8a-c1-0001",
+    "kp_ids": [
+      "english-sh2024-g8a-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “penfriend” 的中文意思是（　）\nA. 信　B. 写信　C. 笔友　D. 爱好",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 Penfriends，先想 penfriend 属于哪一类词。",
+      "L2 回忆核心词汇表：penfriend = 笔友。",
+      "L3 penfriend 意为「笔友」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c1-001"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 1 My life · Penfriends，Penfriends）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c1-0002",
+    "kp_ids": [
+      "english-sh2024-g8a-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：笔友 → ________（本单元核心词）",
+    "answer": "penfriend",
+    "scaffold_hints": [
+      "L1 看中文义「笔友」，回忆对应的英文词。",
+      "L2 核心词汇表中 笔友 对应 penfriend。",
+      "L3 答案为 penfriend，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c1-001"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 1 My life · Penfriends，Penfriends）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c1-0003",
+    "kp_ids": [
+      "english-sh2024-g8a-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “现在完成时 since/for” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「现在完成时 since/for」。",
+      "L2 have known + for/since 表示持续到现在",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c1-002"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 1 My life · Penfriends，Penfriends）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c1-0004",
+    "kp_ids": [
+      "english-sh2024-g8a-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：信 → ________；并写出 penfriend 的词义 ________。",
+    "answer": "letter；笔友",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 信 的英文。",
+      "L2 信 对应 letter；penfriend 意为「笔友」。",
+      "L3 依次为 letter 与「笔友」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c1-001"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 1 My life · Penfriends，Penfriends）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c1-0005",
+    "kp_ids": [
+      "english-sh2024-g8a-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 penfriend 和 letter 各造一个句子，并说明 现在完成时 since/for 的作用。",
+    "answer": "示例：I have known my penfriend for two years.；现在完成时 since/for 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：have known + for/since 表示持续到现在。",
+      "L3 参考例句 I have known my penfriend for two years.，用 penfriend（笔友）与 letter（信）造句，并指出 现在完成时 since/for 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c1-002"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 1 My life · Penfriends，Penfriends）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8a-c1-0006",
+    "kp_ids": [
+      "english-sh2024-g8a-c1-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “Penfriends”，写 3—5 句话的小短文，至少使用 penfriend、letter 两个核心词，并正确运用 现在完成时 since/for。",
+    "answer": "要点：含 penfriend（笔友）、letter（信）；正确运用 现在完成时 since/for；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 Penfriends 要表达的要点，再选核心词。",
+      "L2 布局：用 penfriend/letter 展开，遵循「have known + for/since 表示持续到现在」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 penfriend、letter，并运用 现在完成时 since/for（have known + for/since 表示持续到现在），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8a-c1-002"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第1学期 Module 1 My life · Penfriends，Penfriends）",
+    "edition": "sh-jh-2024-54"
+  }
+]

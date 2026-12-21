@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g7b-c2-0007",
+    "kp_ids": [
+      "english-sh2024-g7b-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “hard” 的中文意思是（　）\nA. 工作　B. 更好的　C. 努力的　D. 生活",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 Hard work for a better life，先想 hard 属于哪一类词。",
+      "L2 回忆核心词汇表：hard = 努力的。",
+      "L3 hard 意为「努力的」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c2-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 2 Better future · Hard work for a better life，Hard work for a better life）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c2-0008",
+    "kp_ids": [
+      "english-sh2024-g7b-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：努力的 → ________（本单元核心词）",
+    "answer": "hard",
+    "scaffold_hints": [
+      "L1 看中文义「努力的」，回忆对应的英文词。",
+      "L2 核心词汇表中 努力的 对应 hard。",
+      "L3 答案为 hard，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c2-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 2 Better future · Hard work for a better life，Hard work for a better life）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c2-0009",
+    "kp_ids": [
+      "english-sh2024-g7b-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “比较级 better” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「比较级 better」。",
+      "L2 good 的比较级是 better，表示更好",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c2-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 2 Better future · Hard work for a better life，Hard work for a better life）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c2-0010",
+    "kp_ids": [
+      "english-sh2024-g7b-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：工作 → ________；并写出 hard 的词义 ________。",
+    "answer": "work；努力的",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 工作 的英文。",
+      "L2 工作 对应 work；hard 意为「努力的」。",
+      "L3 依次为 work 与「努力的」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c2-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 2 Better future · Hard work for a better life，Hard work for a better life）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c2-0011",
+    "kp_ids": [
+      "english-sh2024-g7b-c2-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 hard 和 work 各造一个句子，并说明 比较级 better 的作用。",
+    "answer": "示例：Hard work leads to a better life.；比较级 better 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：good 的比较级是 better，表示更好。",
+      "L3 参考例句 Hard work leads to a better life.，用 hard（努力的）与 work（工作）造句，并指出 比较级 better 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c2-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 2 Better future · Hard work for a better life，Hard work for a better life）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c2-0012",
+    "kp_ids": [
+      "english-sh2024-g7b-c2-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “Hard work for a better life”，写 3—5 句话的小短文，至少使用 hard、work 两个核心词，并正确运用 比较级 better。",
+    "answer": "要点：含 hard（努力的）、work（工作）；正确运用 比较级 better；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 Hard work for a better life 要表达的要点，再选核心词。",
+      "L2 布局：用 hard/work 展开，遵循「good 的比较级是 better，表示更好」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 hard、work，并运用 比较级 better（good 的比较级是 better，表示更好），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c2-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 2 Better future · Hard work for a better life，Hard work for a better life）",
+    "edition": "sh-jh-2024-54"
+  }
+]

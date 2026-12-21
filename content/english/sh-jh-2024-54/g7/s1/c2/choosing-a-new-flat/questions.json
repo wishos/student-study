@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g7a-c2-0007",
+    "kp_ids": [
+      "english-sh2024-g7a-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “flat” 的中文意思是（　）\nA. 选择　B. 卧室　C. 公寓　D. 厨房",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 Choosing a new flat，先想 flat 属于哪一类词。",
+      "L2 回忆核心词汇表：flat = 公寓。",
+      "L3 flat 意为「公寓」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c2-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 2 My neighbourhood · Choosing a new flat，Choosing a new flat）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c2-0008",
+    "kp_ids": [
+      "english-sh2024-g7a-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：公寓 → ________（本单元核心词）",
+    "answer": "flat",
+    "scaffold_hints": [
+      "L1 看中文义「公寓」，回忆对应的英文词。",
+      "L2 核心词汇表中 公寓 对应 flat。",
+      "L3 答案为 flat，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c2-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 2 My neighbourhood · Choosing a new flat，Choosing a new flat）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c2-0009",
+    "kp_ids": [
+      "english-sh2024-g7a-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “would like 表偏好” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「would like 表偏好」。",
+      "L2 would like + 名词/to do，表示想要",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c2-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 2 My neighbourhood · Choosing a new flat，Choosing a new flat）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c2-0010",
+    "kp_ids": [
+      "english-sh2024-g7a-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：选择 → ________；并写出 flat 的词义 ________。",
+    "answer": "choose；公寓",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 选择 的英文。",
+      "L2 选择 对应 choose；flat 意为「公寓」。",
+      "L3 依次为 choose 与「公寓」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c2-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 2 My neighbourhood · Choosing a new flat，Choosing a new flat）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c2-0011",
+    "kp_ids": [
+      "english-sh2024-g7a-c2-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 flat 和 choose 各造一个句子，并说明 would like 表偏好 的作用。",
+    "answer": "示例：I would like a new flat.；would like 表偏好 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：would like + 名词/to do，表示想要。",
+      "L3 参考例句 I would like a new flat.，用 flat（公寓）与 choose（选择）造句，并指出 would like 表偏好 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c2-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 2 My neighbourhood · Choosing a new flat，Choosing a new flat）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c2-0012",
+    "kp_ids": [
+      "english-sh2024-g7a-c2-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “Choosing a new flat”，写 3—5 句话的小短文，至少使用 flat、choose 两个核心词，并正确运用 would like 表偏好。",
+    "answer": "要点：含 flat（公寓）、choose（选择）；正确运用 would like 表偏好；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 Choosing a new flat 要表达的要点，再选核心词。",
+      "L2 布局：用 flat/choose 展开，遵循「would like + 名词/to do，表示想要」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 flat、choose，并运用 would like 表偏好（would like + 名词/to do，表示想要），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c2-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 2 My neighbourhood · Choosing a new flat，Choosing a new flat）",
+    "edition": "sh-jh-2024-54"
+  }
+]

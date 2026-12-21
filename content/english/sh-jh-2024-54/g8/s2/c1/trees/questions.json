@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g8b-c1-0001",
+    "kp_ids": [
+      "english-sh2024-g8b-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “tree” 的中文意思是（　）\nA. 种植　B. 保护　C. 树　D. 环境",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 Trees，先想 tree 属于哪一类词。",
+      "L2 回忆核心词汇表：tree = 树。",
+      "L3 tree 意为「树」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8b-c1-001"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第2学期 Module 1 Nature and environment · Trees，Trees）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8b-c1-0002",
+    "kp_ids": [
+      "english-sh2024-g8b-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：树 → ________（本单元核心词）",
+    "answer": "tree",
+    "scaffold_hints": [
+      "L1 看中文义「树」，回忆对应的英文词。",
+      "L2 核心词汇表中 树 对应 tree。",
+      "L3 答案为 tree，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8b-c1-001"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第2学期 Module 1 Nature and environment · Trees，Trees）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8b-c1-0003",
+    "kp_ids": [
+      "english-sh2024-g8b-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “被动语态一般现在时” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「被动语态一般现在时」。",
+      "L2 is/are + 过去分词，表示「被…」",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8b-c1-002"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第2学期 Module 1 Nature and environment · Trees，Trees）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8b-c1-0004",
+    "kp_ids": [
+      "english-sh2024-g8b-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：种植 → ________；并写出 tree 的词义 ________。",
+    "answer": "plant；树",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 种植 的英文。",
+      "L2 种植 对应 plant；tree 意为「树」。",
+      "L3 依次为 plant 与「树」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8b-c1-001"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第2学期 Module 1 Nature and environment · Trees，Trees）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8b-c1-0005",
+    "kp_ids": [
+      "english-sh2024-g8b-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 tree 和 plant 各造一个句子，并说明 被动语态一般现在时 的作用。",
+    "answer": "示例：Trees are planted every year.；被动语态一般现在时 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：is/are + 过去分词，表示「被…」。",
+      "L3 参考例句 Trees are planted every year.，用 tree（树）与 plant（种植）造句，并指出 被动语态一般现在时 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8b-c1-002"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第2学期 Module 1 Nature and environment · Trees，Trees）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g8b-c1-0006",
+    "kp_ids": [
+      "english-sh2024-g8b-c1-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “Trees”，写 3—5 句话的小短文，至少使用 tree、plant 两个核心词，并正确运用 被动语态一般现在时。",
+    "answer": "要点：含 tree（树）、plant（种植）；正确运用 被动语态一般现在时；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 Trees 要表达的要点，再选核心词。",
+      "L2 布局：用 tree/plant 展开，遵循「is/are + 过去分词，表示「被…」」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 tree、plant，并运用 被动语态一般现在时（is/are + 过去分词，表示「被…」），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g8b-c1-002"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）8年级第2学期 Module 1 Nature and environment · Trees，Trees）",
+    "edition": "sh-jh-2024-54"
+  }
+]

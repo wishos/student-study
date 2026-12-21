@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g9b-c2-001",
+    "kp_id": "english-sh2024-g9b-c2-kp01",
+    "wrong_pattern": "把 place 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 place 与 visit",
+    "fix_strategy": "place 的正确含义是「地方」，结合例句记忆：I have been to many interesting places.",
+    "countermeasure_q_ids": [
+      "q-english-g9b-c2-0001"
+    ]
+  },
+  {
+    "id": "pf-english-g9b-c2-002",
+    "kp_id": "english-sh2024-g9b-c2-kp01",
+    "wrong_pattern": "现在完成时表经历 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：have been to 表示去过。套用例句结构：I have been to many interesting places.",
+    "countermeasure_q_ids": [
+      "q-english-g9b-c2-0003"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g6b-c1-005",
+    "kp_id": "english-sh2024-g6b-c1-kp03",
+    "wrong_pattern": "把 festival 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 festival 与 tradition",
+    "fix_strategy": "festival 的正确含义是「节日」，结合例句记忆：We celebrated the Dragon Boat Festival.",
+    "countermeasure_q_ids": [
+      "q-english-g6b-c1-0013"
+    ]
+  },
+  {
+    "id": "pf-english-g6b-c1-006",
+    "kp_id": "english-sh2024-g6b-c1-kp03",
+    "wrong_pattern": "一般过去时规则动词 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：过去发生用动词过去式，规则动词加 -ed。套用例句结构：We celebrated the Dragon Boat Festival.",
+    "countermeasure_q_ids": [
+      "q-english-g6b-c1-0015"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-english-g6b-c3-005",
+    "kp_id": "english-sh2024-g6b-c3-kp03",
+    "wrong_pattern": "把 forest 误理解为其他词义",
+    "root_cause": "把核心词的中英文对应记混或拼写写错，尤其是 forest 与 tree",
+    "fix_strategy": "forest 的正确含义是「森林」，结合例句记忆：We need to protect forests.",
+    "countermeasure_q_ids": [
+      "q-english-g6b-c3-0013"
+    ]
+  },
+  {
+    "id": "pf-english-g6b-c3-006",
+    "kp_id": "english-sh2024-g6b-c3-kp03",
+    "wrong_pattern": "need to do 结构 用法混淆，句子成分位置出错",
+    "root_cause": "只记住中文翻译，未掌握English的句法位置与搭配",
+    "fix_strategy": "记住规则：need to + 动词原形，表示需要做某事。套用例句结构：We need to protect forests.",
+    "countermeasure_q_ids": [
+      "q-english-g6b-c3-0015"
+    ]
+  }
+]

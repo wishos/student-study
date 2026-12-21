@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g7b-c1-0019",
+    "kp_ids": [
+      "english-sh2024-g7b-c1-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “shop” 的中文意思是（　）\nA. 买　B. 价格　C. 购物　D. 选择",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 Let's go shopping，先想 shop 属于哪一类词。",
+      "L2 回忆核心词汇表：shop = 购物。",
+      "L3 shop 意为「购物」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c1-007"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 1 Garden City and its neighbours · Let's go shopping，Let's go shopping）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c1-0020",
+    "kp_ids": [
+      "english-sh2024-g7b-c1-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：购物 → ________（本单元核心词）",
+    "answer": "shop",
+    "scaffold_hints": [
+      "L1 看中文义「购物」，回忆对应的英文词。",
+      "L2 核心词汇表中 购物 对应 shop。",
+      "L3 答案为 shop，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c1-007"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 1 Garden City and its neighbours · Let's go shopping，Let's go shopping）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c1-0021",
+    "kp_ids": [
+      "english-sh2024-g7b-c1-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “go + doing 表活动” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「go + doing 表活动」。",
+      "L2 go shopping/swimming 表示去做某事",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c1-008"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 1 Garden City and its neighbours · Let's go shopping，Let's go shopping）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c1-0022",
+    "kp_ids": [
+      "english-sh2024-g7b-c1-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：买 → ________；并写出 shop 的词义 ________。",
+    "answer": "buy；购物",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 买 的英文。",
+      "L2 买 对应 buy；shop 意为「购物」。",
+      "L3 依次为 buy 与「购物」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c1-007"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 1 Garden City and its neighbours · Let's go shopping，Let's go shopping）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c1-0023",
+    "kp_ids": [
+      "english-sh2024-g7b-c1-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 shop 和 buy 各造一个句子，并说明 go + doing 表活动 的作用。",
+    "answer": "示例：Let's go shopping.；go + doing 表活动 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：go shopping/swimming 表示去做某事。",
+      "L3 参考例句 Let's go shopping.，用 shop（购物）与 buy（买）造句，并指出 go + doing 表活动 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c1-008"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 1 Garden City and its neighbours · Let's go shopping，Let's go shopping）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c1-0024",
+    "kp_ids": [
+      "english-sh2024-g7b-c1-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “Let's go shopping”，写 3—5 句话的小短文，至少使用 shop、buy 两个核心词，并正确运用 go + doing 表活动。",
+    "answer": "要点：含 shop（购物）、buy（买）；正确运用 go + doing 表活动；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 Let's go shopping 要表达的要点，再选核心词。",
+      "L2 布局：用 shop/buy 展开，遵循「go shopping/swimming 表示去做某事」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 shop、buy，并运用 go + doing 表活动（go shopping/swimming 表示去做某事），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c1-008"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 1 Garden City and its neighbours · Let's go shopping，Let's go shopping）",
+    "edition": "sh-jh-2024-54"
+  }
+]

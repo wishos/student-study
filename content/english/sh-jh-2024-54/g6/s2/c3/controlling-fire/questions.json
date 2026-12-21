@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g6b-c3-0019",
+    "kp_ids": [
+      "english-sh2024-g6b-c3-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “fire” 的中文意思是（　）\nA. 危险的　B. 烟　C. 火　D. 安全的",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 Controlling fire，先想 fire 属于哪一类词。",
+      "L2 回忆核心词汇表：fire = 火。",
+      "L3 fire 意为「火」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c3-007"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 3 The natural world · Controlling fire，Controlling fire）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6b-c3-0020",
+    "kp_ids": [
+      "english-sh2024-g6b-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：火 → ________（本单元核心词）",
+    "answer": "fire",
+    "scaffold_hints": [
+      "L1 看中文义「火」，回忆对应的英文词。",
+      "L2 核心词汇表中 火 对应 fire。",
+      "L3 答案为 fire，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c3-007"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 3 The natural world · Controlling fire，Controlling fire）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6b-c3-0021",
+    "kp_ids": [
+      "english-sh2024-g6b-c3-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “祈使句否定” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「祈使句否定」。",
+      "L2 Don't + 动词原形，表示命令不要做",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c3-008"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 3 The natural world · Controlling fire，Controlling fire）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6b-c3-0022",
+    "kp_ids": [
+      "english-sh2024-g6b-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：危险的 → ________；并写出 fire 的词义 ________。",
+    "answer": "dangerous；火",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 危险的 的英文。",
+      "L2 危险的 对应 dangerous；fire 意为「火」。",
+      "L3 依次为 dangerous 与「火」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c3-007"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 3 The natural world · Controlling fire，Controlling fire）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6b-c3-0023",
+    "kp_ids": [
+      "english-sh2024-g6b-c3-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 fire 和 dangerous 各造一个句子，并说明 祈使句否定 的作用。",
+    "answer": "示例：Don't play with fire.；祈使句否定 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：Don't + 动词原形，表示命令不要做。",
+      "L3 参考例句 Don't play with fire.，用 fire（火）与 dangerous（危险的）造句，并指出 祈使句否定 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c3-008"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 3 The natural world · Controlling fire，Controlling fire）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6b-c3-0024",
+    "kp_ids": [
+      "english-sh2024-g6b-c3-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “Controlling fire”，写 3—5 句话的小短文，至少使用 fire、dangerous 两个核心词，并正确运用 祈使句否定。",
+    "answer": "要点：含 fire（火）、dangerous（危险的）；正确运用 祈使句否定；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 Controlling fire 要表达的要点，再选核心词。",
+      "L2 布局：用 fire/dangerous 展开，遵循「Don't + 动词原形，表示命令不要做」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 fire、dangerous，并运用 祈使句否定（Don't + 动词原形，表示命令不要做），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6b-c3-008"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第2学期 Module 3 The natural world · Controlling fire，Controlling fire）",
+    "edition": "sh-jh-2024-54"
+  }
+]

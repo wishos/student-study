@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g7a-c3-0007",
+    "kp_ids": [
+      "english-sh2024-g7a-c3-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “international” 的中文意思是（　）\nA. 食物　B. 节日　C. 国际的　D. 品尝",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 International Food Festival，先想 international 属于哪一类词。",
+      "L2 回忆核心词汇表：international = 国际的。",
+      "L3 international 意为「国际的」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c3-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 3 Diet and health · International Food Festival，International Food Festival）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c3-0008",
+    "kp_ids": [
+      "english-sh2024-g7a-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：国际的 → ________（本单元核心词）",
+    "answer": "international",
+    "scaffold_hints": [
+      "L1 看中文义「国际的」，回忆对应的英文词。",
+      "L2 核心词汇表中 国际的 对应 international。",
+      "L3 答案为 international，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c3-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 3 Diet and health · International Food Festival，International Food Festival）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c3-0009",
+    "kp_ids": [
+      "english-sh2024-g7a-c3-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “一般将来时 be going to” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「一般将来时 be going to」。",
+      "L2 be going to + 动词原形，表示打算",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c3-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 3 Diet and health · International Food Festival，International Food Festival）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c3-0010",
+    "kp_ids": [
+      "english-sh2024-g7a-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：食物 → ________；并写出 international 的词义 ________。",
+    "answer": "food；国际的",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 食物 的英文。",
+      "L2 食物 对应 food；international 意为「国际的」。",
+      "L3 依次为 food 与「国际的」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c3-003"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 3 Diet and health · International Food Festival，International Food Festival）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c3-0011",
+    "kp_ids": [
+      "english-sh2024-g7a-c3-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 international 和 food 各造一个句子，并说明 一般将来时 be going to 的作用。",
+    "answer": "示例：We are going to have a food festival.；一般将来时 be going to 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：be going to + 动词原形，表示打算。",
+      "L3 参考例句 We are going to have a food festival.，用 international（国际的）与 food（食物）造句，并指出 一般将来时 be going to 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c3-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 3 Diet and health · International Food Festival，International Food Festival）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7a-c3-0012",
+    "kp_ids": [
+      "english-sh2024-g7a-c3-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “International Food Festival”，写 3—5 句话的小短文，至少使用 international、food 两个核心词，并正确运用 一般将来时 be going to。",
+    "answer": "要点：含 international（国际的）、food（食物）；正确运用 一般将来时 be going to；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 International Food Festival 要表达的要点，再选核心词。",
+      "L2 布局：用 international/food 展开，遵循「be going to + 动词原形，表示打算」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 international、food，并运用 一般将来时 be going to（be going to + 动词原形，表示打算），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7a-c3-004"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第1学期 Module 3 Diet and health · International Food Festival，International Food Festival）",
+    "edition": "sh-jh-2024-54"
+  }
+]

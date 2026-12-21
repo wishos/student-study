@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g6a-c2-0019",
+    "kp_ids": [
+      "english-sh2024-g6a-c2-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “rule” 的中文意思是（　）\nA. 必须　B. 安静的　C. 规则　D. 标志",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 Rules round us，先想 rule 属于哪一类词。",
+      "L2 回忆核心词汇表：rule = 规则。",
+      "L3 rule 意为「规则」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c2-007"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 2 Places and activities · Rules round us，Rules round us）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6a-c2-0020",
+    "kp_ids": [
+      "english-sh2024-g6a-c2-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：规则 → ________（本单元核心词）",
+    "answer": "rule",
+    "scaffold_hints": [
+      "L1 看中文义「规则」，回忆对应的英文词。",
+      "L2 核心词汇表中 规则 对应 rule。",
+      "L3 答案为 rule，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c2-007"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 2 Places and activities · Rules round us，Rules round us）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6a-c2-0021",
+    "kp_ids": [
+      "english-sh2024-g6a-c2-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “情态动词 must / mustn't” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「情态动词 must / mustn't」。",
+      "L2 must 表「必须」，mustn't 表「禁止」，后接动词原形",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c2-008"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 2 Places and activities · Rules round us，Rules round us）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6a-c2-0022",
+    "kp_ids": [
+      "english-sh2024-g6a-c2-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：必须 → ________；并写出 rule 的词义 ________。",
+    "answer": "must；规则",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 必须 的英文。",
+      "L2 必须 对应 must；rule 意为「规则」。",
+      "L3 依次为 must 与「规则」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c2-007"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 2 Places and activities · Rules round us，Rules round us）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6a-c2-0023",
+    "kp_ids": [
+      "english-sh2024-g6a-c2-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 rule 和 must 各造一个句子，并说明 情态动词 must / mustn't 的作用。",
+    "answer": "示例：We must keep quiet.；情态动词 must / mustn't 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：must 表「必须」，mustn't 表「禁止」，后接动词原形。",
+      "L3 参考例句 We must keep quiet.，用 rule（规则）与 must（必须）造句，并指出 情态动词 must / mustn't 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c2-008"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 2 Places and activities · Rules round us，Rules round us）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g6a-c2-0024",
+    "kp_ids": [
+      "english-sh2024-g6a-c2-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “Rules round us”，写 3—5 句话的小短文，至少使用 rule、must 两个核心词，并正确运用 情态动词 must / mustn't。",
+    "answer": "要点：含 rule（规则）、must（必须）；正确运用 情态动词 must / mustn't；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 Rules round us 要表达的要点，再选核心词。",
+      "L2 布局：用 rule/must 展开，遵循「must 表「必须」，mustn't 表「禁止」，后接动词原形」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 rule、must，并运用 情态动词 must / mustn't（must 表「必须」，mustn't 表「禁止」，后接动词原形），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g6a-c2-008"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）6年级第1学期 Module 2 Places and activities · Rules round us，Rules round us）",
+    "edition": "sh-jh-2024-54"
+  }
+]

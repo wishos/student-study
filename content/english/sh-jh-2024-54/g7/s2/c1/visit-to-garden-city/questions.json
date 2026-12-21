@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-english-g7b-c1-0013",
+    "kp_ids": [
+      "english-sh2024-g7b-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "词汇辨析：单词 “visit” 的中文意思是（　）\nA. 花园　B. 城市　C. 参观　D. 地方",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 本单元主题是 A visit to Garden City，先想 visit 属于哪一类词。",
+      "L2 回忆核心词汇表：visit = 参观。",
+      "L3 visit 意为「参观」，故选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c1-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 1 Garden City and its neighbours · A visit to Garden City，A visit to Garden City）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c1-0014",
+    "kp_ids": [
+      "english-sh2024-g7b-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "根据中文提示补全单词：参观 → ________（本单元核心词）",
+    "answer": "visit",
+    "scaffold_hints": [
+      "L1 看中文义「参观」，回忆对应的英文词。",
+      "L2 核心词汇表中 参观 对应 visit。",
+      "L3 答案为 visit，注意拼写与词义对应。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c1-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 1 Garden City and its neighbours · A visit to Garden City，A visit to Garden City）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c1-0015",
+    "kp_ids": [
+      "english-sh2024-g7b-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "语法运用：下列关于 “介词 to 表方向” 的用法，正确的是（　）\nA. 可随意省略句子成分　B. 遵循固定位置与搭配规则　C. 只用于口语不受语法约束　D. 与中文语序完全一致",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 本题考查语法点「介词 to 表方向」。",
+      "L2 a visit to + 地点，表示去某地参观",
+      "L3 语言表达需遵循固定语法规则，不能直译中文语序；选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c1-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 1 Garden City and its neighbours · A visit to Garden City，A visit to Garden City）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c1-0016",
+    "kp_ids": [
+      "english-sh2024-g7b-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用本单元词汇填空：花园 → ________；并写出 visit 的词义 ________。",
+    "answer": "garden；参观",
+    "scaffold_hints": [
+      "L1 两空分别考词义与词形，先回忆 花园 的英文。",
+      "L2 花园 对应 garden；visit 意为「参观」。",
+      "L3 依次为 garden 与「参观」，注意中英对应准确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c1-005"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 1 Garden City and its neighbours · A visit to Garden City，A visit to Garden City）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c1-0017",
+    "kp_ids": [
+      "english-sh2024-g7b-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用 visit 和 garden 各造一个句子，并说明 介词 to 表方向 的作用。",
+    "answer": "示例：We have a visit to Garden City.；介词 to 表方向 用于明确句子成分关系，使表达准确。",
+    "scaffold_hints": [
+      "L1 先明确两词词义，再套用单元例句结构。",
+      "L2 用法规则：a visit to + 地点，表示去某地参观。",
+      "L3 参考例句 We have a visit to Garden City.，用 visit（参观）与 garden（花园）造句，并指出 介词 to 表方向 保证句子结构正确。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c1-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 1 Garden City and its neighbours · A visit to Garden City，A visit to Garden City）",
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-english-g7b-c1-0018",
+    "kp_ids": [
+      "english-sh2024-g7b-c1-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "围绕主题 “A visit to Garden City”，写 3—5 句话的小短文，至少使用 visit、garden 两个核心词，并正确运用 介词 to 表方向。",
+    "answer": "要点：含 visit（参观）、garden（花园）；正确运用 介词 to 表方向；语义连贯。",
+    "scaffold_hints": [
+      "L1 先列主题 A visit to Garden City 要表达的要点，再选核心词。",
+      "L2 布局：用 visit/garden 展开，遵循「a visit to + 地点，表示去某地参观」。",
+      "L3 写作按「主题句—展开—小结」组织，正确嵌入 visit、garden，并运用 介词 to 表方向（a visit to + 地点，表示去某地参观），做到语法正确、语义连贯。"
+    ],
+    "pitfall_ids": [
+      "pf-english-g7b-c1-006"
+    ],
+    "source": "自编（牛津上海版 2024 牛津上海版（五四制）7年级第2学期 Module 1 Garden City and its neighbours · A visit to Garden City，A visit to Garden City）",
+    "edition": "sh-jh-2024-54"
+  }
+]
