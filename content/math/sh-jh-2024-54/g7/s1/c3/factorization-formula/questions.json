@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c3-0015",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "x²−9=(____)(____)。",
+    "answer": "(x+3)(x−3)",
+    "scaffold_hints": [
+      "L1 平方差公式。",
+      "L2 x²−3²。",
+      "L3 x²−9=x²−3²=(x+3)(x−3)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0016",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "x²+4x+4=(____)²。",
+    "answer": "x+2",
+    "scaffold_hints": [
+      "L1 完全平方公式。",
+      "L2 4x=2·x·2。",
+      "L3 x²+4x+4=x²+2·x·2+2²=(x+2)²。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0017",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列能用平方差公式分解的是（　）\nA. x²+9　B. x²−9　C. x²+6x+9　D. −x²−9",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 两项、异号、都是平方。",
+      "L2 x²−9 符合。",
+      "L3 A 同号；B 是 x²−3²，符合平方差；C 是三项（完全平方）；D 两项都负。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0018",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "分解因式：4x²−25。",
+    "answer": "(2x+5)(2x−5)",
+    "scaffold_hints": [
+      "L1 两项平方差。",
+      "L2 (2x)²−5²。",
+      "L3 4x²−25=(2x)²−5²=(2x+5)(2x−5)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0019",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "分解因式：x²−6x+9。",
+    "answer": "(x−3)²",
+    "scaffold_hints": [
+      "L1 完全平方，中间负号。",
+      "L2 x²−2·x·3+3²。",
+      "L3 x²−6x+9=x²−2·x·3+3²=(x−3)²。中间项 −6x 说明是差的平方。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0020",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "分解因式：a²b²−1=____。",
+    "answer": "(ab+1)(ab−1)",
+    "scaffold_hints": [
+      "L1 把 ab 看作整体。",
+      "L2 (ab)²−1²。",
+      "L3 a²b²−1=(ab)²−1²=(ab+1)(ab−1)。把 ab 看作一个整体应用平方差公式。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0021",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "分解因式：2x³−8x（提示：先提公因式，再用公式）。",
+    "answer": "2x(x+2)(x−2)",
+    "scaffold_hints": [
+      "L1 先提 2x。",
+      "L2 2x(x²−4)=2x(x+2)(x−2)。",
+      "L3 先提公因式 2x：2x³−8x=2x(x²−4)。括号内 x²−4 符合平方差，继续分解为 (x+2)(x−2)。所以 2x³−8x=2x(x+2)(x−2)。因式分解一般先提公因式，再考虑公式。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c1-0022",
+    "kp_ids": [
+      "math-sh2024-g7a-c1-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "a+(b−c)=____。",
+    "answer": "a+b−c",
+    "scaffold_hints": [
+      "L1 括号前是加号。",
+      "L2 直接去括号。",
+      "L3 括号前是 +，去括号后各项符号不变：a+(b−c)=a+b−c。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c1-0023",
+    "kp_ids": [
+      "math-sh2024-g7a-c1-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "a−(b−c)=____。",
+    "answer": "a−b+c",
+    "scaffold_hints": [
+      "L1 括号前是减号。",
+      "L2 各项都变号。",
+      "L3 括号前是 −，去括号后各项都变号：a−(b−c)=a−b+c。注意 −c 变成 +c。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c1-0024",
+    "kp_ids": [
+      "math-sh2024-g7a-c1-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "化简 2(a+b) 正确的是（　）\nA. 2a+b　B. 2a+2b　C. a+2b　D. 2ab",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 用乘法分配律。",
+      "L2 2 乘每一项。",
+      "L3 2(a+b)=2·a+2·b=2a+2b。选 B。A 漏乘了 b。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c1-0025",
+    "kp_ids": [
+      "math-sh2024-g7a-c1-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "化简：3x−2(x−1)。",
+    "answer": "x+2",
+    "scaffold_hints": [
+      "L1 先去括号，注意负号。",
+      "L2 −2(x−1)=−2x+2；3x−2x+2=x+2。",
+      "L3 先去括号：−2(x−1)=−2x+2（−2 乘 x 得 −2x，乘 −1 得 +2）。所以 3x−2x+2=x+2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c1-0026",
+    "kp_ids": [
+      "math-sh2024-g7a-c1-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "化简：(3a²−2a+1)−(a²−a−3)。",
+    "answer": "2a²−a+4",
+    "scaffold_hints": [
+      "L1 第二个括号前是减号，各项变号。",
+      "L2 3a²−2a+1−a²+a+3；合并得 2a²−a+4。",
+      "L3 去括号：(3a²−2a+1)−(a²−a−3)=3a²−2a+1−a²+a+3（第二括号各项变号）。合并同类项：3a²−a²=2a²，−2a+a=−a，1+3=4。结果 2a²−a+4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c1-0027",
+    "kp_ids": [
+      "math-sh2024-g7a-c1-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "化简 5(x−2)−3(x−1)=____。",
+    "answer": "2x−7",
+    "scaffold_hints": [
+      "L1 分别去括号再合并。",
+      "L2 5x−10−3x+3=2x−7。",
+      "L3 5(x−2)=5x−10，−3(x−1)=−3x+3。合并：5x−3x=2x，−10+3=−7。结果 2x−7。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c1-0028",
+    "kp_ids": [
+      "math-sh2024-g7a-c1-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "长方形长 (2a+3) cm、宽 (a−1) cm，用式子表示周长并化简。",
+    "answer": "2[(2a+3)+(a−1)]=2(3a+2)=6a+4（cm）",
+    "scaffold_hints": [
+      "L1 周长=2(长+宽)。",
+      "L2 先算长+宽=3a+2，再乘 2。",
+      "L3 周长=2[(2a+3)+(a−1)]=2(2a+3+a−1)=2(3a+2)=6a+4 cm。括号内先合并同类项，再去括号乘 2。答：周长 (6a+4) cm。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

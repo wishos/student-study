@@ -1,0 +1,22 @@
+{
+  "id": "math-sh2024-g9a-c3-kp03",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "chapter": "29 三角初步",
+  "title": "解直角三角形",
+  "prerequisites": [
+    "math-sh2024-g9a-c3-kp01",
+    "math-sh2024-g9a-c3-kp02",
+    "math-sh2024-g8a-c4-kp03"
+  ],
+  "difficulty": 4,
+  "cognitive_level": "应用",
+  "tags": [
+    "解直角三角形",
+    "勾股定理",
+    "三角比"
+  ],
+  "source": "沪教版（五四制·2024）九上 29.2 解直角三角形"
+}

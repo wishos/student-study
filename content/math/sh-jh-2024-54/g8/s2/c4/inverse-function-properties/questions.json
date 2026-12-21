@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8b-c4-0008",
+    "kp_ids": [
+      "math-sh2024-g8b-c4-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "反比例函数 y=k/x 的图像是____。",
+    "answer": "双曲线",
+    "scaffold_hints": [
+      "L1 图像形状。",
+      "L2 双曲线。",
+      "L3 反比例函数图像是双曲线，由两支组成。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c4-0009",
+    "kp_ids": [
+      "math-sh2024-g8b-c4-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "k>0 时，反比例函数的图像在第____象限。",
+    "answer": "一、三",
+    "scaffold_hints": [
+      "L1 象限位置。",
+      "L2 一、三象限。",
+      "L3 k>0 时双曲线两支在一、三象限。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c4-0010",
+    "kp_ids": [
+      "math-sh2024-g8b-c4-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "反比例函数 y=−3/x 的图像在（　）\nA. 一、三象限　B. 二、四象限　C. 一、二象限　D. 三、四象限",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 k=−3<0。",
+      "L2 二、四象限。",
+      "L3 k=−3<0，图像在二、四象限。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c4-0011",
+    "kp_ids": [
+      "math-sh2024-g8b-c4-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "反比例函数 y=4/x，k>0，说明图像位置及增减性。",
+    "answer": "一、三象限；每支内 y 随 x 增大而减小",
+    "scaffold_hints": [
+      "L1 k>0 的性质。",
+      "L2 一、三象限，每个象限内递减。",
+      "L3 k=4>0，图像在一、三象限，在每个象限内 y 随 x 增大而减小。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c4-0012",
+    "kp_ids": [
+      "math-sh2024-g8b-c4-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "反比例函数图像与坐标轴____（填'相交'或'不相交'）。",
+    "answer": "不相交",
+    "scaffold_hints": [
+      "L1 x≠0、y≠0。",
+      "L2 不相交。",
+      "L3 因为 x≠0、y≠0，双曲线无限靠近坐标轴但不相交。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c4-0013",
+    "kp_ids": [
+      "math-sh2024-g8b-c4-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "点 (2,−3) 在反比例函数 y=k/x 上，判断图像在哪两个象限。",
+    "answer": "二、四象限",
+    "scaffold_hints": [
+      "L1 先求 k。",
+      "L2 k=2×(−3)=−6<0，二、四象限。",
+      "L3 k=xy=2×(−3)=−6<0，所以图像在二、四象限。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c4-0014",
+    "kp_ids": [
+      "math-sh2024-g8b-c4-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "反比例函数 y=k/x 图像经过点 (1,4)。求 k，并判断点 (2,2) 是否在图像上。",
+    "answer": "k=4；(2,2) 在图像上",
+    "scaffold_hints": [
+      "L1 求 k 再验证。",
+      "L2 k=4；检验 2×2=4=k，在图像上。",
+      "L3 k=xy=1×4=4。检验点 (2,2)：xy=2×2=4=k，满足 y=4/x，所以在图像上。判断点是否在反比例函数图像上，只需检验 xy 是否等于 k。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c4-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

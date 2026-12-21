@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7b-c4-001",
+    "kp_id": "math-sh2024-g7b-c4-kp01",
+    "wrong_pattern": "把'等边对等角'与'等角对等边'混淆",
+    "root_cause": "条件和结论搞反",
+    "fix_strategy": "等边对等角是性质（边→角）；等角对等边是判定（角→边）。看清已知。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c4-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g7b-c4-002",
+    "kp_id": "math-sh2024-g7b-c4-kp01",
+    "wrong_pattern": "运用三线合一时弄错是哪条线",
+    "root_cause": "三线合一针对顶角与底边",
+    "fix_strategy": "三线合一指顶角平分线、底边中线、底边高重合，都是'顶角'和'底边'相关的线。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c4-0002"
+    ]
+  }
+]

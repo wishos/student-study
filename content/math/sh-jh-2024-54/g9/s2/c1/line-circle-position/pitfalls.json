@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9b-c1-007",
+    "kp_id": "math-sh2024-g9b-c1-kp04",
+    "wrong_pattern": "把公共点个数与 d、r 记反",
+    "root_cause": "列表记忆",
+    "fix_strategy": "d>r 离，d=r 切，d<r 交。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c1-0019"
+    ]
+  },
+  {
+    "id": "pf-math-g9b-c1-008",
+    "kp_id": "math-sh2024-g9b-c1-kp04",
+    "wrong_pattern": "认为相切时直线过圆心",
+    "root_cause": "相切 d=r 不是 d=0",
+    "fix_strategy": "相切时圆心到直线距离等于半径，直线不过圆心。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c1-0020"
+    ]
+  }
+]

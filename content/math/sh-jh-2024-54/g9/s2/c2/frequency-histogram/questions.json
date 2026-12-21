@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9b-c2-0025",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp05"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "某组频数为 12，总数为 60，频率是（　）\nA. 12　B. 0.2　C. 60　D. 5",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 频数除总数。",
+      "L2 12/60。",
+      "L3 频率=12/60=0.2。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0026",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "各组频率之和等于____。",
+    "answer": "1",
+    "scaffold_hints": [
+      "L1 频率性质。",
+      "L2 1。",
+      "L3 所有组的频率之和为 1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0027",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "落在某一组内的数据个数叫____。",
+    "answer": "频数",
+    "scaffold_hints": [
+      "L1 定义。",
+      "L2 频数。",
+      "L3 某组内数据个数叫频数。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0028",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "数据 50 个，某组频率 0.3，求该组频数。",
+    "answer": "15",
+    "scaffold_hints": [
+      "L1 逆用公式。",
+      "L2 50×0.3。",
+      "L3 频数=总数×频率=50×0.3=15。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0029",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "分组 [0,10)、[10,20)、[20,30) 的频数为 5、12、3，求各组频率。",
+    "answer": "0.25、0.6、0.15",
+    "scaffold_hints": [
+      "L1 总数 20。",
+      "L2 频率=频数/20。",
+      "L3 总数=20，频率分别为 5/20=0.25，12/20=0.6，3/20=0.15。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0030",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp05"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "画频数分布直方图时，为什么通常要求组距相等？",
+    "answer": "便于用高度直接比较频数",
+    "scaffold_hints": [
+      "L1 等组距。",
+      "L2 高度=频数。",
+      "L3 等组距时小长方形宽度相同，高度可直接表示频数，比较更直观；不等组距需要用面积表示频数。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

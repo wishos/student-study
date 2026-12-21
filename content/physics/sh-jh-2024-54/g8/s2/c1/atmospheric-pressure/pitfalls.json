@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c1-009",
+    "kp_id": "physics-sh2024-g8b-c1-kp05",
+    "wrong_pattern": "认为吸饮料是靠嘴的吸力",
+    "root_cause": "实为大气压作用",
+    "fix_strategy": "吸气使管内气压减小，大气压把液体压入管中",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c1-0028"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c1-010",
+    "kp_id": "physics-sh2024-g8b-c1-kp05",
+    "wrong_pattern": "认为大气压随高度升高而增大",
+    "root_cause": "方向记反",
+    "fix_strategy": "高度越高空气越稀薄，大气压越小",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c1-0027"
+    ]
+  }
+]

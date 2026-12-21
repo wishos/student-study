@@ -1,0 +1,26 @@
+[
+  {
+    "id": "pf-math-g6a-c1-016",
+    "kp_id": "math-sh2024-g6a-c1-kp02",
+    "wrong_pattern": "把加法的符号直觉迁移到乘法：(-3)×(-4) 算成 -12，或 (-5)×2 算成 10",
+    "root_cause": "没有把负号理解为'方向翻转'，只记了加法里'绝对值大的定符号'，导致两个负数相乘时符号判断反过来",
+    "fix_strategy": "先用数轴做'转身模型'：每出现一个负因数就翻转一次方向，口头说出翻转次数与最终方向，再算绝对值",
+    "countermeasure_q_ids": ["q-math-g6a-c1-0022", "q-math-g6a-c1-0023", "q-math-g6a-c1-0027"]
+  },
+  {
+    "id": "pf-math-g6a-c1-017",
+    "kp_id": "math-sh2024-g6a-c1-kp02",
+    "wrong_pattern": "认为 0÷(-5) 无意义，或把 0÷0 当作 0",
+    "root_cause": "把'除数不能为 0'泛化成'被除数是 0 也不能除'，没有建立均分的操作意义",
+    "fix_strategy": "用分饼干情境区分：0 块饼干分给 5 个人，每人 0 块；但 0 个人来分，'每人多少'没有答案",
+    "countermeasure_q_ids": ["q-math-g6a-c1-0024"]
+  },
+  {
+    "id": "pf-math-g6a-c1-018",
+    "kp_id": "math-sh2024-g6a-c1-kp02",
+    "wrong_pattern": "连除或乘除混合时先算后面：(-12)÷3×2 算成 (-12)÷6=-2",
+    "root_cause": "误以为乘法优先级高于除法，把乘除当作可随意重组的加法式链条",
+    "fix_strategy": "强制两步：先把除法全部改写为乘以倒数，再从左到右逐个计算，并在草稿上写出每步中间结果",
+    "countermeasure_q_ids": ["q-math-g6a-c1-0025", "q-math-g6a-c1-0026", "q-math-g6a-c1-0028"]
+  }
+]

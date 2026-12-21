@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c1-007",
+    "kp_id": "math-sh2024-g7a-c1-kp04",
+    "wrong_pattern": "a−(b−c) 去括号写成 a−b−c，漏给 −c 变号",
+    "root_cause": "去括号只改第一项",
+    "fix_strategy": "括号前是负号，里面每一项都变号：a−(b−c)=a−b+c。可理解为 −1 乘进括号每一项。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c1-0022"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c1-008",
+    "kp_id": "math-sh2024-g7a-c1-kp04",
+    "wrong_pattern": "去括号时系数没分配，如 2(a+b) 写成 2a+b",
+    "root_cause": "乘法分配律用错",
+    "fix_strategy": "2(a+b)=2a+2b，系数 2 要乘括号内每一项。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c1-0023"
+    ]
+  }
+]

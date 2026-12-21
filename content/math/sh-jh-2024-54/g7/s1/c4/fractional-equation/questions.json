@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c4-0029",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "分母中含有____的方程叫分式方程。",
+    "answer": "未知数",
+    "scaffold_hints": [
+      "L1 分式方程的定义。",
+      "L2 分母含未知数。",
+      "L3 分母中含有未知数的方程叫分式方程，如 1/x=2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0030",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "解分式方程时，两边同乘____化为整式方程。",
+    "answer": "最简公分母",
+    "scaffold_hints": [
+      "L1 去分母的方法。",
+      "L2 同乘最简公分母。",
+      "L3 解分式方程的第一步是两边同乘最简公分母，消去分母化为整式方程。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0031",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp05"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "解分式方程后必须检验，是为了（　）\nA. 计算更准　B. 剔除增根　C. 简化工式　D. 好看",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 检验的目的。",
+      "L2 剔除使分母为 0 的增根。",
+      "L3 去分母可能引入使公分母为 0 的增根，检验是为了剔除增根。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0032",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "解方程：1/x = 2/(x+1)。",
+    "answer": "x=1",
+    "scaffold_hints": [
+      "L1 去分母后求解并检验。",
+      "L2 乘 x(x+1)：x+1=2x，x=1；检验 1×(1+1)≠0。",
+      "L3 两边乘最简公分母 x(x+1)：x+1=2x，解得 x=1。检验：公分母 x(x+1)=1×2=2≠0，所以 x=1 是原方程的解。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0033",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "解方程：2/(x−1) = 4/(x²−1)。",
+    "answer": "无解（x=1 是增根）",
+    "scaffold_hints": [
+      "L1 去分母求解并检验。",
+      "L2 乘 (x²−1)：2(x+1)=4，x=1；但 x=1 使分母为 0，是增根。",
+      "L3 最简公分母是 x²−1=(x+1)(x−1)。两边乘公分母：2(x+1)=4，x+1=2，x=1。检验：x=1 使 x−1=0、公分母为 0，是增根，舍去。所以原方程无解。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0034",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "解分式方程 x/2 + 1/x = 3/2，去分母时两边应同乘____。",
+    "answer": "2x",
+    "scaffold_hints": [
+      "L1 找公分母。",
+      "L2 2 与 x 的最简公分母 2x。",
+      "L3 分母有 2 和 x，最简公分母是 2x。两边同乘 2x 化为整式方程。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0035",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp05"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "某工程甲独做需 x 天，乙独做需 x+5 天，两人合作需 6 天完成。列分式方程并求解 x。",
+    "answer": "1/x+1/(x+5)=1/6；x=10",
+    "scaffold_hints": [
+      "L1 合作效率=效率和。",
+      "L2 1/x+1/(x+5)=1/6。乘 6x(x+5)：6(x+5)+6x=x(x+5)，x²−7x−30=0，(x−10)(x+3)=0，x=10（舍去−3）。",
+      "L3 甲效率 1/x，乙效率 1/(x+5)，合作效率 1/6。方程：1/x+1/(x+5)=1/6。两边乘 6x(x+5)：6(x+5)+6x=x(x+5)，展开 12x+30=x²+5x，即 x²−7x−30=0，分解 (x−10)(x+3)=0，x=10 或 x=−3。天数须为正且检验公分母≠0，故 x=10。答：甲独做需 10 天。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

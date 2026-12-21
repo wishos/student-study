@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8b-c1-0043",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp07"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "三角形中位线____于第三边，且等于第三边的____。",
+    "answer": "平行；一半",
+    "scaffold_hints": [
+      "L1 中位线定理。",
+      "L2 平行，一半。",
+      "L3 三角形中位线平行于第三边且等于第三边的一半。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-013"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0044",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp07"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "三角形有____条中位线。",
+    "answer": "3",
+    "scaffold_hints": [
+      "L1 中位线数量。",
+      "L2 3 条。",
+      "L3 三角形连接任意两边中点得一条中位线，共 3 条。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-013"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0045",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp07"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "三角形中位线长 4，则它所对应的第三边长（　）\nA. 2　B. 4　C. 8　D. 12",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 中位线=第三边一半。",
+      "L2 第三边=8。",
+      "L3 中位线=第三边÷2，所以第三边=2×4=8。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-013"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0046",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp07"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "三角形第三边长 10，求对应中位线的长。",
+    "answer": "5",
+    "scaffold_hints": [
+      "L1 中位线定理。",
+      "L2 10÷2=5。",
+      "L3 中位线=第三边÷2=10÷2=5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-013"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0047",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp07"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "D、E 分别是 ΔABC 的 AB、AC 中点，BC=12，求 DE 的长及 DE 与 BC 的关系。",
+    "answer": "DE=6，DE∥BC",
+    "scaffold_hints": [
+      "L1 中位线定理。",
+      "L2 DE=BC/2=6，DE∥BC。",
+      "L3 D、E 是两边中点，DE 是中位线，所以 DE∥BC 且 DE=BC÷2=6。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-013"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0048",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp07"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "三角形中位线与中线的区别：中位线连接____，中线连接____。",
+    "answer": "两边中点；顶点与对边中点",
+    "scaffold_hints": [
+      "L1 区分概念。",
+      "L2 两边中点；顶点与对边中点。",
+      "L3 中位线连接两边的中点；中线连接顶点与对边中点。二者不同。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-014"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0049",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp07"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "顺次连接任意四边形各边中点，所得四边形是什么形状？为什么？",
+    "answer": "平行四边形",
+    "scaffold_hints": [
+      "L1 用三角形中位线。",
+      "L2 中位线平行且等于对角线一半，对边平行且相等。",
+      "L3 设四边形 ABCD 各边中点 E、F、G、H。连接对角线 AC，由中位线定理 EF∥AC 且 EF=AC/2，HG∥AC 且 HG=AC/2，所以 EF∥HG 且 EF=HG。一组对边平行且相等，故 EFGH 是平行四边形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-014"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

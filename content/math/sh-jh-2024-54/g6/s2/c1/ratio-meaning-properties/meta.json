@@ -1,0 +1,17 @@
+{
+  "id": "math-sh2024-g6b-c1-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 2,
+  "chapter": "5 比与比例",
+  "title": "比的意义与性质",
+  "prerequisites": [],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "比",
+    "数量关系"
+  ],
+  "source": "沪教版（五四制·2024）六下 5.1 比、比例及其性质"
+}

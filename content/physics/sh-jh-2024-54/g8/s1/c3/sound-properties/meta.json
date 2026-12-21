@@ -1,0 +1,22 @@
+{
+  "id": "physics-sh2024-g8a-c3-kp02",
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 1,
+  "chapter": "3 声现象",
+  "title": "声音的特性",
+  "prerequisites": [
+    "physics-sh2024-g8a-c3-kp01"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "音调",
+    "响度",
+    "音色",
+    "频率",
+    "振幅"
+  ],
+  "source": "沪科版（五四制·2024）八上 3.2 声音的特性"
+}

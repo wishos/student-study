@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c5-001",
+    "kp_id": "math-sh2024-g6b-c5-kp01",
+    "wrong_pattern": "认为 x+y=5 只有一组解",
+    "root_cause": "不理解二元一次方程解的无限性",
+    "fix_strategy": "列举 (1,4)(2,3)(3,2)…说明有无数组，只有加第二个条件才能锁定一组。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c5-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c5-002",
+    "kp_id": "math-sh2024-g6b-c5-kp01",
+    "wrong_pattern": "检验方程组的解时只代入一个方程",
+    "root_cause": "对'解须同时满足所有方程'理解不足",
+    "fix_strategy": "强调'且'的关系：必须每个方程都成立。举只满足一个方程的反例。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c5-0002"
+    ]
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8b-c2-0001",
+    "kp_ids": [
+      "math-sh2024-g8b-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "平面直角坐标系中，水平轴叫____轴，竖直轴叫____轴。",
+    "answer": "x；y",
+    "scaffold_hints": [
+      "L1 坐标轴名称。",
+      "L2 x 轴（横），y 轴（纵）。",
+      "L3 水平的是 x 轴（横轴），竖直的是 y 轴（纵轴）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c2-0002",
+    "kp_ids": [
+      "math-sh2024-g8b-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "点 (3,−2) 在第____象限。",
+    "answer": "四",
+    "scaffold_hints": [
+      "L1 判断符号。",
+      "L2 x>0,y<0，第四象限。",
+      "L3 横坐标正、纵坐标负，是第四象限。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c2-0003",
+    "kp_ids": [
+      "math-sh2024-g8b-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "第二象限内点的坐标符号是（　）\nA. (+,+)　B. (−,+)　C. (−,−)　D. (+,−)",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 第二象限符号。",
+      "L2 (−,+)。",
+      "L3 第二象限 x<0、y>0，符号 (−,+)。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c2-0004",
+    "kp_ids": [
+      "math-sh2024-g8b-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "点 A(−4,5) 在第几象限？",
+    "answer": "第二象限",
+    "scaffold_hints": [
+      "L1 看符号。",
+      "L2 x<0,y>0，第二象限。",
+      "L3 A(−4,5) 横坐标负、纵坐标正，在第二象限。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c2-0005",
+    "kp_ids": [
+      "math-sh2024-g8b-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "x 轴上点的纵坐标是____。",
+    "answer": "0",
+    "scaffold_hints": [
+      "L1 轴上点特征。",
+      "L2 y=0。",
+      "L3 x 轴上的点纵坐标都是 0，形如 (x,0)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c2-0006",
+    "kp_ids": [
+      "math-sh2024-g8b-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "点 P(2,−3) 关于 x 轴对称的点坐标是____；关于原点对称呢？",
+    "answer": "(2,3)；(−2,3)",
+    "scaffold_hints": [
+      "L1 对称的坐标规律。",
+      "L2 关于 x 轴 y 变号；关于原点都变号。",
+      "L3 关于 x 轴对称：x 不变、y 变号，(2,3)。关于原点对称：都变号，(−2,3)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c2-0007",
+    "kp_ids": [
+      "math-sh2024-g8b-c2-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "在坐标系中描出 A(0,3)、B(−2,0)、C(1,−1)，说出各点位置特点。",
+    "answer": "A 在 y 轴正半轴，B 在 x 轴负半轴，C 在第四象限",
+    "scaffold_hints": [
+      "L1 判断轴与象限。",
+      "L2 A 的 x=0 在 y 轴；B 的 y=0 在 x 轴；C(+,−) 第四象限。",
+      "L3 A(0,3) 横坐标为 0，在 y 轴正半轴；B(−2,0) 纵坐标为 0，在 x 轴负半轴；C(1,−1) 符号 (+,−)，在第四象限。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

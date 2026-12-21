@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c3-0013",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "B超是利用声音传递____，超声波碎石是利用声音传递____。",
+    "answer": "信息；能量",
+    "scaffold_hints": [
+      "L1 区分两类应用。",
+      "L2 看病获取信息，碎石做功。",
+      "L3 B超获取人体内部信息属传递信息；超声碎石对结石做功属传递能量。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0014",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列在传播过程中减弱噪声的是（　）\nA. 装消声器　B. 戴耳塞　C. 建隔音墙　D. 禁止鸣笛",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 看作用环节。",
+      "L2 隔音墙阻断传播。",
+      "L3 消声器、禁鸣在声源处，耳塞在人耳处，隔音墙在传播中，选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0015",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "关于超声波，下列说法正确的是（　）\nA. 人耳能听到　B. 频率高于20000 Hz　C. 不能在水中传播　D. 只能传递信息不能传递能量",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 超声频率高。",
+      "L2 高于人耳上限。",
+      "L3 超声波频率高于20000 Hz，人耳听不到，可在水中传播，既能传信息也能传能量。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0016",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "说出控制噪声的三条途径并各举一例。",
+    "answer": "声源/传播/人耳",
+    "scaffold_hints": [
+      "L1 按环节分类。",
+      "L2 三个环节都能减弱。",
+      "L3 ①声源处：汽车装消声器；②传播中：路边设隔音墙；③人耳处：工人戴防噪耳塞。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0017",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "地震前动物常有异常反应，可能与它们能听到什么有关？",
+    "answer": "次声波",
+    "scaffold_hints": [
+      "L1 低于20 Hz人耳听不到。",
+      "L2 地震产生次声。",
+      "L3 地震、海啸会伴随次声波（频率低于20 Hz），人耳听不到，但某些动物能感知，故有异常反应。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0018",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "为教室设计降噪方案，从三个环节各提一条。",
+    "answer": "声源/传播/人耳",
+    "scaffold_hints": [
+      "L1 综合应用控噪。",
+      "L2 三环节协同。",
+      "L3 声源处：轻关门窗、课桌脚加垫；传播中：装窗帘吸音、走廊铺吸音材料；人耳处：嘈杂时戴耳塞。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

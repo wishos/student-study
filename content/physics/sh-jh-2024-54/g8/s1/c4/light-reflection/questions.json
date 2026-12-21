@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c4-0001",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "入射光线与法线夹角为50°，则反射角为____°。",
+    "answer": "50",
+    "scaffold_hints": [
+      "L1 反射角等于入射角。",
+      "L2 入射角就是与法线夹角。",
+      "L3 入射角=50°，由反射定律反射角=入射角=50°。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0002",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "关于反射定律，下列正确的是（　）\nA. 反射角大于入射角　B. 三线不共面　C. 反射角等于入射角　D. 光线与镜面夹角为入射角",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 记住反射定律。",
+      "L2 反射角等于入射角。",
+      "L3 反射定律核心是反射角等于入射角且三线共面，选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0003",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "入射光线与镜面成30°角，求入射角和反射角。",
+    "answer": "60°；60°",
+    "scaffold_hints": [
+      "L1 先由镜面夹角求入射角。",
+      "L2 入射角=90°−30°=60°。",
+      "L3 入射角是光线与法线夹角，=90°−30°=60°；反射角=入射角=60°。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0004",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "我们能从各个方向看到本身不发光的物体，为什么？",
+    "answer": "漫反射",
+    "scaffold_hints": [
+      "L1 表面凹凸不平。",
+      "L2 光被反射向四面八方。",
+      "L3 物体表面发生漫反射，把光反射向各个方向，故各处都能看到；漫反射同样遵守反射定律。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0005",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "关于光路可逆，下列说法正确的是（　）\nA. 只在镜面反射成立　B. 让光逆着反射光线入射会沿原入射光线返回　C. 漫反射不成立　D. 与反射无关",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 光路可逆是普遍性质。",
+      "L2 反向入射沿原路返回。",
+      "L3 在反射现象中光路是可逆的：让光沿原反射光线逆向入射，它会沿原入射光线方向返回，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0006",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "黑板“反光”看不清字，是什么反射造成的？如何改进？",
+    "answer": "镜面反射",
+    "scaffold_hints": [
+      "L1 局部光滑。",
+      "L2 镜面反射集中射向一个方向。",
+      "L3 黑板局部太光滑发生镜面反射，强光集中射入眼中盖过字的漫反射；改用粗糙磨砂黑板或调整座位角度。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

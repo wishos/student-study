@@ -1,0 +1,19 @@
+{
+  "id": "math-sh2024-g7a-c2-kp05",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 1,
+  "chapter": "11 整式的乘除",
+  "title": "完全平方公式",
+  "prerequisites": [
+    "math-sh2024-g7a-c2-kp03"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "乘法公式",
+    "完全平方"
+  ],
+  "source": "沪教版（五四制·2024）七上 11.2 乘法公式"
+}

@@ -1,0 +1,113 @@
+{
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 2,
+  "research_date": "2026-12-19",
+  "source_doc": "docs/research/textbook-catalog-2024-grade9.md",
+  "cohorts": {
+    "2026届": "六上旧教材（四年全程旧教材，考新结构卷）",
+    "2027届": "六上旧教材，七至九年级新教材",
+    "2028届起": "全新教材（本目录适用）"
+  },
+  "chapters": [
+    {
+      "code": "c1",
+      "title": "31 圆",
+      "sections": [
+        {
+          "no": "31.1",
+          "title": "圆的基本性质",
+          "kp_ids": [
+            "math-sh2024-g9b-c1-kp01",
+            "math-sh2024-g9b-c1-kp02",
+            "math-sh2024-g9b-c1-kp03"
+          ]
+        },
+        {
+          "no": "31.2",
+          "title": "直线与圆的位置关系",
+          "kp_ids": [
+            "math-sh2024-g9b-c1-kp04",
+            "math-sh2024-g9b-c1-kp05"
+          ]
+        },
+        {
+          "no": "31.3",
+          "title": "多边形与圆",
+          "kp_ids": [
+            "math-sh2024-g9b-c1-kp06"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c2",
+      "title": "32 抽样与数据分析",
+      "sections": [
+        {
+          "no": "32.1",
+          "title": "总体与样本",
+          "kp_ids": [
+            "math-sh2024-g9b-c2-kp01"
+          ]
+        },
+        {
+          "no": "32.2",
+          "title": "数据的集中趋势",
+          "kp_ids": [
+            "math-sh2024-g9b-c2-kp02",
+            "math-sh2024-g9b-c2-kp03"
+          ]
+        },
+        {
+          "no": "32.3",
+          "title": "数据的离散程度",
+          "kp_ids": [
+            "math-sh2024-g9b-c2-kp04"
+          ]
+        },
+        {
+          "no": "32.4",
+          "title": "数据的分布",
+          "kp_ids": [
+            "math-sh2024-g9b-c2-kp05"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c3",
+      "title": "33 随机事件的概率",
+      "sections": [
+        {
+          "no": "33.1",
+          "title": "随机事件及其发生的可能性",
+          "kp_ids": [
+            "math-sh2024-g9b-c3-kp01"
+          ]
+        },
+        {
+          "no": "33.2",
+          "title": "事件的概率",
+          "kp_ids": [
+            "math-sh2024-g9b-c3-kp02"
+          ]
+        },
+        {
+          "no": "33.3",
+          "title": "用频率估计概率",
+          "kp_ids": [
+            "math-sh2024-g9b-c3-kp03"
+          ]
+        }
+      ]
+    }
+  ],
+  "version_diff": [],
+  "pending_verification": [
+    "节名为多来源交叉核实结果，精确用字以纸质教材为准",
+    "各节课时数未列，如需排课粒度待补搜教师用书",
+    "九年级下册旧教材目录为第27/28章，本目录只采用新教材第31-33章"
+  ]
+}

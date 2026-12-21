@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8a-c3-0029",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "方程 ax²+bx+c=0 两根之和 x₁+x₂=____。",
+    "answer": "−b/a",
+    "scaffold_hints": [
+      "L1 韦达定理。",
+      "L2 −b/a。",
+      "L3 两根之和 x₁+x₂=−b/a。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0030",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "两根之积 x₁x₂=____。",
+    "answer": "c/a",
+    "scaffold_hints": [
+      "L1 韦达定理。",
+      "L2 c/a。",
+      "L3 两根之积 x₁x₂=c/a。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0031",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp05"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "方程 x²−5x+6=0 两根之和是（　）\nA. 5　B. −5　C. 6　D. −6",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 −b/a。",
+      "L2 −(−5)/1=5。",
+      "L3 x₁+x₂=−b/a=−(−5)/1=5。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0032",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "方程 x²−5x+6=0 两根之积是多少？",
+    "answer": "6",
+    "scaffold_hints": [
+      "L1 c/a。",
+      "L2 6/1=6。",
+      "L3 x₁x₂=c/a=6/1=6。（实际两根 2、3，积为 6。）"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0033",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "已知方程 x²−3x+k=0 的一根是 1，求另一根和 k。",
+    "answer": "另一根 2，k=2",
+    "scaffold_hints": [
+      "L1 用两根和或代入。",
+      "L2 x₁+x₂=3，1+x₂=3 得 x₂=2；x₁x₂=k，1×2=2。",
+      "L3 由韦达定理 x₁+x₂=3，一根为 1，则另一根=2。又 x₁x₂=k，所以 k=1×2=2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0034",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "方程 2x²+4x−6=0 两根之和是____。",
+    "answer": "−2",
+    "scaffold_hints": [
+      "L1 −b/a。",
+      "L2 −4/2=−2。",
+      "L3 x₁+x₂=−b/a=−4/2=−2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0035",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp05"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "已知一元二次方程两根之和为 5、两根之积为 6，写出这个方程（二次项系数为 1）。",
+    "answer": "x²−5x+6=0",
+    "scaffold_hints": [
+      "L1 由韦达定理逆推。",
+      "L2 x²−(和)x+积=0 → x²−5x+6=0。",
+      "L3 以 x₁、x₂ 为根的方程（首项系数 1）为 x²−(x₁+x₂)x+x₁x₂=0。代入和 5、积 6 得 x²−5x+6=0。这是韦达定理的逆应用。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

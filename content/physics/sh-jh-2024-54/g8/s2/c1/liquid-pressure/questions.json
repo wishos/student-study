@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c1-0019",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "液体压强公式p=____，其中h表示____。",
+    "answer": "ρgh；该点到液面的深度",
+    "scaffold_hints": [
+      "L1 记住公式与深度含义。",
+      "L2 h是竖直深度。",
+      "L3 p=ρgh，h是该点到自由液面的竖直距离。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0020",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp04"
+    ],
+    "type": "计算",
+    "difficulty": 2,
+    "stem": "水面下2 m深处水的密度1.0×10³ kg/m³，g取10，求压强。",
+    "answer": "2.0×10⁴ Pa",
+    "scaffold_hints": [
+      "L1 套p=ρgh。",
+      "L2 p=1.0×10³×10×2。",
+      "L3 p=ρgh=1.0×10³×10×2=2.0×10⁴ Pa。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0021",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "关于液体压强，正确的是（　）\nA. 只向下有压强　B. 同一深度各方向压强相等　C. 与容器形状有关　D. 深度越浅压强越大",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 液体压强特点。",
+      "L2 同一深度各向相等。",
+      "L3 液体内部向各方向都有压强，同一深度各方向相等，与容器形状无关，随深度增大而增大。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0022",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "水坝为什么修成上窄下宽？",
+    "answer": "深处液体压强大",
+    "scaffold_hints": [
+      "L1 p随深度增大。",
+      "L2 坝底承受压强最大。",
+      "L3 由p=ρgh知深度越大压强越大，坝底受到的水压远大于上部，故修得下宽上窄以承受更大压强。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0023",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "两个底面积相同但形状不同的容器装同种液体至同一深度，底部压强是否相同？",
+    "answer": "相同",
+    "scaffold_hints": [
+      "L1 p只与ρ、h有关。",
+      "L2 与形状无关。",
+      "L3 p=ρgh只取决于液体密度和深度，与容器形状和液体多少无关，两容器底部压强相同。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0024",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "举出两个连通器实例，并说明其原理。",
+    "answer": "茶壶/船闸",
+    "scaffold_hints": [
+      "L1 上端开口下部连通。",
+      "L2 静止时液面相平。",
+      "L3 茶壶嘴与壶身、船闸闸室与上下游都构成连通器：上端开口、下部连通，装同种液体静止时各部分液面相平。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

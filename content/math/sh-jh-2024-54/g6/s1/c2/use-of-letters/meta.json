@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g6a-c2-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 1,
+  "chapter": "2 简单的代数式",
+  "title": "用字母表示数",
+  "prerequisites": [
+    "math-sh2024-g6a-c1-kp05"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "字母表示数",
+    "书写规范",
+    "数量关系"
+  ],
+  "source": "沪教版（五四制·2024）六上 2.1 用字母表示数"
+}

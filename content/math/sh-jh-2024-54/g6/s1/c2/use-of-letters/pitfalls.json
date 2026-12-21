@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6a-c2-001",
+    "kp_id": "math-sh2024-g6a-c2-kp01",
+    "wrong_pattern": "把 3×a 写成 a3，或保留 1a 不化简",
+    "root_cause": "不熟悉代数式书写规范",
+    "fix_strategy": "数字因数写在字母前并省略乘号；1 与字母相乘时 1 省略，1a 应写成 a。",
+    "countermeasure_q_ids": [
+      "q-math-g6a-c2-0003"
+    ]
+  },
+  {
+    "id": "pf-math-g6a-c2-002",
+    "kp_id": "math-sh2024-g6a-c2-kp01",
+    "wrong_pattern": "把'比 a 多 2 元'写成 a+2 元",
+    "root_cause": "括号遗漏，单位归属不清",
+    "fix_strategy": "和差式带单位时先给整个式子加括号：(a+2) 元，表示金额而不是'2 元'修饰 a。",
+    "countermeasure_q_ids": [
+      "q-math-g6a-c2-0007"
+    ]
+  }
+]

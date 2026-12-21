@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7b-c3-001",
+    "kp_id": "math-sh2024-g7b-c3-kp01",
+    "wrong_pattern": "只用两条边之和判断，如 2+3>4 就判定 2,3,7 也行",
+    "root_cause": "要看较短两边与最长边",
+    "fix_strategy": "只需检查较短两边之和是否大于最长边。2+3=5<7，围不成三角形。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c3-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g7b-c3-002",
+    "kp_id": "math-sh2024-g7b-c3-kp01",
+    "wrong_pattern": "三边关系写成两边之和≥第三边",
+    "root_cause": "必须严格大于",
+    "fix_strategy": "是严格大于（>），等于时三点共线，围不成三角形。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c3-0002"
+    ]
+  }
+]

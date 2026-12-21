@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g9a-c2-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "chapter": "28 相似三角形",
+  "title": "成比例的线段",
+  "prerequisites": [
+    "math-sh2024-g6b-c1-kp02",
+    "math-sh2024-g7b-c2-kp04"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "比例线段",
+    "黄金分割"
+  ],
+  "source": "沪教版（五四制·2024）九上 28.1 成比例的线段"
+}

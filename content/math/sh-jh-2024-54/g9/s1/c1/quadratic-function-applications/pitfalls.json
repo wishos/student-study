@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c1-011",
+    "kp_id": "math-sh2024-g9a-c1-kp06",
+    "wrong_pattern": "求出顶点就不管实际范围",
+    "root_cause": "忽略自变量取值限制",
+    "fix_strategy": "顶点若不在允许范围内，最值要在端点处取。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c1-0031"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c1-012",
+    "kp_id": "math-sh2024-g9a-c1-kp06",
+    "wrong_pattern": "把面积最大值算成边长",
+    "root_cause": "混淆变量与目标",
+    "fix_strategy": "先明确要求的是面积还是边长，再作答。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c1-0032"
+    ]
+  }
+]

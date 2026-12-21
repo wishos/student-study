@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c4-0013",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "熔化需要____热，凝固需要____热。",
+    "answer": "吸；放",
+    "scaffold_hints": [
+      "L1 吸放热方向。",
+      "L2 固变液吸热，液变固放热。",
+      "L3 熔化（固→液）吸热，凝固（液→固）放热。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c4-0014",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列物质属于晶体的是（　）\nA. 玻璃　B. 松香　C. 冰　D. 蜡",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 区分晶体。",
+      "L2 冰有固定熔点。",
+      "L3 冰有固定熔点0℃是晶体；玻璃、松香、蜡没有固定熔点是非晶体。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c4-0015",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "晶体和非晶体在熔化过程中的主要区别是什么？",
+    "answer": "晶体有固定熔点温度不变，非晶体无固定熔点温度持续升高",
+    "scaffold_hints": [
+      "L1 比较熔化特点。",
+      "L2 温度是否保持不变。",
+      "L3 晶体熔化时吸热但温度保持在熔点不变，有固定熔点；非晶体熔化时温度不断升高、逐渐变软，没有固定熔点。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c4-0016",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "北方冬天菜窖里放几桶水可防止菜冻坏，为什么？",
+    "answer": "水凝固放热",
+    "scaffold_hints": [
+      "L1 凝固放热的应用。",
+      "L2 水结冰放出热量。",
+      "L3 气温降低时桶里的水凝固成冰会放出热量，使菜窖内温度不致降得太低，从而保护蔬菜不被冻坏。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c4-0017",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "晶体熔化过程中（　）\nA. 吸热温度升高　B. 吸热温度不变　C. 放热温度不变　D. 不吸热温度不变",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 晶体熔化特点。",
+      "L2 吸热但温度不变。",
+      "L3 晶体熔化过程中持续吸热，但温度保持在熔点不变，直到完全熔化。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c4-0018",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "用冰和松香分别加热，如何根据温度—时间图像区分晶体非晶体？",
+    "answer": "看是否有水平段",
+    "scaffold_hints": [
+      "L1 熔化图像特征。",
+      "L2 晶体有温度不变的平台。",
+      "L3 加热时记录温度—时间：冰熔化过程中有一段温度保持0℃不变的水平线（有熔点，晶体）；松香温度持续上升无水平段（非晶体）。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

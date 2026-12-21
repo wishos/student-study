@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c1-007",
+    "kp_id": "math-sh2024-g9a-c1-kp04",
+    "wrong_pattern": "三个点共线也硬求二次函数",
+    "root_cause": "条件不足或退化",
+    "fix_strategy": "若三点共线，则 a=0，不能得到二次函数，需检查条件。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c1-0019"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c1-008",
+    "kp_id": "math-sh2024-g9a-c1-kp04",
+    "wrong_pattern": "已知顶点仍用一般式硬算",
+    "root_cause": "设式不简便",
+    "fix_strategy": "已知顶点时优先设顶点式 y=a(x−h)²+k，只需再代入一点求 a。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c1-0020"
+    ]
+  }
+]

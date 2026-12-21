@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c1-0019",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "测量体重应选择的工具是（　）\nA. 毫米刻度尺　B. 天平　C. 体重秤　D. 秒表",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 看量程是否合适。",
+      "L2 体重较大需大量程工具。",
+      "L3 天平量程太小，刻度尺测长度，秒表测时间；体重秤量程适合人体，选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c1-0020",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "测得身高 168.0 cm，其中最后一位 0 是____值。",
+    "answer": "估读",
+    "scaffold_hints": [
+      "L1 末位为估读。",
+      "L2 估读到分度值下一位。",
+      "L3 168.0 cm 中末位0为估读值，反映测量精度。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c1-0021",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "三次测得脉搏1 min跳动次数为 72、75、72 次，取多少作为结果？",
+    "answer": "73 次/min",
+    "scaffold_hints": [
+      "L1 多次取平均。",
+      "L2 求和除以次数。",
+      "L3 (72+75+72)/3=73 次/min，取平均可减小偶然误差。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c1-0022",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "某同学身高记为 1.70 m，另一同学记为 170 cm，两人是否一样高？为什么？",
+    "answer": "一样高",
+    "scaffold_hints": [
+      "L1 统一单位比较。",
+      "L2 1 m=100 cm。",
+      "L3 1.70 m=170 cm，只是单位不同，实际高度相同；比较物理量要先统一单位。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c1-0023",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "设计一份体质测量记录表，应包含哪些要素？",
+    "answer": "项目/数据/单位/条件/工具",
+    "scaffold_hints": [
+      "L1 记录要可复现。",
+      "L2 要素齐全便于比较。",
+      "L3 应含测量项目、数值、单位、测量工具及分度值、测量条件（如安静状态）、测量次数与平均值。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c1-0024",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "若要比较本班同学体质，数据处理上应注意什么？",
+    "answer": "统一标准并分类统计",
+    "scaffold_hints": [
+      "L1 比较需公平。",
+      "L2 控制变量再统计。",
+      "L3 统一工具与单位、统一测量条件；按性别/年龄分组统计平均值，与标准对照，避免用单次数据下结论。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

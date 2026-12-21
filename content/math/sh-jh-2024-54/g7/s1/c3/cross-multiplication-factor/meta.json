@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g7a-c3-kp04",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 1,
+  "chapter": "12 因式分解",
+  "title": "十字相乘法",
+  "prerequisites": [
+    "math-sh2024-g7a-c3-kp01",
+    "math-sh2024-g7a-c2-kp03"
+  ],
+  "difficulty": 4,
+  "cognitive_level": "应用",
+  "tags": [
+    "因式分解",
+    "十字相乘",
+    "二次三项式"
+  ],
+  "source": "沪教版（五四制·2024）七上 12.2 因式分解的方法"
+}

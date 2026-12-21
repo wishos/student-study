@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8a-c4-0001",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "直角三角形两个锐角____。",
+    "answer": "互余",
+    "scaffold_hints": [
+      "L1 锐角关系。",
+      "L2 互余（和 90°）。",
+      "L3 直角三角形两个锐角互余，和为 90°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0002",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "直角三角形斜边上的中线等于斜边的____。",
+    "answer": "一半",
+    "scaffold_hints": [
+      "L1 斜边中线性质。",
+      "L2 一半。",
+      "L3 直角三角形斜边中线等于斜边的一半。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0003",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "直角三角形一个锐角是 35°，另一个锐角是（　）\nA. 55°　B. 65°　C. 45°　D. 145°",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 两锐角互余。",
+      "L2 90−35=55°。",
+      "L3 另一锐角=90°−35°=55°。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0004",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "直角三角形斜边长 10 cm，求斜边中线的长。",
+    "answer": "5 cm",
+    "scaffold_hints": [
+      "L1 斜边中线性质。",
+      "L2 10÷2=5。",
+      "L3 斜边中线=斜边÷2=10÷2=5 cm。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0005",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "直角三角形两锐角之比是 1:2，求各锐角。",
+    "answer": "30° 和 60°",
+    "scaffold_hints": [
+      "L1 互余且比 1:2。",
+      "L2 x+2x=90，x=30。",
+      "L3 设两锐角为 x、2x，x+2x=90，3x=90，x=30。所以是 30° 和 60°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0006",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "直角三角形中，30°角所对的直角边等于斜边的____。",
+    "answer": "一半",
+    "scaffold_hints": [
+      "L1 特殊角性质。",
+      "L2 一半。",
+      "L3 直角三角形中 30° 角所对的直角边等于斜边的一半。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0007",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "直角三角形斜边中线长为 6，求斜边长和斜边上被中线分成的两段长。",
+    "answer": "斜边 12，两段各 6",
+    "scaffold_hints": [
+      "L1 斜边中线性质 + 中点。",
+      "L2 斜边=2×6=12，中线端点(中点)分斜边为两段各 6。",
+      "L3 斜边中线=斜边的一半，所以斜边=2×6=12。中线连接斜边中点，把斜边分成相等两段，各为 6。答：斜边 12，两段各 6。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

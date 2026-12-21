@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8a-c2-0001",
+    "kp_ids": [
+      "math-sh2024-g8a-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "(√5)²=____。",
+    "answer": "5",
+    "scaffold_hints": [
+      "L1 性质1。",
+      "L2 5。",
+      "L3 (√a)²=a，所以 (√5)²=5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c2-0002",
+    "kp_ids": [
+      "math-sh2024-g8a-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "√((−3)²)=____。",
+    "answer": "3",
+    "scaffold_hints": [
+      "L1 性质2带绝对值。",
+      "L2 (−3)²=9，√9=3。",
+      "L3 √((−3)²)=√9=3=|−3|。注意结果是正的 3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c2-0003",
+    "kp_ids": [
+      "math-sh2024-g8a-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "√(a²) 等于（　）\nA. a　B. −a　C. |a|　D. a²",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 性质2。",
+      "L2 |a|。",
+      "L3 √(a²)=|a|，因为算术平方根非负。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c2-0004",
+    "kp_ids": [
+      "math-sh2024-g8a-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "二次根式 √(x−2) 有意义，求 x 的取值范围。",
+    "answer": "x≥2",
+    "scaffold_hints": [
+      "L1 被开方数非负。",
+      "L2 x−2≥0，x≥2。",
+      "L3 √(x−2) 有意义要求 x−2≥0，所以 x≥2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c2-0005",
+    "kp_ids": [
+      "math-sh2024-g8a-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "化简：√((−5)²)。",
+    "answer": "5",
+    "scaffold_hints": [
+      "L1 性质2。",
+      "L2 √25=5。",
+      "L3 √((−5)²)=√25=5。也可由 √((−5)²)=|−5|=5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c2-0006",
+    "kp_ids": [
+      "math-sh2024-g8a-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若 √(x²)=3，则 x=____。",
+    "answer": "±3",
+    "scaffold_hints": [
+      "L1 |x|=3。",
+      "L2 x=±3。",
+      "L3 √(x²)=|x|=3，所以 x=±3。注意有两个解。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c2-0007",
+    "kp_ids": [
+      "math-sh2024-g8a-c2-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "化简 √(a²−6a+9)（提示：先配成完全平方）。",
+    "answer": "|a−3|",
+    "scaffold_hints": [
+      "L1 先配方。",
+      "L2 a²−6a+9=(a−3)²，√=|a−3|。",
+      "L3 a²−6a+9=(a−3)²，所以 √(a²−6a+9)=√((a−3)²)=|a−3|。当 a≥3 时为 a−3，a<3 时为 3−a。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8b-c3-0015",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "一次函数的一般形式是____（k≠0）。",
+    "answer": "y=kx+b",
+    "scaffold_hints": [
+      "L1 定义。",
+      "L2 y=kx+b。",
+      "L3 一次函数形如 y=kx+b（k≠0）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0016",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "一次函数 y=kx+b 与 y 轴交于点____。",
+    "answer": "(0,b)",
+    "scaffold_hints": [
+      "L1 令 x=0。",
+      "L2 (0,b)。",
+      "L3 令 x=0 得 y=b，与 y 轴交于 (0,b)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0017",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "一次函数 y=−2x+3 中，y 随 x 增大而（　）\nA. 增大　B. 减小　C. 不变　D. 先增后减",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 k=−2<0。",
+      "L2 减小。",
+      "L3 k=−2<0，y 随 x 增大而减小。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0018",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "一次函数 y=2x−4 与坐标轴的交点分别是什么？",
+    "answer": "与 y 轴 (0,−4)，与 x 轴 (2,0)",
+    "scaffold_hints": [
+      "L1 分别令 x=0、y=0。",
+      "L2 x=0→y=−4；y=0→2x=4→x=2。",
+      "L3 令 x=0 得 y=−4，与 y 轴交于 (0,−4)；令 y=0 得 2x−4=0，x=2，与 x 轴交于 (2,0)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0019",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "一次函数图像经过 (0,2) 和 (1,5)，求解析式。",
+    "answer": "y=3x+2",
+    "scaffold_hints": [
+      "L1 待定系数法。",
+      "L2 b=2；5=k+2，k=3。",
+      "L3 由 (0,2) 得 b=2；由 (1,5) 得 5=k×1+2，k=3。所以解析式 y=3x+2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0020",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "一次函数 y=kx+b 中，k 决定函数的____性。",
+    "answer": "增减",
+    "scaffold_hints": [
+      "L1 k 的作用。",
+      "L2 增减性。",
+      "L3 k 决定增减性：k>0 递增，k<0 递减。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0021",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "某出租车起步价 10 元（含 3 km），超过部分每 km 2 元。写出车费 y 与里程 x（x>3）的函数关系，求行 10 km 的车费。",
+    "answer": "y=2x+4（x>3）；10 km 时 24 元",
+    "scaffold_hints": [
+      "L1 分段计费建模。",
+      "L2 y=10+2(x−3)=2x+4；x=10 时 y=24。",
+      "L3 超过 3 km 部分为 (x−3) km，费用 2(x−3)。总费用 y=10+2(x−3)=2x+4（x>3）。行 10 km：y=2×10+4=24 元。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

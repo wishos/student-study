@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c1-001",
+    "kp_id": "math-sh2024-g7a-c1-kp01",
+    "wrong_pattern": "把 −5x 的系数写成 5，漏掉负号",
+    "root_cause": "系数概念不含符号",
+    "fix_strategy": "强调系数包含前面的符号：−5x 系数是 −5。圈出符号一起看。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c1-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c1-002",
+    "kp_id": "math-sh2024-g7a-c1-kp01",
+    "wrong_pattern": "把 3a²b 的次数算成 2（只看 a 的指数）",
+    "root_cause": "次数要所有字母指数相加",
+    "fix_strategy": "次数=各字母指数之和：a 是 2、b 是 1（省略写的 1），共 3。提醒 b=b¹。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c1-0002"
+    ]
+  }
+]

@@ -1,0 +1,200 @@
+{
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 1,
+  "research_date": "2026-12-19",
+  "source_doc": "docs/research/textbook-catalog-2024-physics-g8.md",
+  "cohorts": {
+    "2028届起": "全新教材（本目录适用；物理自八年级起独立分科）"
+  },
+  "chapters": [
+    {
+      "code": "c1",
+      "title": "1 测量",
+      "sections": [
+        {
+          "no": "1.1",
+          "title": "长度的测量",
+          "kp_ids": [
+            "physics-sh2024-g8a-c1-kp01"
+          ]
+        },
+        {
+          "no": "1.2",
+          "title": "时间的测量",
+          "kp_ids": [
+            "physics-sh2024-g8a-c1-kp02"
+          ]
+        },
+        {
+          "no": "1.3",
+          "title": "质量的测量",
+          "kp_ids": [
+            "physics-sh2024-g8a-c1-kp03"
+          ]
+        },
+        {
+          "no": "实践",
+          "title": "体质的测量与评价",
+          "kp_ids": [
+            "physics-sh2024-g8a-c1-kp04"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c2",
+      "title": "2 机械运动",
+      "sections": [
+        {
+          "no": "2.1",
+          "title": "运动与静止",
+          "kp_ids": [
+            "physics-sh2024-g8a-c2-kp01"
+          ]
+        },
+        {
+          "no": "2.2",
+          "title": "运动的快慢",
+          "kp_ids": [
+            "physics-sh2024-g8a-c2-kp02"
+          ]
+        },
+        {
+          "no": "2.3",
+          "title": "速度的测量",
+          "kp_ids": [
+            "physics-sh2024-g8a-c2-kp03"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c3",
+      "title": "3 声现象",
+      "sections": [
+        {
+          "no": "3.1",
+          "title": "声音的产生和传播",
+          "kp_ids": [
+            "physics-sh2024-g8a-c3-kp01"
+          ]
+        },
+        {
+          "no": "3.2",
+          "title": "声音的特性",
+          "kp_ids": [
+            "physics-sh2024-g8a-c3-kp02"
+          ]
+        },
+        {
+          "no": "3.3",
+          "title": "声波的应用和控制",
+          "kp_ids": [
+            "physics-sh2024-g8a-c3-kp03"
+          ]
+        },
+        {
+          "no": "实践",
+          "title": "简单乐器的制作",
+          "kp_ids": [
+            "physics-sh2024-g8a-c3-kp04"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c4",
+      "title": "4 光现象",
+      "sections": [
+        {
+          "no": "4.1",
+          "title": "光的反射",
+          "kp_ids": [
+            "physics-sh2024-g8a-c4-kp01"
+          ]
+        },
+        {
+          "no": "4.2",
+          "title": "平面镜成像",
+          "kp_ids": [
+            "physics-sh2024-g8a-c4-kp02"
+          ]
+        },
+        {
+          "no": "4.3",
+          "title": "光的折射",
+          "kp_ids": [
+            "physics-sh2024-g8a-c4-kp03"
+          ]
+        },
+        {
+          "no": "4.4",
+          "title": "凸透镜成像",
+          "kp_ids": [
+            "physics-sh2024-g8a-c4-kp04"
+          ]
+        },
+        {
+          "no": "4.5",
+          "title": "透镜的应用",
+          "kp_ids": [
+            "physics-sh2024-g8a-c4-kp05"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c5",
+      "title": "5 运动和力",
+      "sections": [
+        {
+          "no": "5.1",
+          "title": "力",
+          "kp_ids": [
+            "physics-sh2024-g8a-c5-kp01"
+          ]
+        },
+        {
+          "no": "5.2",
+          "title": "弹力 重力",
+          "kp_ids": [
+            "physics-sh2024-g8a-c5-kp02"
+          ]
+        },
+        {
+          "no": "5.3",
+          "title": "二力合成 二力平衡",
+          "kp_ids": [
+            "physics-sh2024-g8a-c5-kp03"
+          ]
+        },
+        {
+          "no": "5.4",
+          "title": "摩擦力",
+          "kp_ids": [
+            "physics-sh2024-g8a-c5-kp04"
+          ]
+        },
+        {
+          "no": "5.5",
+          "title": "牛顿第一定律",
+          "kp_ids": [
+            "physics-sh2024-g8a-c5-kp05"
+          ]
+        }
+      ]
+    }
+  ],
+  "version_diff": [
+    {
+      "old": "旧教材第一章走进物理世界 / 第二章声音与环境 / 第三章光和眼睛 / 第四章物质的形态及其变化 / 第五章质量与密度",
+      "new": "新教材第1章测量 / 第2章机械运动 / 第3章声现象 / 第4章光现象 / 第5章运动和力（八上）；第6-9章（八下）"
+    }
+  ],
+  "pending_verification": [
+    "节名精确用字以纸质教材为准",
+    "物理自八年级起独立分科，六年级为科学课，本学科不建 g6"
+  ]
+}

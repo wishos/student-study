@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g7a-c2-kp03",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 1,
+  "chapter": "11 整式的乘除",
+  "title": "整式的乘法",
+  "prerequisites": [
+    "math-sh2024-g7a-c2-kp01",
+    "math-sh2024-g7a-c2-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "整式",
+    "乘法",
+    "分配律"
+  ],
+  "source": "沪教版（五四制·2024）七上 11.1 整式的乘法"
+}

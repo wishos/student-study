@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c3-005",
+    "kp_id": "physics-sh2024-g8b-c3-kp03",
+    "wrong_pattern": "认为只要有力就算做功",
+    "root_cause": "需沿力方向移动距离",
+    "fix_strategy": "有力且有距离且方向一致才做功",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c3-0015"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c3-006",
+    "kp_id": "physics-sh2024-g8b-c3-kp03",
+    "wrong_pattern": "把功率与功混为一谈",
+    "root_cause": "功率是做功快慢",
+    "fix_strategy": "功率P=W/t，功多不一定功率大还要看时间",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c3-0016"
+    ]
+  }
+]

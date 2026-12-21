@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c4-0015",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "(2/x)·(3/y)=____。",
+    "answer": "6/(xy)",
+    "scaffold_hints": [
+      "L1 分子乘分子，分母乘分母。",
+      "L2 2×3=6，x×y=xy。",
+      "L3 分式乘法：分子乘分子、分母乘分母，(2/x)(3/y)=6/(xy)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0016",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "(a/b)÷(c/d)=(a/b)·(____)。",
+    "answer": "d/c",
+    "scaffold_hints": [
+      "L1 除以一个分式等于乘？",
+      "L2 乘它的倒数 d/c。",
+      "L3 分式除法法则：除以 c/d 等于乘其倒数 d/c。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0017",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "计算 (x/2)÷(x/4) 得（　）\nA. 1/2　B. 2　C. x/2　D. 4/x",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 乘倒数。",
+      "L2 (x/2)(4/x)=2。",
+      "L3 (x/2)÷(x/4)=(x/2)(4/x)=4x/(2x)=2。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0018",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "计算：(2x/y)·(y²/4x)。",
+    "answer": "y/2",
+    "scaffold_hints": [
+      "L1 先约分再相乘。",
+      "L2 2x 与 4x 约、y 与 y² 约，得 y/2。",
+      "L3 (2x/y)(y²/4x)=(2x·y²)/(y·4x)。约去 2x 与 4x 中的 2x、约去 y，得 y/2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0019",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "计算：(x²−1)/(x+2) ÷ (x−1)/(x+2)。",
+    "answer": "x+1",
+    "scaffold_hints": [
+      "L1 取倒数后分解约分。",
+      "L2 =(x²−1)/(x+2)·(x+2)/(x−1)=(x+1)(x−1)/(x−1)=x+1。",
+      "L3 除以 (x−1)/(x+2) 等于乘 (x+2)/(x−1)。原式=(x²−1)/(x+2)·(x+2)/(x−1)=(x+1)(x−1)/(x+2)·(x+2)/(x−1)=x+1（x≠1,−2）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0020",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "计算：(3a²/b)·(b/6a)=____。",
+    "answer": "a/2",
+    "scaffold_hints": [
+      "L1 约分。",
+      "L2 3a²·b/(b·6a)=3a²/6a=a/2。",
+      "L3 (3a²/b)(b/6a)=3a²b/(6ab)=a/2。约去 b 和 3a。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0021",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "甲种笔记本单价为 a 元，乙种为 b 元。用 m 元买甲种、用 n 元买乙种，买的本数之比是多少？（用分式表示并化简）",
+    "answer": "(mb)/(na)",
+    "scaffold_hints": [
+      "L1 本数=钱数÷单价。",
+      "L2 甲 m/a 本，乙 n/b 本，比=(m/a)÷(n/b)=mb/(na)。",
+      "L3 甲买 m/a 本，乙买 n/b 本。本数之比=(m/a)÷(n/b)=(m/a)(b/n)=mb/(na)。答：mb:na。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

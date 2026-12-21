@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7b-c3-0015",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "能够完全重合的两个三角形叫____三角形。",
+    "answer": "全等",
+    "scaffold_hints": [
+      "L1 全等的定义。",
+      "L2 全等三角形。",
+      "L3 能够完全重合的两个三角形叫全等三角形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0016",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "全等三角形的对应边____，对应角____。",
+    "answer": "相等；相等",
+    "scaffold_hints": [
+      "L1 全等的性质。",
+      "L2 对应边相等、对应角相等。",
+      "L3 全等三角形的对应边相等、对应角相等。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0017",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "若 ΔABC≌ΔDEF，则 AB 的对应边是（　）\nA. DE　B. DF　C. EF　D. BC",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 按对应顶点位置。",
+      "L2 AB 对应 DE。",
+      "L3 ΔABC≌ΔDEF 中 A↔D、B↔E，所以 AB 对应 DE。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0018",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "ΔABC≌ΔDEF，∠A=50°，∠B=60°，求 ∠F。",
+    "answer": "70°",
+    "scaffold_hints": [
+      "L1 先求 ∠C 再对应。",
+      "L2 ∠C=180−50−60=70；C↔F，故 ∠F=70°。",
+      "L3 在 ΔABC 中 ∠C=180°−50°−60°=70°。由全等 C↔F，所以 ∠F=∠C=70°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0019",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "ΔABC≌ΔDEF，若 BC=5 cm，则 EF=____cm。",
+    "answer": "5",
+    "scaffold_hints": [
+      "L1 BC 对应 EF。",
+      "L2 EF=5。",
+      "L3 由全等对应关系，BC 对应 EF，所以 EF=BC=5 cm。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0020",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "若 ΔABC≌ΔDEF，AB=DE=3，AC=DF=4，BC=5，求 ΔDEF 的周长。",
+    "answer": "12",
+    "scaffold_hints": [
+      "L1 全等三角形周长相等。",
+      "L2 EF=BC=5，周长 3+4+5=12。",
+      "L3 由全等，EF=BC=5。ΔDEF 周长=DE+DF+EF=3+4+5=12。全等三角形周长相等。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0021",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "两个全等三角形拼成一个四边形。若其中一个三角形三边为 3、4、5，说明拼成的四边形可能的周长（提示：公共边不计入周长）。",
+    "answer": "14 或 16 或 18（取决于哪条边作公共边）",
+    "scaffold_hints": [
+      "L1 公共边不同，周长不同。",
+      "L2 周长=两三角形周长和−2×公共边=24−2×公共边。公共边 3→18，4→16，5→14。",
+      "L3 每个三角形周长=3+4+5=12，两个共 24。拼接时公共边在内部不计入周长，且算了两次要减 2 倍公共边。若公共边为 3，周长=24−6=18；为 4 得 16；为 5 得 14。答：可能是 18、16 或 14。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

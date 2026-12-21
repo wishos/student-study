@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c5-003",
+    "kp_id": "math-sh2024-g7a-c5-kp02",
+    "wrong_pattern": "描述旋转时漏掉旋转方向",
+    "root_cause": "三要素不全",
+    "fix_strategy": "同样旋转 90°，顺时针和逆时针结果不同。要说清方向。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c5-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c5-004",
+    "kp_id": "math-sh2024-g7a-c5-kp02",
+    "wrong_pattern": "认为旋转后点到中心距离改变",
+    "root_cause": "旋转保距",
+    "fix_strategy": "旋转是绕定点转动，对应点到旋转中心距离相等：OA=OA′。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c5-0009"
+    ]
+  }
+]

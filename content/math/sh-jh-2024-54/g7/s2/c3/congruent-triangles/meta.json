@@ -1,0 +1,19 @@
+{
+  "id": "math-sh2024-g7b-c3-kp03",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 2,
+  "chapter": "17 三角形",
+  "title": "全等三角形及其性质",
+  "prerequisites": [
+    "math-sh2024-g7b-c3-kp02"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "全等",
+    "三角形"
+  ],
+  "source": "沪教版（五四制·2024）七下 17.3 全等三角形及其性质"
+}

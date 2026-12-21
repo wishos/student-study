@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6a-c2-003",
+    "kp_id": "math-sh2024-g6a-c2-kp02",
+    "wrong_pattern": "把 3x+2=8 当作代数式",
+    "root_cause": "混淆代数式与等式",
+    "fix_strategy": "代数式只是式子，不含等号；3x+2 是代数式，3x+2=8 是等式（方程）。",
+    "countermeasure_q_ids": [
+      "q-math-g6a-c2-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g6a-c2-004",
+    "kp_id": "math-sh2024-g6a-c2-kp02",
+    "wrong_pattern": "x=−2 时把 x² 算成 −4",
+    "root_cause": "负数代入未加括号，误把负号当成底数外的一部分",
+    "fix_strategy": "代入时写成 (−2)²，底数是整个 −2，结果为 4；若是 −2² 才表示 2 的平方的相反数。",
+    "countermeasure_q_ids": [
+      "q-math-g6a-c2-0011"
+    ]
+  }
+]

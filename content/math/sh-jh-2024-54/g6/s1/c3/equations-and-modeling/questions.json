@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g6a-c3-0001",
+    "kp_ids": [
+      "math-sh2024-g6a-c3-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列各式中，是方程的是（　）\nA. 2x+1　B. 3+2=5　C. x−1=4　D. a+b",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 同时检查'等式'和'含未知数'。",
+      "L2 C 是含未知数的等式。",
+      "L3 A、D 是代数式，没有等号；B 是等式但不含未知数；C：x−1=4 既是等式又含未知数，是方程。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c3-0002",
+    "kp_ids": [
+      "math-sh2024-g6a-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "含有未知数的____叫做方程。",
+    "answer": "等式",
+    "scaffold_hints": [
+      "L1 方程的两个条件缺一不可。",
+      "L2 关键词是等式。",
+      "L3 方程的定义：含有未知数的等式叫方程。所以既要含未知数，又必须是等式。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c3-0003",
+    "kp_ids": [
+      "math-sh2024-g6a-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "x=3 ____（填'是'或'不是'）方程 2x−1=5 的解。",
+    "answer": "是",
+    "scaffold_hints": [
+      "L1 把 x=3 代入方程两边。",
+      "L2 左边=2×3−1=5，右边=5。",
+      "L3 把 x=3 代入：左边=2×3−1=5，右边=5，左右相等，所以 x=3 是方程 2x−1=5 的解。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c3-0004",
+    "kp_ids": [
+      "math-sh2024-g6a-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "设某数为 x，它的 2 倍加 7 等于 19，列出方程。",
+    "answer": "2x+7=19",
+    "scaffold_hints": [
+      "L1 先设未知数，再翻译'2 倍加 7 等于 19'。",
+      "L2 2x+7=19。",
+      "L3 设这个数为 x。'它的 2 倍'是 2x，'加 7'得 2x+7，'等于 19'写成 2x+7=19。列方程时未知数已经用 x 表示，不必写成'2×某数'。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c3-0005",
+    "kp_ids": [
+      "math-sh2024-g6a-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "检验 x=−2 是不是方程 3x+5=−1 的解。",
+    "answer": "是",
+    "scaffold_hints": [
+      "L1 分别算左边和右边。",
+      "L2 左边=3×(−2)+5=−6+5=−1，右边=−1。",
+      "L3 把 x=−2 代入左边：3×(−2)+5=−6+5=−1；右边=−1。左右相等，所以 x=−2 是方程的解。检验是列方程应用题的必要习惯。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c3-0006",
+    "kp_ids": [
+      "math-sh2024-g6a-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "小明花去 12 元后还剩 28 元。设他原有 x 元，可列方程____。",
+    "answer": "x−12=28",
+    "scaffold_hints": [
+      "L1 找出'原有 − 花去 = 剩下'的等量关系。",
+      "L2 x−12=28。",
+      "L3 设原有 x 元，花去 12 元后是 x−12 元，题中说剩 28 元，所以 x−12=28。这里等量关系是'原有金额−支出=剩余金额'。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c3-0007",
+    "kp_ids": [
+      "math-sh2024-g6a-c3-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "一个数的 3 倍比它的一半大 10。设这个数为 x，列方程并求出这个数。",
+    "answer": "3x−x/2=10；x=4",
+    "scaffold_hints": [
+      "L1 把'比……大 10'翻译成差等于 10。",
+      "L2 3x−x/2=10。",
+      "L3 '一个数的 3 倍'是 3x，'它的一半'是 x/2，'3 倍比一半大 10'即 3x−x/2=10。合并得 (5/2)x=10，所以 x=10×2/5=4。验算：3×4−4/2=12−2=10，符合。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

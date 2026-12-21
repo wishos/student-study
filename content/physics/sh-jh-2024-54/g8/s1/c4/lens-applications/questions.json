@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c4-0025",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "近视眼成像在视网膜____，需用____透镜矫正。",
+    "answer": "前；凹",
+    "scaffold_hints": [
+      "L1 近视眼聚焦过早。",
+      "L2 凹透镜使光发散。",
+      "L3 近视眼折光太强，像成在视网膜前方，用凹透镜发散光线使像后移到视网膜上。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0026",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp05"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "投影仪成的像是（　）\nA. 倒立缩小实像　B. 倒立放大实像　C. 正立放大虚像　D. 正立缩小虚像",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 f<u<2f成放大实像。",
+      "L2 投影仪要放大投屏。",
+      "L3 投影仪把物体放在f与2f之间，成倒立放大的实像投到屏幕上，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0027",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "照相机、投影仪、放大镜各利用凸透镜哪条成像规律？",
+    "answer": "u>2f / f<u<2f / u<f",
+    "scaffold_hints": [
+      "L1 对应三种应用。",
+      "L2 物距决定成像。",
+      "L3 照相机u>2f成倒立缩小实像；投影仪f<u<2f成倒立放大实像；放大镜u<f成正立放大虚像。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0028",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "为什么眼睛看到的物体是正立的，而视网膜上的像却是倒立的？",
+    "answer": "大脑视觉处理",
+    "scaffold_hints": [
+      "L1 像是倒立的。",
+      "L2 视神经传给大脑后处理。",
+      "L3 视网膜上成倒立缩小实像，视神经把信号传到大脑视觉中枢，经大脑处理形成正立的视觉。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0029",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp05"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "远视眼应佩戴的透镜是（　）\nA. 凹透镜　B. 凸透镜　C. 平面镜　D. 三棱镜",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 远视聚焦过晚。",
+      "L2 凸透镜会聚光线。",
+      "L3 远视眼折光偏弱，像成在视网膜后，用凸透镜会聚光线使像前移，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0030",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp05"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "设计一个简易投影仪，说明凸透镜位置和调节方法。",
+    "answer": "f<u<2f 且可调像距",
+    "scaffold_hints": [
+      "L1 清楚成像条件。",
+      "L2 物体在f与2f之间。",
+      "L3 把投影片放在凸透镜f与2f之间，用强光从后方照亮，调节透镜到屏幕距离（像距>2f）直到屏上出现清晰放大的实像。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

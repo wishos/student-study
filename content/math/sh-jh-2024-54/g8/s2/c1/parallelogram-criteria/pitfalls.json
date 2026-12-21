@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8b-c1-005",
+    "kp_id": "math-sh2024-g8b-c1-kp03",
+    "wrong_pattern": "用'一组对边平行、另一组对边相等'判定",
+    "root_cause": "不能保证是平行四边形",
+    "fix_strategy": "一组对边平行且另一组相等（如等腰梯形）不一定是平行四边形。要'一组对边平行且相等'（同一组）。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c1-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g8b-c1-006",
+    "kp_id": "math-sh2024-g8b-c1-kp03",
+    "wrong_pattern": "判定条件与性质混用",
+    "root_cause": "判定：由条件得平行四边形；性质：由平行四边形得条件",
+    "fix_strategy": "看已知什么、求什么。已知边角关系求平行四边形→判定；反之→性质。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c1-0016"
+    ]
+  }
+]

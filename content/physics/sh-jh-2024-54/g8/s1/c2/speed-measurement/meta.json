@@ -1,0 +1,23 @@
+{
+  "id": "physics-sh2024-g8a-c2-kp03",
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 1,
+  "chapter": "2 机械运动",
+  "title": "速度的测量",
+  "prerequisites": [
+    "physics-sh2024-g8a-c2-kp02",
+    "physics-sh2024-g8a-c1-kp01",
+    "physics-sh2024-g8a-c1-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "实验",
+    "斜面小车",
+    "平均速度",
+    "测量"
+  ],
+  "source": "沪科版（五四制·2024）八上 2.3 速度的测量"
+}

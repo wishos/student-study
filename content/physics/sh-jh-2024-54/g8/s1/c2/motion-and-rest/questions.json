@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c2-0001",
+    "kp_ids": [
+      "physics-sh2024-g8a-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "“小小竹排江中游，巍巍青山两岸走”，后一句的参照物是（　）\nA. 青山　B. 竹排　C. 河岸　D. 地面",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 青山在“走”说明参照物相对青山在动。",
+      "L2 以运动的竹排为参照，青山后退。",
+      "L3 以竹排为参照物，青山相对竹排向后运动，故说“青山走”。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c2-0002",
+    "kp_ids": [
+      "physics-sh2024-g8a-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "加油机给受油机加油时，以加油机为参照物，受油机是____的。",
+    "answer": "静止",
+    "scaffold_hints": [
+      "L1 看相对位置是否变化。",
+      "L2 两机同速同向。",
+      "L3 受油机相对加油机位置不变，故以加油机为参照物受油机静止。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c2-0003",
+    "kp_ids": [
+      "physics-sh2024-g8a-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "关于参照物，下列说法正确的是（　）\nA. 只有静止物体能作参照物　B. 参照物必须选地面　C. 运动和静止是相对的　D. 参照物就是研究对象本身",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 参照物任意选。",
+      "L2 运动和静止具有相对性。",
+      "L3 任何物体都可作参照物（不能选自身），通常选地面；运动静止是相对的。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c2-0004",
+    "kp_ids": [
+      "physics-sh2024-g8a-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "甲、乙两车并排停在路边，甲车乘客看到乙车后退。请分析可能的运动情况。",
+    "answer": "甲车前进（乙静止）等",
+    "scaffold_hints": [
+      "L1 以甲车为参照。",
+      "L2 乙相对甲向后即甲向前。",
+      "L3 以甲为参照乙后退，说明甲相对地面向前运动（乙可能静止、也可能前进但比甲慢、甚至后退更快）。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c2-0005",
+    "kp_ids": [
+      "physics-sh2024-g8a-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "说法“太阳东升西落”与“地球自转”是否矛盾？用参照物解释。",
+    "answer": "不矛盾",
+    "scaffold_hints": [
+      "L1 两者参照物不同。",
+      "L2 前者以地面为参照，后者以地轴外为参照。",
+      "L3 东升西落以地面为参照描述太阳运动；地球自转以太阳等为参照描述地球运动，参照物不同结论不同，不矛盾。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c2-0006",
+    "kp_ids": [
+      "physics-sh2024-g8a-c2-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "两列火车并排，你所在车厢感觉旁边列车开动，如何判断到底是哪列车在动？",
+    "answer": "看地面参照物",
+    "scaffold_hints": [
+      "L1 换用静止参照物。",
+      "L2 以地面/站台为准。",
+      "L3 观察站台、树木等相对地面的物体：若相对站台自己车位置变则自己车动，否则是旁边列车动。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

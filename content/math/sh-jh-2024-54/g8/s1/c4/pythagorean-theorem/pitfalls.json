@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8a-c4-005",
+    "kp_id": "math-sh2024-g8a-c4-kp03",
+    "wrong_pattern": "把斜边当直角边代入，如 c²+a²=b²",
+    "root_cause": "c 一定是斜边（最长边）",
+    "fix_strategy": "勾股定理中 c 是斜边、最长边。先确定哪条是斜边再代入。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c4-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g8a-c4-006",
+    "kp_id": "math-sh2024-g8a-c4-kp03",
+    "wrong_pattern": "3²+4² 算成 7² 或 25²",
+    "root_cause": "先算平方再相加",
+    "fix_strategy": "3²+4²=9+16=25，c=√25=5。不是 (3+4)²。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c4-0016"
+    ]
+  }
+]

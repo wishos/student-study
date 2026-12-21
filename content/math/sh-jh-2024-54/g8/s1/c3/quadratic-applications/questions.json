@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8a-c3-0036",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp06"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "某数平方等于它本身，这个数可能是____。",
+    "answer": "0 或 1",
+    "scaffold_hints": [
+      "L1 设 x²=x。",
+      "L2 x²−x=0，x(x−1)=0，x=0 或 1。",
+      "L3 设数为 x，x²=x，x²−x=0，x(x−1)=0，所以 x=0 或 x=1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0037",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp06"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "连续两次增长率都是 x，原量 a 变为（　）\nA. a(1+2x)　B. a(1+x)²　C. 2a(1+x)　D. a+2x",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 每次乘以 (1+x)。",
+      "L2 a(1+x)²。",
+      "L3 第一次变 a(1+x)，第二次 a(1+x)(1+x)=a(1+x)²。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0038",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp06"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "一个长方形长比宽多 2 cm，面积 15 cm²，求宽。",
+    "answer": "3 cm",
+    "scaffold_hints": [
+      "L1 设宽 x，列方程。",
+      "L2 x(x+2)=15 → x²+2x−15=0 → (x+5)(x−3)=0 → x=3（舍去−5）。",
+      "L3 设宽 x cm，长 (x+2) cm。x(x+2)=15，x²+2x−15=0，(x+5)(x−3)=0，x=3 或 x=−5。宽不能为负，舍去 −5，所以宽 3 cm。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0039",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp06"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "某产品原价 100 元，连续两次降价相同百分率后为 81 元，求降价率。",
+    "answer": "10%",
+    "scaffold_hints": [
+      "L1 设降价率 x。",
+      "L2 100(1−x)²=81，(1−x)²=0.81，1−x=0.9（取正），x=0.1。",
+      "L3 设降价率为 x。100(1−x)²=81，(1−x)²=0.81，1−x=0.9（降价率在 0~1，取正值），x=0.1=10%。答：降价率 10%。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-012"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0040",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp06"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "方程 x²+2x−15=0 分解因式得____。",
+    "answer": "(x+5)(x−3)=0",
+    "scaffold_hints": [
+      "L1 十字相乘。",
+      "L2 (x+5)(x−3)=0。",
+      "L3 x²+2x−15=(x+5)(x−3)，因为 5+(−3)=2，5×(−3)=−15。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0041",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp06"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "直角三角形两直角边相差 3，斜边为 15，求两直角边。",
+    "answer": "9 和 12",
+    "scaffold_hints": [
+      "L1 设短边 x，用勾股定理。",
+      "L2 x²+(x+3)²=225 → 2x²+6x−216=0 → x²+3x−108=0 → (x+12)(x−9)=0 → x=9。",
+      "L3 设较短直角边为 x，另一边为 x+3。由勾股定理 x²+(x+3)²=15²=225，2x²+6x+9=225，2x²+6x−216=0，x²+3x−108=0，(x+12)(x−9)=0，x=9（舍去 −12）。两边为 9 和 12。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-012"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0042",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp06"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "某商店销售一种商品，每件进价 40 元，售价 60 元时每天卖 20 件。市场调查：售价每降 1 元，每天多卖 2 件。要使每天利润为 1200 元，售价应定为多少？",
+    "answer": "50 元",
+    "scaffold_hints": [
+      "L1 设降价 x 元，列利润方程。",
+      "L2 (60−x−40)(20+2x)=1200 → (20−x)(20+2x)=1200 → 400+20x−2x²=1200 → x²−10x+400=600 → 整理求解。",
+      "L3 设降价 x 元，则售价 (60−x)，每件利润 (20−x)，销量 (20+2x)。利润方程：(20−x)(20+2x)=1200 → 400+40x−20x−2x²=1200 → −2x²+20x+400=1200 → x²−10x+400=600 → x²−10x−200=0 → (x−20)(x+10)=0 → x=10（舍去 −10）。售价=60−10=50 元。答：售价 50 元。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-012"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

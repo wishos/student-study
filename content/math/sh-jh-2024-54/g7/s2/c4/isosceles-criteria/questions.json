@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7b-c4-0008",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "如果一个三角形有两个角相等，那么这两个角所对的边也____。",
+    "answer": "相等",
+    "scaffold_hints": [
+      "L1 等角对等边。",
+      "L2 相等。",
+      "L3 三角形中等角对等边：两角相等则其对边相等。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0009",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "能判定 ΔABC 是等腰三角形的是（　）\nA. ∠A=60°　B. ∠A=∠B　C. AB>AC　D. ∠A+∠B=90°",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 找两角相等。",
+      "L2 ∠A=∠B 判定等腰。",
+      "L3 ∠A=∠B 说明等角对等边，BC=AC，是等腰三角形。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0010",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "三角形两角分别是 40° 和 40°，判断它是不是等腰三角形。",
+    "answer": "是",
+    "scaffold_hints": [
+      "L1 两角相等。",
+      "L2 两角相等→等角对等边→等腰。",
+      "L3 第三个角=180−40−40=100°。因为有两个角相等（40°=40°），等角对等边，所以是等腰三角形（顶角 100°）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0011",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "ΔABC 中 ∠B=∠C，AB=5，求 AC。",
+    "answer": "5",
+    "scaffold_hints": [
+      "L1 等角对等边。",
+      "L2 ∠B=∠C → AC=AB=5。",
+      "L3 ∠B=∠C，由等角对等边得 AC=AB=5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0012",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "'等边对等角'是等腰三角形的____（填'性质'或'判定'）。",
+    "answer": "性质",
+    "scaffold_hints": [
+      "L1 区分性质与判定。",
+      "L2 性质（边→角）。",
+      "L3 '等边对等角'由边相等推出角相等，是等腰三角形的性质；反过来'等角对等边'才是判定。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0013",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "三角形三角之比为 1:1:2，判断形状。",
+    "answer": "等腰直角三角形",
+    "scaffold_hints": [
+      "L1 三角确定。",
+      "L2 三角 45°,45°,90°，两角相等→等腰，且有直角。",
+      "L3 设三角为 x,x,2x，4x=180，x=45。所以是 45°、45°、90°。两角相等说明等腰，又有 90° 角，所以是等腰直角三角形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0014",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "在 ΔABC 中，AD 平分 ∠A，且 AD⊥BC。说明 ΔABC 是等腰三角形。",
+    "answer": "AB=AC，等腰",
+    "scaffold_hints": [
+      "L1 用全等或角关系证明。",
+      "L2 由 ASA 证 ΔABD≌ΔACD，得 AB=AC。",
+      "L3 在 ΔABD 和 ΔACD 中：∠BAD=∠CAD（AD 平分∠A），AD=AD（公共边），∠ADB=∠ADC=90°（AD⊥BC）。由 ASA，ΔABD≌ΔACD，所以 AB=AC，ΔABC 是等腰三角形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

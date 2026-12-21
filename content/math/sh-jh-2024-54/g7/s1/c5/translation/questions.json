@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c5-0001",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "平移改变图形的____，不改变图形的____和____。",
+    "answer": "位置；形状；大小",
+    "scaffold_hints": [
+      "L1 平移的性质。",
+      "L2 只变位置，形状大小不变。",
+      "L3 平移只改变图形的位置，形状和大小都不变，平移前后图形全等。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0002",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "平移由____和____两个要素确定。",
+    "answer": "方向；距离",
+    "scaffold_hints": [
+      "L1 确定平移需要什么？",
+      "L2 方向和距离。",
+      "L3 平移由移动的方向和移动的距离两个要素确定。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0003",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列属于平移的是（　）\nA. 风扇叶片转动　B. 电梯上下运动　C. 钟摆摆动　D. 车轮滚动",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 找沿直线方向整体移动的。",
+      "L2 电梯上下是平移。",
+      "L3 A、C 是旋转（绕定点），D 是滚动（含旋转）。B 电梯整体沿竖直方向移动，是平移。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0004",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "把点 A(2,3) 向右平移 3 个单位、再向下平移 2 个单位，写出平移后点 A′ 的坐标。",
+    "answer": "(5,1)",
+    "scaffold_hints": [
+      "L1 向右 x 加，向下 y 减。",
+      "L2 x=2+3=5，y=3−2=1。",
+      "L3 向右平移 3：x 坐标加 3 得 5；向下平移 2：y 坐标减 2 得 1。所以 A′(5,1)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0005",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "平移后，对应点的连线____且____。",
+    "answer": "平行（或共线）；相等",
+    "scaffold_hints": [
+      "L1 对应点的关系。",
+      "L2 平行且相等。",
+      "L3 平移后对应点的连线互相平行（或在同一直线上）并且相等，这是平移的重要性质。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0006",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "线段 AB 长 5 cm，将其平移后得到线段 A′B′，求 A′B′ 的长。",
+    "answer": "5 cm",
+    "scaffold_hints": [
+      "L1 平移不改变长度。",
+      "L2 A′B′=AB=5 cm。",
+      "L3 平移不改变图形的形状和大小，所以 A′B′=AB=5 cm。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0007",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "将一个三角形先向右平移 4 cm，再向左平移 4 cm，所得三角形与原三角形有怎样的位置关系？",
+    "answer": "与原三角形重合",
+    "scaffold_hints": [
+      "L1 两次平移方向相反、距离相等。",
+      "L2 合位移为 0，回到原位置。",
+      "L3 向右 4 cm 再向左 4 cm，两次平移的合效果是位移为 0，所以三角形回到原位置，与原三角形重合。这说明平移可以相互抵消。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

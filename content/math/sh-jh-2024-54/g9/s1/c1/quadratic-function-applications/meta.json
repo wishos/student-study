@@ -1,0 +1,22 @@
+{
+  "id": "math-sh2024-g9a-c1-kp06",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "chapter": "27 二次函数",
+  "title": "二次函数的简单应用",
+  "prerequisites": [
+    "math-sh2024-g9a-c1-kp03",
+    "math-sh2024-g9a-c1-kp05",
+    "math-sh2024-g8a-c3-kp06"
+  ],
+  "difficulty": 4,
+  "cognitive_level": "应用",
+  "tags": [
+    "二次函数",
+    "建模",
+    "最值"
+  ],
+  "source": "沪教版（五四制·2024）九上 27.5 二次函数的简单应用"
+}

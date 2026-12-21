@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8a-c1-005",
+    "kp_id": "math-sh2024-g8a-c1-kp03",
+    "wrong_pattern": "认为带根号的数都是无理数",
+    "root_cause": "√4=2 是有理数",
+    "fix_strategy": "√4=2 是有理数。判断无理数要看化简后是否为无限不循环小数，不能只看有没有根号。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c1-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g8a-c1-006",
+    "kp_id": "math-sh2024-g8a-c1-kp03",
+    "wrong_pattern": "把有限小数当无理数",
+    "root_cause": "有限小数是有理数",
+    "fix_strategy": "有限小数和无限循环小数都能化成分数，是有理数。只有无限不循环小数是无理数。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c1-0016"
+    ]
+  }
+]

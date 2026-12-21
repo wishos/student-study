@@ -1,0 +1,14 @@
+{
+  "id": "math-sh2024-g6a-c1-kp03",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 1,
+  "chapter": "1 有理数",
+  "title": "有理数的加法",
+  "prerequisites": ["math-sh2024-g6a-c1-kp01"],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": ["数形结合", "符号规则", "异号相加"],
+  "source": "沪教版（五四制·2024）六上 1.2 有理数的加法与减法"
+}

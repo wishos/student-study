@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8a-c4-001",
+    "kp_id": "math-sh2024-g8a-c4-kp01",
+    "wrong_pattern": "把直角三角形两锐角说成互补",
+    "root_cause": "应互余（90°）",
+    "fix_strategy": "直角三角形两锐角互余（和为 90°），不是互补（180°）。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c4-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g8a-c4-002",
+    "kp_id": "math-sh2024-g8a-c4-kp01",
+    "wrong_pattern": "斜边中线与斜边关系记错",
+    "root_cause": "中线=斜边的一半",
+    "fix_strategy": "斜边上的中线长度等于斜边的一半。画直角三角形验证。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c4-0002"
+    ]
+  }
+]

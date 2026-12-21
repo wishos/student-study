@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9a-c1-0001",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列函数是二次函数的是（　）\nA. y=3x+1　B. y=2x²−x　C. y=1/x²　D. y=x³",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 找二次项且 a≠0。",
+      "L2 B 可写成 y=2x²−x+0。",
+      "L3 A 是一次函数，C 分母含 x，D 是三次函数；B 是 y=ax²+bx+c 且 a=2≠0。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0002",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "二次函数 y=ax²+bx+c 中，必须满足____。",
+    "answer": "a≠0",
+    "scaffold_hints": [
+      "L1 看二次项系数。",
+      "L2 a≠0。",
+      "L3 若 a=0，二次项消失，不再是二次函数。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0003",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "函数 y=(m−1)x²+2x−3 是二次函数，则 m____。",
+    "answer": "≠1",
+    "scaffold_hints": [
+      "L1 二次项系数不为 0。",
+      "L2 m−1≠0。",
+      "L3 由题意 m−1≠0，所以 m≠1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0004",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "写出一个二次函数，使其二次项系数为 −2，一次项系数为 3，常数项为 1。",
+    "answer": "y=−2x²+3x+1",
+    "scaffold_hints": [
+      "L1 代入一般式。",
+      "L2 a=−2，b=3，c=1。",
+      "L3 由 y=ax²+bx+c 得 y=−2x²+3x+1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0005",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "判断 y=(x+1)(x−2) 是否为二次函数，并写成一般式。",
+    "answer": "是，y=x²−x−2",
+    "scaffold_hints": [
+      "L1 先展开。",
+      "L2 展开得 x²−x−2。",
+      "L3 y=(x+1)(x−2)=x²−x−2，符合 y=ax²+bx+c 且 a=1≠0，是二次函数。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0006",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "正方形边长为 x，面积 y=x²；当边长增加 2 后，新面积 y=(x+2)²。写出后者一般式并指出 a、b、c。",
+    "answer": "y=x²+4x+4，a=1，b=4，c=4",
+    "scaffold_hints": [
+      "L1 完全平方展开。",
+      "L2 (x+2)²=x²+4x+4。",
+      "L3 y=(x+2)²=x²+4x+4，是二次函数，a=1，b=4，c=4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

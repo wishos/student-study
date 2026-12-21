@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g7a-c5-kp03",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 1,
+  "chapter": "14 图形的运动",
+  "title": "轴对称",
+  "prerequisites": [
+    "math-sh2024-g7a-c5-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "图形运动",
+    "轴对称",
+    "对称轴"
+  ],
+  "source": "沪教版（五四制·2024）七上 14.3 轴对称"
+}

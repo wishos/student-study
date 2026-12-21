@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c3-0022",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "x²+5x+6=(x+2)(x+____)。",
+    "answer": "3",
+    "scaffold_hints": [
+      "L1 2 和谁相乘得 6、相加得 5？",
+      "L2 2×3=6，2+3=5。",
+      "L3 x²+5x+6=(x+2)(x+3)，因为 2+3=5，2×3=6。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0023",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "x²+3x+2=(x+1)(x+____)。",
+    "answer": "2",
+    "scaffold_hints": [
+      "L1 1 和谁？",
+      "L2 1×2=2，1+2=3。",
+      "L3 x²+3x+2=(x+1)(x+2)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0024",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "x²−x−6 分解因式正确的是（　）\nA. (x−2)(x+3)　B. (x+2)(x−3)　C. (x−2)(x−3)　D. (x+2)(x+3)",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 找 a+b=−1，ab=−6。",
+      "L2 2+(−3)=−1，2×(−3)=−6。",
+      "L3 要 a+b=−1、ab=−6。2 和 −3 满足：2+(−3)=−1，2×(−3)=−6。所以 x²−x−6=(x+2)(x−3)。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0025",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "分解因式：x²+7x+12。",
+    "answer": "(x+3)(x+4)",
+    "scaffold_hints": [
+      "L1 找因数对。",
+      "L2 3×4=12，3+4=7。",
+      "L3 12 的因数对中 3 和 4 满足 3+4=7，所以 x²+7x+12=(x+3)(x+4)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0026",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "分解因式：x²−5x+6。",
+    "answer": "(x−2)(x−3)",
+    "scaffold_hints": [
+      "L1 q=6 正、p=−5 负，取同负。",
+      "L2 (−2)+(−3)=−5，(−2)(−3)=6。",
+      "L3 q=6>0 说明两数同号，p=−5<0 说明同为负。(−2)+(−3)=−5，(−2)(−3)=6，所以 x²−5x+6=(x−2)(x−3)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0027",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "分解因式：x²+2x−8=____。",
+    "answer": "(x+4)(x−2)",
+    "scaffold_hints": [
+      "L1 q=−8 负，取异号。",
+      "L2 4+(−2)=2，4×(−2)=−8。",
+      "L3 q=−8<0 说明两数异号。4 和 −2：4+(−2)=2，4×(−2)=−8。所以 x²+2x−8=(x+4)(x−2)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0028",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "分解因式：x⁴+5x²+6（提示：把 x² 看作整体）。",
+    "answer": "(x²+2)(x²+3)",
+    "scaffold_hints": [
+      "L1 令 t=x²。",
+      "L2 t²+5t+6=(t+2)(t+3)，代回。",
+      "L3 把 x² 看作整体 t，原式=t²+5t+6=(t+2)(t+3)。代回 t=x² 得 (x²+2)(x²+3)。这是换元思想在因式分解中的应用。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c4-001",
+    "kp_id": "math-sh2024-g7a-c4-kp01",
+    "wrong_pattern": "认为 2/π 是分式",
+    "root_cause": "π 是数不是字母",
+    "fix_strategy": "π 是常数，2/π 分母不含字母，是分数不是分式。分母必须含字母。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c4-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c4-002",
+    "kp_id": "math-sh2024-g7a-c4-kp01",
+    "wrong_pattern": "求分式值为 0 时只令分子为 0，忘了分母",
+    "root_cause": "忽略分母≠0 的前提",
+    "fix_strategy": "(x−1)/(x−2)=0，令分子 x=1，还要检验分母 1−2≠0，成立。若分子分母同时为 0 则无意义。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c4-0002"
+    ]
+  }
+]

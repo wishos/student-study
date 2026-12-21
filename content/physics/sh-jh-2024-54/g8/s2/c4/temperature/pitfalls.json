@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c4-001",
+    "kp_id": "physics-sh2024-g8b-c4-kp01",
+    "wrong_pattern": "读数时把温度计从液体中取出",
+    "root_cause": "取出后示数会变",
+    "fix_strategy": "读数时玻璃泡要继续留在被测液体中",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c4-0004"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c4-002",
+    "kp_id": "physics-sh2024-g8b-c4-kp01",
+    "wrong_pattern": "玻璃泡碰到容器底或壁",
+    "root_cause": "测的是容器温度",
+    "fix_strategy": "玻璃泡全部浸入但不接触容器底和壁",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c4-0003"
+    ]
+  }
+]

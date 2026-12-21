@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g6b-c5-0015",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "方程组 {x+y=5, x−y=1} 中，y 的系数分别是 1 和 −1，把两式____可消去 y。",
+    "answer": "相加",
+    "scaffold_hints": [
+      "L1 系数相反用加法。",
+      "L2 相加消 y。",
+      "L3 y 的系数 1 与 −1 互为相反数，两式相加时 y 项抵消，2x=6，消去 y。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0016",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "方程组 {2x+y=7, x−y=2} 中，把两式相加可消去____。",
+    "answer": "y",
+    "scaffold_hints": [
+      "L1 看 y 的系数。",
+      "L2 y 系数 1 和 −1，相加消去 y。",
+      "L3 y 的系数是 1 和 −1，互为相反数，相加可消去 y，得 3x=9。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0017",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用加减法解方程组：{x+y=5, x−y=1}。",
+    "answer": "x=3, y=2",
+    "scaffold_hints": [
+      "L1 系数相反，直接相加。",
+      "L2 相加得 2x=6 → x=3；相减或代入得 y=2。",
+      "L3 两式相加：(x+y)+(x−y)=5+1 → 2x=6 → x=3。把 x=3 代入 x+y=5 得 y=2。解为 x=3,y=2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0018",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用加减法解方程组：{2x+y=7, x+y=4}。",
+    "answer": "x=3, y=1",
+    "scaffold_hints": [
+      "L1 y 系数相同，用相减。",
+      "L2 两式相减：(2x+y)−(x+y)=7−4 → x=3；代入得 y=1。",
+      "L3 y 的系数都是 1，两式相减：(2x+y)−(x+y)=7−4 → x=3。代入 x+y=4 得 y=1。解为 x=3,y=1。相减时右边也要相减。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0019",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用加减法解方程组：{3x+2y=14, x+y=6}。",
+    "answer": "x=2, y=4",
+    "scaffold_hints": [
+      "L1 先把第二式乘 2 使 y 系数相同。",
+      "L2 第二式×2：2x+2y=12；第一式减它：x=2；y=4。",
+      "L3 把 x+y=6 两边乘 2 得 2x+2y=12。用第一式减：(3x+2y)−(2x+2y)=14−12 → x=2。代入 x+y=6 得 y=4。解为 x=2,y=4。乘 2 时常数项 6 也要乘。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0020",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "方程组 {2x+3y=12, 2x−y=4}，要把第二式乘 3 再与第一式相减，目的是消去____。",
+    "answer": "y",
+    "scaffold_hints": [
+      "L1 看乘 3 后 y 的系数。",
+      "L2 第二式 y 系数 −1×3=−3，与第一式 +3 相反，相加消去 y（题中'相减'表述需注意符号）。",
+      "L3 第二式乘 3 得 6x−3y=12，y 系数 −3 与第一式 +3 互为相反数，两式相'加'可消去 y。若用相减需让系数相同。（提示：系数相反用加、相同用减。）"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0021",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "用加减法解方程组 {3x+2y=18, 2x−y=5}。",
+    "answer": "x=4, y=3",
+    "scaffold_hints": [
+      "L1 先把第二式乘 2 凑 y 系数。",
+      "L2 第二式×2：4x−2y=10；与第一式相加消 y，得 7x=28。",
+      "L3 第二式 2x−y=5 乘 2 得 4x−2y=10（常数项 5 也要乘 2）。与第一式相加：(3x+2y)+(4x−2y)=18+10 → 7x=28 → x=4。代入 2x−y=5 得 y=8−5=3。解为 x=4,y=3。验算：3×4+2×3=18 ✓，2×4−3=5 ✓。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

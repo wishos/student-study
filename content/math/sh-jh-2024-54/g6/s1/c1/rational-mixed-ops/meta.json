@@ -1,0 +1,19 @@
+{
+  "id": "math-sh2024-g6a-c1-kp05",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 1,
+  "chapter": "1 有理数",
+  "title": "有理数的混合运算",
+  "prerequisites": [
+    "math-sh2024-g6a-c1-kp01",
+    "math-sh2024-g6a-c1-kp02",
+    "math-sh2024-g6a-c1-kp03",
+    "math-sh2024-g6a-c1-kp04"
+  ],
+  "difficulty": 4,
+  "cognitive_level": "分析",
+  "tags": ["运算顺序", "去括号变号", "乘方优先级", "运算律"],
+  "source": "沪教版（五四制·2024）六上 1.5 有理数的混合运算"
+}

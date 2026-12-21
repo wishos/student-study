@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7b-c3-003",
+    "kp_id": "math-sh2024-g7b-c3-kp02",
+    "wrong_pattern": "内角和写成 360°",
+    "root_cause": "与四边形混淆",
+    "fix_strategy": "三角形内角和 180°，四边形才是 360°。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c3-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g7b-c3-004",
+    "kp_id": "math-sh2024-g7b-c3-kp02",
+    "wrong_pattern": "外角算成 180°减相邻内角后与另两角关系搞错",
+    "root_cause": "外角等于不相邻两内角和",
+    "fix_strategy": "外角=不相邻两内角之和，也=180°−相邻内角。两种方法结果一致。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c3-0009"
+    ]
+  }
+]

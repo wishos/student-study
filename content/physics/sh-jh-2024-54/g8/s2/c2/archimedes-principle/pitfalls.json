@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c2-003",
+    "kp_id": "physics-sh2024-g8b-c2-kp02",
+    "wrong_pattern": "把V排当成物体总体积（部分浸入时错）",
+    "root_cause": "未浸没时V排只是浸入部分",
+    "fix_strategy": "V排=排开液体体积，部分浸入时小于物体体积",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c2-0010"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c2-004",
+    "kp_id": "physics-sh2024-g8b-c2-kp02",
+    "wrong_pattern": "认为浮力随浸没深度增加而增大",
+    "root_cause": "浸没后V排不变",
+    "fix_strategy": "完全浸没后V排不变，浮力与深度无关",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c2-0011"
+    ]
+  }
+]

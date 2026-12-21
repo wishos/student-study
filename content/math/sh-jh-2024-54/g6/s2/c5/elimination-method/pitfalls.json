@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c5-005",
+    "kp_id": "math-sh2024-g6b-c5-kp03",
+    "wrong_pattern": "相减时符号处理错，如只减左边不减右边",
+    "root_cause": "加减消元的符号运算不熟练",
+    "fix_strategy": "强调'方程整体相加减'：左边±左边=右边±右边。相减时逐项变号，建议写成加相反数。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c5-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c5-006",
+    "kp_id": "math-sh2024-g6b-c5-kp03",
+    "wrong_pattern": "同乘某数时漏乘常数项",
+    "root_cause": "方程同乘只乘未知数项",
+    "fix_strategy": "等式性质：两边每一项都要乘（含常数项）。如 (x+y=6)×2 得 2x+2y=12，常数 6 也要乘 2。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c5-0016"
+    ]
+  }
+]

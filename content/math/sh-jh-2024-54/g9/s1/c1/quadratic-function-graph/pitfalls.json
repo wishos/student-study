@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c1-003",
+    "kp_id": "math-sh2024-g9a-c1-kp02",
+    "wrong_pattern": "认为 a 越大开口越宽",
+    "root_cause": "混淆正负与绝对值",
+    "fix_strategy": "开口宽窄由 |a| 决定，|a| 越大越窄。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c1-0007"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c1-004",
+    "kp_id": "math-sh2024-g9a-c1-kp02",
+    "wrong_pattern": "画 y=−x² 时开口向上",
+    "root_cause": "忽略负号",
+    "fix_strategy": "a<0 开口向下，顶点仍是最高点。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c1-0008"
+    ]
+  }
+]

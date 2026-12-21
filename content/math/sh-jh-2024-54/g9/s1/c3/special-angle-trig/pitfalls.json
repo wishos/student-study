@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c3-003",
+    "kp_id": "math-sh2024-g9a-c3-kp02",
+    "wrong_pattern": "tan30 写成 √3",
+    "root_cause": "分母有理化前是 1/√3",
+    "fix_strategy": "tan30=√3/3。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c3-0007"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c3-004",
+    "kp_id": "math-sh2024-g9a-c3-kp02",
+    "wrong_pattern": "混淆 sin60 与 cos30",
+    "root_cause": "二者相等",
+    "fix_strategy": "sin60=cos30=√3/2。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c3-0008"
+    ]
+  }
+]

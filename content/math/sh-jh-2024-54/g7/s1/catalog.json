@@ -1,0 +1,164 @@
+{
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 1,
+  "research_date": "2026-12-19",
+  "source_doc": "docs/research/textbook-catalog-2024-g6-g8.md",
+  "cohorts": {
+    "2026届": "六上旧教材（四年全程旧教材，考新结构卷）",
+    "2027届": "六上旧教材，七至九年级新教材",
+    "2028届起": "全新教材（本目录适用）"
+  },
+  "chapters": [
+    {
+      "code": "c1",
+      "title": "10 整式的加减",
+      "sections": [
+        {
+          "no": "10.1",
+          "title": "整式",
+          "kp_ids": [
+            "math-sh2024-g7a-c1-kp01",
+            "math-sh2024-g7a-c1-kp02"
+          ]
+        },
+        {
+          "no": "10.2",
+          "title": "合并同类项",
+          "kp_ids": [
+            "math-sh2024-g7a-c1-kp03"
+          ]
+        },
+        {
+          "no": "10.3",
+          "title": "整式的加法和减法",
+          "kp_ids": [
+            "math-sh2024-g7a-c1-kp04"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c2",
+      "title": "11 整式的乘除",
+      "sections": [
+        {
+          "no": "11.1",
+          "title": "整式的乘法",
+          "kp_ids": [
+            "math-sh2024-g7a-c2-kp01",
+            "math-sh2024-g7a-c2-kp02",
+            "math-sh2024-g7a-c2-kp03"
+          ]
+        },
+        {
+          "no": "11.2",
+          "title": "乘法公式",
+          "kp_ids": [
+            "math-sh2024-g7a-c2-kp04",
+            "math-sh2024-g7a-c2-kp05"
+          ]
+        },
+        {
+          "no": "11.3",
+          "title": "整式的除法",
+          "kp_ids": [
+            "math-sh2024-g7a-c2-kp06",
+            "math-sh2024-g7a-c2-kp07"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c3",
+      "title": "12 因式分解",
+      "sections": [
+        {
+          "no": "12.1",
+          "title": "因式分解的意义",
+          "kp_ids": [
+            "math-sh2024-g7a-c3-kp01"
+          ]
+        },
+        {
+          "no": "12.2",
+          "title": "因式分解的方法",
+          "kp_ids": [
+            "math-sh2024-g7a-c3-kp02",
+            "math-sh2024-g7a-c3-kp03",
+            "math-sh2024-g7a-c3-kp04"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c4",
+      "title": "13 分式",
+      "sections": [
+        {
+          "no": "13.1",
+          "title": "分式及其性质",
+          "kp_ids": [
+            "math-sh2024-g7a-c4-kp01",
+            "math-sh2024-g7a-c4-kp02"
+          ]
+        },
+        {
+          "no": "13.2",
+          "title": "分式的运算",
+          "kp_ids": [
+            "math-sh2024-g7a-c4-kp03",
+            "math-sh2024-g7a-c4-kp04"
+          ]
+        },
+        {
+          "no": "13.3",
+          "title": "分式方程",
+          "kp_ids": [
+            "math-sh2024-g7a-c4-kp05"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c5",
+      "title": "14 图形的运动",
+      "sections": [
+        {
+          "no": "14.1",
+          "title": "平移",
+          "kp_ids": [
+            "math-sh2024-g7a-c5-kp01"
+          ]
+        },
+        {
+          "no": "14.2",
+          "title": "旋转",
+          "kp_ids": [
+            "math-sh2024-g7a-c5-kp02"
+          ]
+        },
+        {
+          "no": "14.3",
+          "title": "轴对称",
+          "kp_ids": [
+            "math-sh2024-g7a-c5-kp03"
+          ]
+        },
+        {
+          "no": "14.4",
+          "title": "中心对称",
+          "kp_ids": [
+            "math-sh2024-g7a-c5-kp04"
+          ]
+        }
+      ]
+    }
+  ],
+  "version_diff": [],
+  "pending_verification": [
+    "节名为多来源交叉核实结果，精确用字以纸质教材为准",
+    "各节课时数未列，如需排课粒度待补搜教师用书"
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7b-c2-005",
+    "kp_id": "math-sh2024-g7b-c2-kp03",
+    "wrong_pattern": "同位角相等就说是垂直",
+    "root_cause": "角关系判定的是平行",
+    "fix_strategy": "同位角相等判定平行，不是垂直。要区分三种判定结论。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c2-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g7b-c2-006",
+    "kp_id": "math-sh2024-g7b-c2-kp03",
+    "wrong_pattern": "没找准截线，认错同位角",
+    "root_cause": "先确定截线",
+    "fix_strategy": "先找出截两条直线的那条截线，再判断角的位置关系。画图标注。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c2-0016"
+    ]
+  }
+]

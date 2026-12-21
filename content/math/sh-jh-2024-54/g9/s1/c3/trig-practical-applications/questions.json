@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9a-c3-0019",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "从地面看点 O 的视线与水平线夹角向上 40°，这个角叫（　）\nA. 俯角　B. 仰角　C. 直角　D. 坡角",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 看视线方向。",
+      "L2 向上是仰角。",
+      "L3 视线在水平线上方，夹角为仰角。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c3-0020",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "仰角的正切等于____除以水平距离。",
+    "answer": "高差",
+    "scaffold_hints": [
+      "L1 建模。",
+      "L2 高差。",
+      "L3 tan仰角=高差/水平距离。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c3-0021",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若 tan A=0.5，水平距离 20 米，则高差为____米。",
+    "answer": "10",
+    "scaffold_hints": [
+      "L1 列式。",
+      "L2 0.5×20。",
+      "L3 高差=tan A×水平距离=0.5×20=10。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c3-0022",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "人在距楼底 30 米处测得楼顶仰角 45°，目高 1.6 米，求楼高。",
+    "answer": "31.6 米",
+    "scaffold_hints": [
+      "L1 先求高差。",
+      "L2 30tan45=30。",
+      "L3 高差=30×tan45°=30，楼高=30+1.6=31.6（米）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c3-0023",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "斜坡长 50 米，坡角 30°，求垂直升高。",
+    "answer": "25 米",
+    "scaffold_hints": [
+      "L1 用正弦。",
+      "L2 50sin30。",
+      "L3 垂直升高=50×sin30°=25（米）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c3-0024",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "河对岸两点 A、B 与测点 C 构成直角三角形，BC=40 米，∠C=60°，且 ∠B=90°，求 AB。",
+    "answer": "40√3 米",
+    "scaffold_hints": [
+      "L1 选正切。",
+      "L2 tan60=AB/BC。",
+      "L3 tan60°=AB/BC，AB=40×√3=40√3（米）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

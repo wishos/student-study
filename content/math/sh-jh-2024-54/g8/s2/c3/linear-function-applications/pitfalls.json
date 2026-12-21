@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8b-c3-007",
+    "kp_id": "math-sh2024-g8b-c3-kp04",
+    "wrong_pattern": "只用一组数据就确定 k、b",
+    "root_cause": "需两组数据",
+    "fix_strategy": "两个未知系数 k、b 需两组 (x,y) 值列方程组求解。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c3-0022"
+    ]
+  },
+  {
+    "id": "pf-math-g8b-c3-008",
+    "kp_id": "math-sh2024-g8b-c3-kp04",
+    "wrong_pattern": "不考虑实际取值范围",
+    "root_cause": "如里程、时间非负",
+    "fix_strategy": "实际问题中 x、y 常有范围限制（非负、整数等），要在答案中说明。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c3-0023"
+    ]
+  }
+]

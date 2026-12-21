@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c3-0031",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp06"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "斜拉桥的钢索对桥面的拉力方向（　）\nA. 竖直向上　B. 沿钢索斜向上　C. 水平　D. 竖直向下",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 拉力沿绳方向。",
+      "L2 绳的拉力沿绳。",
+      "L3 钢索对桥面的拉力沿钢索方向斜向上，可分解为竖直和水平两个分量，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0032",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp06"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "斜拉索拉力的竖直分量起到____桥面的作用。",
+    "answer": "托起（支撑）",
+    "scaffold_hints": [
+      "L1 分析分力作用。",
+      "L2 竖直分量向上。",
+      "L3 斜拉索拉力的竖直分量向上，起到托起、支撑桥面的作用。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0033",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp06"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么斜拉桥两侧要对称布置拉索？",
+    "answer": "使受力平衡",
+    "scaffold_hints": [
+      "L1 力的平衡。",
+      "L2 对称抵消水平分量。",
+      "L3 两侧对称布置拉索，其水平分量相互抵消、竖直分量共同托起桥面，使桥和塔受力平衡、结构稳定。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-012"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0034",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp06"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "制作斜拉桥模型时，怎样做能承受更大载荷？",
+    "answer": "结构对称、材料结实、拉索合理",
+    "scaffold_hints": [
+      "L1 从受力分析。",
+      "L2 平衡与强度。",
+      "L3 保证桥面和塔结构对称使受力平衡；选用强度高的材料做塔和桥面；合理布置并拉紧多根斜拉索分担载荷，可提高承载能力。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-012"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0035",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp06"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "简述制作斜拉桥模型的主要步骤。",
+    "answer": "设计→搭塔→架桥面→装拉索→测试",
+    "scaffold_hints": [
+      "L1 工程流程。",
+      "L2 先结构后调试。",
+      "L3 ①设计草图确定尺寸与对称结构；②搭建桥塔和桥面；③安装两侧对称斜拉索并调整松紧；④加载测试并改进。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-012"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0036",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp06"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "若模型桥面向一侧倾斜，应如何调整？",
+    "answer": "调整该侧拉索",
+    "scaffold_hints": [
+      "L1 受力不平衡。",
+      "L2 重新平衡拉力。",
+      "L3 桥面倾斜说明两侧受力不平衡，应调整拉索：把下沉一侧拉索收紧或放松另一侧，使两侧竖直分量相等、桥面恢复水平平衡。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-012"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

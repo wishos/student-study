@@ -1,0 +1,14 @@
+{
+  "id": "math-sh2024-g6a-c1-kp02",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 1,
+  "chapter": "1 有理数",
+  "title": "有理数的乘法与除法",
+  "prerequisites": ["math-sh2024-g6a-c1-kp01"],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": ["符号法则", "倒数", "运算律", "乘除同级"],
+  "source": "沪教版（五四制·2024）六上 1.3 有理数的乘法与除法"
+}

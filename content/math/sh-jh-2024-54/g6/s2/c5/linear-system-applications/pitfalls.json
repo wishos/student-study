@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c5-007",
+    "kp_id": "math-sh2024-g6b-c5-kp04",
+    "wrong_pattern": "只找到一个等量关系就列一个方程",
+    "root_cause": "对'两个未知数需两个方程'认识不足",
+    "fix_strategy": "强调一个方程无法唯一确定两个未知数，必须找出两个独立条件。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c5-0022"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c5-008",
+    "kp_id": "math-sh2024-g6b-c5-kp04",
+    "wrong_pattern": "解出后不检验，取了不合实际的解（如负人数）",
+    "root_cause": "忽视实际意义对解的约束",
+    "fix_strategy": "养成检验习惯：人数、物品数须为非负整数，速度、价格须为正。不合理解要舍去。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c5-0023"
+    ]
+  }
+]

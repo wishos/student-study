@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c4-003",
+    "kp_id": "physics-sh2024-g8b-c4-kp02",
+    "wrong_pattern": "认为沸腾时继续吸热温度会升高",
+    "root_cause": "沸腾温度不变",
+    "fix_strategy": "沸腾吸热但温度保持在沸点不变",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c4-0010"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c4-004",
+    "kp_id": "physics-sh2024-g8b-c4-kp02",
+    "wrong_pattern": "把“白气”当成水蒸气",
+    "root_cause": "白气是小水珠（液化）",
+    "fix_strategy": "水蒸气无色透明看不见，白气是水蒸气遇冷液化的小水滴",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c4-0011"
+    ]
+  }
+]

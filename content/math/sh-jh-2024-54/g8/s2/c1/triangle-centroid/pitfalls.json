@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8b-c1-015",
+    "kp_id": "math-sh2024-g8b-c1-kp08",
+    "wrong_pattern": "把重心与内心、外心混淆",
+    "root_cause": "重心是中线交点",
+    "fix_strategy": "重心=中线交点；内心=角平分线交点；外心=中垂线交点。不要混。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c1-0050"
+    ]
+  },
+  {
+    "id": "pf-math-g8b-c1-016",
+    "kp_id": "math-sh2024-g8b-c1-kp08",
+    "wrong_pattern": "重心分中线的比例记反",
+    "root_cause": "顶点到重心是 2 份",
+    "fix_strategy": "重心到顶点的距离 : 重心到中点距离 = 2:1，靠近顶点的一段较长。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c1-0051"
+    ]
+  }
+]

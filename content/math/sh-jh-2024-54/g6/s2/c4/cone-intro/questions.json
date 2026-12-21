@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g6b-c4-0015",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "圆锥有____个底面，底面形状是____。",
+    "answer": "1；圆",
+    "scaffold_hints": [
+      "L1 对比圆柱想一想。",
+      "L2 圆锥只有一个圆形底面。",
+      "L3 圆锥只有一个圆形底面，另一端收缩为一个顶点；而圆柱有两个底面。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0016",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "圆锥侧面展开后是一个____形。",
+    "answer": "扇",
+    "scaffold_hints": [
+      "L1 回忆展开实验。",
+      "L2 展开是扇形。",
+      "L3 沿母线剪开圆锥侧面并铺平，得到一个扇形：扇形半径是圆锥母线，弧长是底面周长。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0017",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "关于圆锥，下列说法正确的是（　）\nA. 有两个底面　B. 高是顶点到底面圆周的距离　C. 侧面展开是扇形　D. 侧面展开是长方形",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 逐项判断。",
+      "L2 C 正确：侧面展开是扇形。",
+      "L3 A 错（圆锥只有一个底面）；B 错（高是顶点到底面'圆心'的距离，到圆周的是母线）；C 正确；D 是圆柱侧面展开的特征。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0018",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "圆锥侧面展开所得扇形的弧长，等于圆锥底面的____。",
+    "answer": "周长",
+    "scaffold_hints": [
+      "L1 展开时弧绕底面一圈。",
+      "L2 弧长=底面周长=2πr。",
+      "L3 把扇形卷成圆锥时，扇形的弧正好绕底面一圈，所以扇形弧长=圆锥底面周长=2πr。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0019",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "一个圆锥底面半径 3 cm，母线长 5 cm。它侧面展开扇形的弧长是多少？",
+    "answer": "18.84 cm（π 取 3.14）",
+    "scaffold_hints": [
+      "L1 弧长=底面周长。",
+      "L2 2πr=2×3.14×3=18.84。",
+      "L3 扇形弧长=圆锥底面周长=2πr=2×3.14×3=18.84 cm。母线长 5 cm 是扇形半径，本问求弧长用到的是底面半径 3 cm。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0020",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "圆锥的高是顶点到底面____的距离。",
+    "answer": "圆心",
+    "scaffold_hints": [
+      "L1 高是垂直距离，落在哪里？",
+      "L2 落在底面圆心。",
+      "L3 圆锥的高是从顶点到底面圆心的垂直距离，在圆锥内部；而从顶点到底面圆周的线段是母线，在侧面。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0021",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "要制作一顶圆锥形帽子，底面半径 10 cm、母线 25 cm。至少需要多少平方厘米布料（π 取 3.14，忽略接缝）？",
+    "answer": "785 cm²",
+    "scaffold_hints": [
+      "L1 帽子只需侧面，无底面。",
+      "L2 扇形面积=(1/2)×弧长×母线=(1/2)×2πr×l=πrl=3.14×10×25=785。",
+      "L3 圆锥侧面积=展开扇形面积=(1/2)×弧长×母线=(1/2)×(2πr)×l=πrl=3.14×10×25=785 cm²。帽子没有底面，只需侧面布料。答：至少 785 cm²。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9a-c4-0007",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "从正面看到的图形叫（　）\nA. 俯视图　B. 左视图　C. 主视图　D. 剖面图",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 三视图定义。",
+      "L2 主视图。",
+      "L3 从正面看到的图形是主视图。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c4-0008",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "主视图与俯视图的____对正。",
+    "answer": "长",
+    "scaffold_hints": [
+      "L1 三等关系。",
+      "L2 长。",
+      "L3 主视图与俯视图长对正。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c4-0009",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "主视图与左视图的____平齐。",
+    "answer": "高",
+    "scaffold_hints": [
+      "L1 三等关系。",
+      "L2 高。",
+      "L3 主视图与左视图高平齐。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c4-0010",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "球体的三视图分别是什么图形？",
+    "answer": "三个圆",
+    "scaffold_hints": [
+      "L1 球体各方向相同。",
+      "L2 都是圆。",
+      "L3 球从任意方向看都是圆，因此主、左、俯视图均为圆。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c4-0011",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "长方体的主视图是 4×3 矩形，俯视图是 4×2 矩形，左视图应是什么？",
+    "answer": "2×3 矩形",
+    "scaffold_hints": [
+      "L1 长对正高平齐宽相等。",
+      "L2 宽 2，高 3。",
+      "L3 主视图给长 4 高 3，俯视图给长 4 宽 2，所以左视图为宽 2、高 3 的矩形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c4-0012",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "圆柱竖直放置，写出它的主视图、左视图、俯视图。",
+    "answer": "主、左为矩形，俯为圆",
+    "scaffold_hints": [
+      "L1 想象观察。",
+      "L2 侧面看矩形，上面看圆。",
+      "L3 竖直圆柱从正面和左面看都是矩形（高×直径），从上面看是圆。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

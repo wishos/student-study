@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c2-003",
+    "kp_id": "math-sh2024-g9a-c2-kp02",
+    "wrong_pattern": "只凭一个角相等就判相似",
+    "root_cause": "条件不足",
+    "fix_strategy": "至少需要两角相等，或两边成比例且夹角相等，或三边成比例。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c2-0007"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c2-004",
+    "kp_id": "math-sh2024-g9a-c2-kp02",
+    "wrong_pattern": "对应边顺序写乱",
+    "root_cause": "相似符号顶点要对应",
+    "fix_strategy": "写 △ABC∽△DEF 时，A↔D、B↔E、C↔F，边要按对应顺序比。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c2-0008"
+    ]
+  }
+]

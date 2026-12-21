@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g9a-c4-kp02",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "chapter": "30 投影与视图",
+  "title": "三视图",
+  "prerequisites": [
+    "math-sh2024-g9a-c4-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "主视图",
+    "左视图",
+    "俯视图"
+  ],
+  "source": "沪教版（五四制·2024）九上 30.2 三视图"
+}

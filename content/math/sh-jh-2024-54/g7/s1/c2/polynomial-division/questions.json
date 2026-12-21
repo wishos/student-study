@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c2-0043",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp07"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "6x³÷2x=____。",
+    "answer": "3x²",
+    "scaffold_hints": [
+      "L1 系数相除，指数相减。",
+      "L2 6÷2=3，x³⁻¹=x²。",
+      "L3 6x³÷2x=(6÷2)·x³⁻¹=3x²。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-013"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0044",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp07"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "8a⁴÷4a²=____。",
+    "answer": "2a²",
+    "scaffold_hints": [
+      "L1 系数和指数分别算。",
+      "L2 8÷4=2，a⁴⁻²=a²。",
+      "L3 8a⁴÷4a²=2a²。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-013"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0045",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp07"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "12ab÷3a 的结果是（　）\nA. 4ab　B. 4b　C. 4a　D. 9b",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 a 要约掉。",
+      "L2 12÷3=4，b 保留。",
+      "L3 12ab÷3a=(12÷3)·(a÷a)·b=4b。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-013"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0046",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp07"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "计算：(6x²+3x)÷3x。",
+    "answer": "2x+1",
+    "scaffold_hints": [
+      "L1 逐项相除。",
+      "L2 6x²÷3x=2x，3x÷3x=1。",
+      "L3 (6x²+3x)÷3x=6x²÷3x+3x÷3x=2x+1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-013"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0047",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp07"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "计算：(−12a³b²)÷(3a²b)。",
+    "answer": "−4ab",
+    "scaffold_hints": [
+      "L1 注意负号与字母。",
+      "L2 −12÷3=−4，a³⁻²=a，b²⁻¹=b。",
+      "L3 (−12a³b²)÷(3a²b)=(−12÷3)·a³⁻²·b²⁻¹=−4ab。负号保留。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-014"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0048",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp07"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若 10xᵐ÷2x²=5x³，则 m=____。",
+    "answer": "5",
+    "scaffold_hints": [
+      "L1 指数相减等于 3。",
+      "L2 m−2=3，m=5。",
+      "L3 10xᵐ÷2x²=5xᵐ⁻²=5x³，所以 m−2=3，m=5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-013"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0049",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp07"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "一个长方形面积是 (6x²+9x) cm²，宽是 3x cm，求它的长。",
+    "answer": "(2x+3) cm",
+    "scaffold_hints": [
+      "L1 长=面积÷宽。",
+      "L2 (6x²+9x)÷3x=2x+3。",
+      "L3 长=面积÷宽=(6x²+9x)÷3x=6x²÷3x+9x÷3x=2x+3 cm。答：长为 (2x+3) cm。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-014"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8a-c4-0022",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "若三角形三边满足 a²+b²=c²，则这个三角形是____三角形。",
+    "answer": "直角",
+    "scaffold_hints": [
+      "L1 勾股逆定理。",
+      "L2 直角三角形。",
+      "L3 由勾股定理的逆定理，满足 a²+b²=c² 的三角形是直角三角形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0023",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "三边为 6、8、10 的三角形是（　）\nA. 锐角　B. 直角　C. 钝角　D. 无法确定",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 验证 6²+8²=10²。",
+      "L2 36+64=100。",
+      "L3 6²+8²=36+64=100=10²，满足勾股定理逆定理，是直角三角形。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0024",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "判断三边为 5、12、13 的三角形是否为直角三角形。",
+    "answer": "是",
+    "scaffold_hints": [
+      "L1 最长边 13。",
+      "L2 5²+12²=25+144=169=13²。",
+      "L3 最长边是 13。5²+12²=25+144=169=13²，满足勾股定理逆定理，所以是直角三角形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0025",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "判断三边为 4、5、6 的三角形是否为直角三角形。",
+    "answer": "不是",
+    "scaffold_hints": [
+      "L1 最长边 6。",
+      "L2 4²+5²=16+25=41≠36=6²。",
+      "L3 最长边 6。4²+5²=16+25=41，而 6²=36，41≠36，不满足勾股定理逆定理，所以不是直角三角形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0026",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "请写出一组勾股数：____。",
+    "answer": "3,4,5（或 5,12,13 等）",
+    "scaffold_hints": [
+      "L1 常见的勾股数。",
+      "L2 3,4,5。",
+      "L3 3²+4²=9+16=25=5²，所以 3,4,5 是一组勾股数。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0027",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "三边为 7、24、25 的三角形，最长边是____，它是直角三角形吗？",
+    "answer": "25；是",
+    "scaffold_hints": [
+      "L1 验证。",
+      "L2 7²+24²=49+576=625=25²。",
+      "L3 最长边 25。7²+24²=49+576=625=25²，满足逆定理，是直角三角形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0028",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "一个三角形三边为 9、12、15，判断它是什么三角形，并说明理由。",
+    "answer": "直角三角形",
+    "scaffold_hints": [
+      "L1 最长边 15。",
+      "L2 9²+12²=81+144=225=15²。",
+      "L3 最长边 15。9²+12²=81+144=225=15²，满足勾股定理逆定理，所以是直角三角形。（注意 9,12,15 是 3,4,5 的 3 倍。）"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

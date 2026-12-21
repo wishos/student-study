@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c5-009",
+    "kp_id": "physics-sh2024-g8a-c5-kp05",
+    "wrong_pattern": "认为运动必须有力维持",
+    "root_cause": "亚里士多德错误观点",
+    "fix_strategy": "力是改变运动状态的原因，不是维持原因",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c5-0027"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c5-010",
+    "kp_id": "physics-sh2024-g8a-c5-kp05",
+    "wrong_pattern": "认为速度大惯性大",
+    "root_cause": "惯性只与质量有关",
+    "fix_strategy": "惯性大小只由质量决定，与速度无关",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c5-0028"
+    ]
+  }
+]

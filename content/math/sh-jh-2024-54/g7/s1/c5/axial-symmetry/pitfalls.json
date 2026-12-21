@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c5-005",
+    "kp_id": "math-sh2024-g7a-c5-kp03",
+    "wrong_pattern": "把对应点连线说成'平行'对称轴",
+    "root_cause": "应垂直且被平分",
+    "fix_strategy": "对应点的连线垂直于对称轴，且被对称轴平分（距离相等）。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c5-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c5-006",
+    "kp_id": "math-sh2024-g7a-c5-kp03",
+    "wrong_pattern": "认为平行四边形的对角线是对称轴",
+    "root_cause": "一般平行四边形不是轴对称图形",
+    "fix_strategy": "一般平行四边形沿对角线折叠不重合，不是轴对称图形。矩形、菱形才是（但对称轴也不同）。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c5-0016"
+    ]
+  }
+]

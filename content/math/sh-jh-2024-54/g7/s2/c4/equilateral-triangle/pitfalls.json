@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7b-c4-005",
+    "kp_id": "math-sh2024-g7b-c4-kp03",
+    "wrong_pattern": "认为等边三角形只有 1 条对称轴",
+    "root_cause": "有 3 条",
+    "fix_strategy": "等边三角形三条边地位相同，每条边的中线所在直线都是对称轴，共 3 条。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c4-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g7b-c4-006",
+    "kp_id": "math-sh2024-g7b-c4-kp03",
+    "wrong_pattern": "判定等边三角形时只证两边相等",
+    "root_cause": "要证三边或三角相等",
+    "fix_strategy": "两边相等只能判等腰。要证等边需三边相等、或三角相等、或等腰+一个角 60°。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c4-0016"
+    ]
+  }
+]

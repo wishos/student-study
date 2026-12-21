@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9b-c1-0013",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "直径 AB 垂直弦 CD 于 E，若 CD=8，则 CE=（　）\nA. 2　B. 4　C. 8　D. 16",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 垂径平分弦。",
+      "L2 8÷2。",
+      "L3 垂直于弦的直径平分弦，CE=CD/2=4。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0014",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "垂直于弦的直径平分这条弦，并且平分弦所对的____。",
+    "answer": "两条弧",
+    "scaffold_hints": [
+      "L1 垂径定理。",
+      "L2 两条弧。",
+      "L3 垂径定理还平分弦所对的两条弧。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0015",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "半径 r=5，弦心距 d=3，则半弦长为____。",
+    "answer": "4",
+    "scaffold_hints": [
+      "L1 勾股。",
+      "L2 √(25−9)。",
+      "L3 半弦长=√(5²−3²)=4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0016",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "圆半径 10，弦心距 6，求弦长。",
+    "answer": "16",
+    "scaffold_hints": [
+      "L1 先求半弦。",
+      "L2 半弦=8。",
+      "L3 半弦=√(10²−6²)=8，弦长=16。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0017",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "弦长 24，半径 13，求弦心距。",
+    "answer": "5",
+    "scaffold_hints": [
+      "L1 勾股。",
+      "L2 d=√(169−144)。",
+      "L3 半弦=12，弦心距=√(13²−12²)=5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0018",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "圆 O 中弦 AB 不是直径，M 是 AB 中点，连接 OM，判断 OM 与 AB 的位置关系并说明理由。",
+    "answer": "OM⊥AB",
+    "scaffold_hints": [
+      "L1 想到垂径定理的逆定理。",
+      "L2 OM 过圆心且平分非直径弦。",
+      "L3 由垂径定理的逆定理：平分弦（不是直径）的直径垂直于弦。OM 过圆心且平分非直径弦 AB，所以 OM⊥AB。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

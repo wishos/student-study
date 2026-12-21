@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c3-007",
+    "kp_id": "physics-sh2024-g8b-c3-kp04",
+    "wrong_pattern": "认为静止物体一定没有能",
+    "root_cause": "可能有势能",
+    "fix_strategy": "静止在高处的物体有重力势能",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c3-0022"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c3-008",
+    "kp_id": "physics-sh2024-g8b-c3-kp04",
+    "wrong_pattern": "忽略摩擦时说机械能守恒，有摩擦时也守恒",
+    "root_cause": "有摩擦机械能转化为内能",
+    "fix_strategy": "只有动能势能相互转化时机械能才守恒",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c3-0023"
+    ]
+  }
+]

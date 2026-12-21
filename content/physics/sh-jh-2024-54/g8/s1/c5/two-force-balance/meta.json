@@ -1,0 +1,21 @@
+{
+  "id": "physics-sh2024-g8a-c5-kp03",
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 1,
+  "chapter": "5 运动和力",
+  "title": "二力合成与二力平衡",
+  "prerequisites": [
+    "physics-sh2024-g8a-c5-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "合力",
+    "二力合成",
+    "平衡力",
+    "平衡状态"
+  ],
+  "source": "沪科版（五四制·2024）八上 5.3 二力合成 二力平衡"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8b-c1-011",
+    "kp_id": "math-sh2024-g8b-c1-kp06",
+    "wrong_pattern": "说'正方形是矩形'认为不对",
+    "root_cause": "正方形是特殊的矩形",
+    "fix_strategy": "正方形满足矩形定义（有直角的平行四边形），所以是特殊的矩形。反之不然。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c1-0036"
+    ]
+  },
+  {
+    "id": "pf-math-g8b-c1-012",
+    "kp_id": "math-sh2024-g8b-c1-kp06",
+    "wrong_pattern": "正方形对角线性质记不全",
+    "root_cause": "既相等又垂直平分",
+    "fix_strategy": "正方形对角线相等、垂直、互相平分、平分对角，兼具矩形和菱形对角线性质。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c1-0037"
+    ]
+  }
+]

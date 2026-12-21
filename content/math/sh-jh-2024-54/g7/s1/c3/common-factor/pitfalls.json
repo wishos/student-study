@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c3-003",
+    "kp_id": "math-sh2024-g7a-c3-kp02",
+    "wrong_pattern": "公因式系数取小了，如 6x²+9x 只提 x",
+    "root_cause": "没找最大公约数",
+    "fix_strategy": "6 与 9 的最大公约数是 3，应提 3x，不是 x。要提'最大'公因式。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c3-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c3-004",
+    "kp_id": "math-sh2024-g7a-c3-kp02",
+    "wrong_pattern": "提负号公因式时括号内符号没变",
+    "root_cause": "提取 −a 时的符号处理",
+    "fix_strategy": "−2x²+4x=−2x(x−2)。提取 −2x 后，括号内各项符号要改变。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c3-0009"
+    ]
+  }
+]

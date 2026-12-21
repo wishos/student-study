@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c4-005",
+    "kp_id": "math-sh2024-g6b-c4-kp03",
+    "wrong_pattern": "把圆锥的高当成母线，或从顶点量到圆周",
+    "root_cause": "高与母线的定义混淆",
+    "fix_strategy": "高是顶点到底面'圆心'的垂直距离（在内部），母线是到'圆周'的斜线（在表面）。画图对比。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c4-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c4-006",
+    "kp_id": "math-sh2024-g6b-c4-kp03",
+    "wrong_pattern": "认为圆锥有上下两个底面",
+    "root_cause": "与圆柱混淆",
+    "fix_strategy": "圆锥只有一个底面，另一端是尖的顶点。对比圆柱（两底）与圆锥（一底一顶点）。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c4-0016"
+    ]
+  }
+]

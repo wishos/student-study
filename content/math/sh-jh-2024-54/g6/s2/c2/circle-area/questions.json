@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g6b-c2-0015",
+    "kp_ids": [
+      "math-sh2024-g6b-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "半径 2 cm 的圆，面积是____cm²（π 取 3.14）。",
+    "answer": "12.56",
+    "scaffold_hints": [
+      "L1 用 S=πr²，r²=2×2。",
+      "L2 S=3.14×4=12.56。",
+      "L3 S=πr²=3.14×2²=3.14×4=12.56 cm²。注意 2²=4 而非 2×2=4 这里恰好相同，但概念上是半径自乘。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c2-0016",
+    "kp_ids": [
+      "math-sh2024-g6b-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "直径 10 cm 的圆，半径是____cm，面积是____cm²（π 取 3.14）。",
+    "answer": "5；78.5",
+    "scaffold_hints": [
+      "L1 先求半径再求面积。",
+      "L2 r=5；S=3.14×25=78.5。",
+      "L3 半径 r=d÷2=10÷2=5 cm。面积 S=πr²=3.14×5²=3.14×25=78.5 cm²。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c2-0017",
+    "kp_ids": [
+      "math-sh2024-g6b-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "半径扩大到原来的 2 倍，圆的面积扩大到原来的（　）倍。\nA. 2　B. 4　C. 6　D. 8",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 面积与半径的平方成正比。",
+      "L2 S=πr²，r 乘 2，S 乘 4。",
+      "L3 S=πr²，半径扩大 k 倍，面积扩大 k² 倍。k=2 时面积扩大 4 倍。可用 r=1→r=2 验证：π→4π。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c2-0018",
+    "kp_ids": [
+      "math-sh2024-g6b-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "一个圆形餐桌直径 1.6 m，求它的桌面面积（π 取 3.14）。",
+    "answer": "2.0096 m²",
+    "scaffold_hints": [
+      "L1 先由直径求半径。",
+      "L2 r=0.8；S=3.14×0.64=2.0096。",
+      "L3 半径 r=1.6÷2=0.8 m。面积 S=πr²=3.14×0.8²=3.14×0.64=2.0096 m²。答：桌面面积约 2.01 m²。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c2-0019",
+    "kp_ids": [
+      "math-sh2024-g6b-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "一个圆的面积是 113.04 cm²，求它的半径（π 取 3.14）。",
+    "answer": "6 cm",
+    "scaffold_hints": [
+      "L1 由 S=πr² 逆求 r。",
+      "L2 r²=113.04÷3.14=36，r=6。",
+      "L3 由 S=πr² 得 r²=S÷π=113.04÷3.14=36，所以 r=√36=6 cm（半径取正值）。验算：3.14×36=113.04。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c2-0020",
+    "kp_ids": [
+      "math-sh2024-g6b-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "一个圆的半径是 3 cm，一个正方形边长也是 3 cm，圆的面积____正方形面积（填'大于/小于/等于'）。",
+    "answer": "大于",
+    "scaffold_hints": [
+      "L1 分别算出面积比较。",
+      "L2 圆=9π≈28.26，正方形=9。",
+      "L3 圆面积=πr²=9π≈28.26 cm²，正方形面积=3×3=9 cm²。因为 π>1，所以同半径（同边长）时圆面积大于正方形面积。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c2-0021",
+    "kp_ids": [
+      "math-sh2024-g6b-c2-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "一个环形跑道，外圆半径 10 m，内圆半径 6 m，求环形区域的面积（π 取 3.14）。",
+    "answer": "200.96 m²",
+    "scaffold_hints": [
+      "L1 环形面积=外圆面积−内圆面积。",
+      "L2 S=π(10²−6²)=3.14×64=200.96。",
+      "L3 环形面积=外圆面积−内圆面积=πR²−πr²=π(R²−r²)=3.14×(100−36)=3.14×64=200.96 m²。关键：先算半径平方差再乘 π，比分别算两圆面积更简便。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

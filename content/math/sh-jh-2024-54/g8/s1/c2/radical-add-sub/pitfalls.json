@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8a-c2-005",
+    "kp_id": "math-sh2024-g8a-c2-kp03",
+    "wrong_pattern": "√2+√3 合并成 √5",
+    "root_cause": "不同类不能合并",
+    "fix_strategy": "√2 与 √3 被开方数不同，不是同类，不能合并。结果就是 √2+√3。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c2-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g8a-c2-006",
+    "kp_id": "math-sh2024-g8a-c2-kp03",
+    "wrong_pattern": "√12+√3 不化简就认为不能合并",
+    "root_cause": "先化简 √12=2√3",
+    "fix_strategy": "√12=2√3，所以 √12+√3=2√3+√3=3√3。要先化简。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c2-0016"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c3-005",
+    "kp_id": "math-sh2024-g6b-c3-kp03",
+    "wrong_pattern": "看变化趋势用了条形图，看占比用了折线图",
+    "root_cause": "不清楚三种图的核心功能",
+    "fix_strategy": "用关键词判断：'比较多少'→条形，'变化'→折线，'占比/百分比'→扇形。做题先圈关键词。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c3-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c3-006",
+    "kp_id": "math-sh2024-g6b-c3-kp03",
+    "wrong_pattern": "扇形统计图中把百分比当成具体数量",
+    "root_cause": "混淆相对量与绝对量",
+    "fix_strategy": "扇形图只给百分比，要知道具体数量需知道总数：数量=总数×百分比。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c3-0016"
+    ]
+  }
+]

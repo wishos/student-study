@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c1-001",
+    "kp_id": "math-sh2024-g6b-c1-kp01",
+    "wrong_pattern": "把比写成 24∶0，或求比值时后项取 0",
+    "root_cause": "没把比与除法/分数关联，忽略后项不能为 0",
+    "fix_strategy": "类比除法除数和分数分母：分母为 0 无意义，比的后项也不能为 0。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c1-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c1-002",
+    "kp_id": "math-sh2024-g6b-c1-kp01",
+    "wrong_pattern": "化简比 24∶20 时只把前项除以 4，得 6∶20",
+    "root_cause": "对比的基本性质理解片面，只改一项",
+    "fix_strategy": "强调'前项后项同时除以同一个数'，并用求比值验证：6∶20=0.3≠1.2，说明错了。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c1-0002"
+    ]
+  }
+]

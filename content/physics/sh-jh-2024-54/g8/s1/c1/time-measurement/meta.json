@@ -1,0 +1,19 @@
+{
+  "id": "physics-sh2024-g8a-c1-kp02",
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 1,
+  "chapter": "1 测量",
+  "title": "时间的测量",
+  "prerequisites": [],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "时间",
+    "秒表",
+    "单位换算",
+    "周期"
+  ],
+  "source": "沪科版（五四制·2024）八上 1.2 时间的测量"
+}

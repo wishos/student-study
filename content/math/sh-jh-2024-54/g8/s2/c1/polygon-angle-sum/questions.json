@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8b-c1-0001",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "四边形内角和是____度。",
+    "answer": "360",
+    "scaffold_hints": [
+      "L1 (4−2)×180。",
+      "L2 360°。",
+      "L3 四边形内角和=(4−2)×180°=360°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0002",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "n 边形内角和公式是____。",
+    "answer": "(n−2)×180°",
+    "scaffold_hints": [
+      "L1 分成三角形的个数。",
+      "L2 (n−2)×180°。",
+      "L3 n 边形内角和=(n−2)×180°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0003",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "五边形内角和是（　）\nA. 540°　B. 360°　C. 720°　D. 180°",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 (5−2)×180。",
+      "L2 540°。",
+      "L3 五边形内角和=(5−2)×180°=540°。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0004",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "求六边形的内角和。",
+    "answer": "720°",
+    "scaffold_hints": [
+      "L1 (6−2)×180。",
+      "L2 720°。",
+      "L3 六边形内角和=(6−2)×180°=4×180°=720°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0005",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "任意多边形的外角和等于____度。",
+    "answer": "360",
+    "scaffold_hints": [
+      "L1 外角和。",
+      "L2 360°。",
+      "L3 任意多边形外角和恒为 360°，与边数无关。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0006",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "一个多边形内角和是 1080°，求它是几边形。",
+    "answer": "八边形",
+    "scaffold_hints": [
+      "L1 逆用公式。",
+      "L2 (n−2)×180=1080，n−2=6，n=8。",
+      "L3 由 (n−2)×180°=1080° 得 n−2=6，n=8。所以是八边形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0007",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "正六边形每个内角是多少度？",
+    "answer": "120°",
+    "scaffold_hints": [
+      "L1 先求内角和再除以 6。",
+      "L2 720÷6=120°。",
+      "L3 正六边形内角和=(6−2)×180°=720°，每个内角相等，720°÷6=120°。答：120°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

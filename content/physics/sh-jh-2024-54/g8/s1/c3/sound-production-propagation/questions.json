@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c3-0001",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "声音是由物体的____产生的，____不能传声。",
+    "answer": "振动；真空",
+    "scaffold_hints": [
+      "L1 声源在振动。",
+      "L2 传播需要介质。",
+      "L3 声音由物体振动产生；真空没有介质，不能传声。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0002",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列事实能说明声音传播需要介质的是（　）\nA. 用力敲鼓声音大　B. 真空罩中闹钟听不到声音　C. 女高音音调高　D. 回声",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 抽走空气后听不到。",
+      "L2 介质被移除声音消失。",
+      "L3 真空罩内空气被抽出后听不到铃声，说明真空不能传声，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0003",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp01"
+    ],
+    "type": "计算",
+    "difficulty": 3,
+    "stem": "15℃空气中声速340 m/s，一声雷响后4 s听到雷声，闪电处距人约多远？",
+    "answer": "1360 m",
+    "scaffold_hints": [
+      "L1 光传播时间可忽略。",
+      "L2 s=vt=340×4。",
+      "L3 s=vt=340 m/s×4 s=1360 m（光速极大，传播时间忽略不计）。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0004",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "对着山谷喊话，2 s后听到回声，人与山崖距离约多少？",
+    "answer": "约340 m",
+    "scaffold_hints": [
+      "L1 声音往返一次。",
+      "L2 2s路程除以2。",
+      "L3 回声路程是往返2倍距离，s=vt/2=340×2/2=340 m。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0005",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 4,
+    "stem": "关于声速，下列说法正确的是（　）\nA. 真空中声速最大　B. 声音在水中比空气中慢　C. 一般在固体中传播最快　D. 声速与温度无关",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 比较不同介质。",
+      "L2 一般固>液>气。",
+      "L3 真空不能传声；一般固体中声速最大，且声速与温度有关。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0006",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "用回声测深：向海底发超声波，2 s后收到回波，海水中声速1500 m/s，求海深。",
+    "answer": "1500 m",
+    "scaffold_hints": [
+      "L1 回声测距公式。",
+      "L2 深度=vt/2。",
+      "L3 海深 h=vt/2=1500×2/2=1500 m。这是声呐测深的基本原理。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

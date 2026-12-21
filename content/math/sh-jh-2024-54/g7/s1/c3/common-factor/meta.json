@@ -1,0 +1,19 @@
+{
+  "id": "math-sh2024-g7a-c3-kp02",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 1,
+  "chapter": "12 因式分解",
+  "title": "提公因式法",
+  "prerequisites": [
+    "math-sh2024-g7a-c3-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "因式分解",
+    "公因式"
+  ],
+  "source": "沪教版（五四制·2024）七上 12.2 因式分解的方法"
+}

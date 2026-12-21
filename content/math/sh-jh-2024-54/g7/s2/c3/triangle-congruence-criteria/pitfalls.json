@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7b-c3-007",
+    "kp_id": "math-sh2024-g7b-c3-kp04",
+    "wrong_pattern": "用 SSA（两边及非夹角）判定全等",
+    "root_cause": "角必须是夹角",
+    "fix_strategy": "SAS 的角是两边的夹角。SSA 不能判定全等，可能画出两个不同三角形。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c3-0022"
+    ]
+  },
+  {
+    "id": "pf-math-g7b-c3-008",
+    "kp_id": "math-sh2024-g7b-c3-kp04",
+    "wrong_pattern": "用 AAA（三角相等）判定全等",
+    "root_cause": "AAA 只能判定相似",
+    "fix_strategy": "三个角相等只能说明形状相同（相似），大小可能不同，不能判定全等。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c3-0023"
+    ]
+  }
+]

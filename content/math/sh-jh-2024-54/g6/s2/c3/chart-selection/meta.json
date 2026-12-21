@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g6b-c3-kp03",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 2,
+  "chapter": "7 可能性与统计图表",
+  "title": "统计图的选择",
+  "prerequisites": [
+    "math-sh2024-g6b-c3-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "统计图",
+    "条形",
+    "折线",
+    "扇形"
+  ],
+  "source": "沪教版（五四制·2024）六下 7.2 数据的收集、整理与表达"
+}

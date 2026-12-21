@@ -1,0 +1,21 @@
+{
+  "id": "physics-sh2024-g8b-c2-kp03",
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "7 浮力",
+  "title": "浮沉的条件及应用",
+  "prerequisites": [
+    "physics-sh2024-g8b-c2-kp02"
+  ],
+  "difficulty": 4,
+  "cognitive_level": "应用",
+  "tags": [
+    "浮沉条件",
+    "漂浮",
+    "悬浮",
+    "应用"
+  ],
+  "source": "沪科版（五四制·2024）八下 7.3 浮沉的条件及应用"
+}

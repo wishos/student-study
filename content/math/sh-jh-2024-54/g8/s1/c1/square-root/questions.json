@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8a-c1-0001",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "16 的算术平方根是____。",
+    "answer": "4",
+    "scaffold_hints": [
+      "L1 √16 取非负。",
+      "L2 √16=4。",
+      "L3 16 的算术平方根是 √16=4（取正值）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0002",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "16 的平方根是____。",
+    "answer": "±4",
+    "scaffold_hints": [
+      "L1 平方根有两个。",
+      "L2 ±√16=±4。",
+      "L3 16 的平方根是 ±4，因为 4²=16 且 (−4)²=16。算术平方根只是其中的 +4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0003",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "√25 的值是（　）\nA. ±5　B. 5　C. −5　D. 25",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 √ 表示算术平方根。",
+      "L2 √25=5。",
+      "L3 √25 表示算术平方根，等于 5（非负）。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0004",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "求 81 的平方根和算术平方根。",
+    "answer": "平方根 ±9；算术平方根 9",
+    "scaffold_hints": [
+      "L1 区分两者。",
+      "L2 ±√81=±9；√81=9。",
+      "L3 81 的平方根是 ±√81=±9；算术平方根是 √81=9。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0005",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若 x²=49，则 x=____。",
+    "answer": "±7",
+    "scaffold_hints": [
+      "L1 解平方方程有两个解。",
+      "L2 x=±√49=±7。",
+      "L3 x²=49，则 x=±7。注意有两个解（正负），除非题目限定 x≥0。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0006",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "计算：√9 + √16。",
+    "answer": "7",
+    "scaffold_hints": [
+      "L1 先算各算术平方根。",
+      "L2 3+4=7。",
+      "L3 √9=3，√16=4，所以 √9+√16=3+4=7。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0007",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "一个正方形花坛面积是 64 m²，求它的边长。",
+    "answer": "8 m",
+    "scaffold_hints": [
+      "L1 边长=√面积。",
+      "L2 边长=√64=8。",
+      "L3 正方形面积=边长²，所以边长=√64=8 m（边长取正值）。答：边长 8 m。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

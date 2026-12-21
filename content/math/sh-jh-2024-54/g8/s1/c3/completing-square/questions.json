@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8a-c3-0008",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "x²+4x+____ 是完全平方式。",
+    "answer": "4",
+    "scaffold_hints": [
+      "L1 一次项系数一半的平方。",
+      "L2 (4/2)²=4。",
+      "L3 x²+4x+4=(x+2)²。加的是 (4/2)²=4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0009",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "x²−6x+____=(x−3)²。",
+    "answer": "9",
+    "scaffold_hints": [
+      "L1 (−6/2)²=9。",
+      "L2 9。",
+      "L3 x²−6x+9=(x−3)²。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0010",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "用配方法解 x²+2x−3=0，配方后得（　）\nA. (x+1)²=4　B. (x+1)²=2　C. (x−1)²=4　D. (x+2)²=3",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 x²+2x=3，两边加 1。",
+      "L2 (x+1)²=4。",
+      "L3 x²+2x=3，两边加 (2/2)²=1：x²+2x+1=4，即 (x+1)²=4。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0011",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用配方法解方程：x²+2x−3=0。",
+    "answer": "x=1 或 x=−3",
+    "scaffold_hints": [
+      "L1 配方后开方。",
+      "L2 (x+1)²=4 → x+1=±2 → x=1 或 −3。",
+      "L3 x²+2x=3，配方：x²+2x+1=4，(x+1)²=4。开方 x+1=±2，所以 x=1 或 x=−3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0012",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用配方法解方程：x²−4x−5=0。",
+    "answer": "x=5 或 x=−1",
+    "scaffold_hints": [
+      "L1 配方。",
+      "L2 (x−2)²=9 → x−2=±3 → x=5 或 −1。",
+      "L3 x²−4x=5，两边加 4：x²−4x+4=9，(x−2)²=9。开方 x−2=±3，x=5 或 x=−1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0013",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "方程 (x−2)²=−1 的实数解情况是____。",
+    "answer": "无实数解",
+    "scaffold_hints": [
+      "L1 平方非负。",
+      "L2 平方不可能为负，无解。",
+      "L3 任何实数的平方都 ≥0，不可能等于 −1，所以方程无实数解。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0014",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "用配方法解 x²−6x+5=0。",
+    "answer": "x=1 或 x=5",
+    "scaffold_hints": [
+      "L1 配方。",
+      "L2 (x−3)²=4 → x=3±2 → x=1 或 5。",
+      "L3 x²−6x=−5，两边加 9：x²−6x+9=4，(x−3)²=4。开方 x−3=±2，x=5 或 x=1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

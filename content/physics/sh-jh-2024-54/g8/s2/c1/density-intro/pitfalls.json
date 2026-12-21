@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c1-001",
+    "kp_id": "physics-sh2024-g8b-c1-kp01",
+    "wrong_pattern": "认为密度与质量成正比、与体积成反比",
+    "root_cause": "把比值定义当决定关系",
+    "fix_strategy": "ρ=m/V是计算式，密度由物质种类状态决定，与m、V无关",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c1-0004"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c1-002",
+    "kp_id": "physics-sh2024-g8b-c1-kp01",
+    "wrong_pattern": "单位换算时忘乘或除1000",
+    "root_cause": "g/cm³与kg/m³进率记错",
+    "fix_strategy": "1 g/cm³=1000 kg/m³，大单位化小乘1000",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c1-0002"
+    ]
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c2-0001",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "浮力方向是____，称重法测浮力F浮=____。",
+    "answer": "竖直向上；G−F拉",
+    "scaffold_hints": [
+      "L1 浮力的基本性质。",
+      "L2 空气中重力减浸入时拉力。",
+      "L3 浮力方向竖直向上；称重法F浮=G−F拉。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0002",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp01"
+    ],
+    "type": "计算",
+    "difficulty": 2,
+    "stem": "物体在空气中重6 N，浸没水中弹簧测力计示数4 N，浮力多大？",
+    "answer": "2 N",
+    "scaffold_hints": [
+      "L1 称重法。",
+      "L2 F浮=6−4。",
+      "L3 F浮=G−F拉=6−4=2 N。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0003",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "关于浮力，下列说法正确的是（　）\nA. 只有漂浮物体受浮力　B. 下沉物体不受浮力　C. 浸在液体中的物体都受浮力　D. 浮力方向水平",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 浮力产生条件。",
+      "L2 浸入即受浮力。",
+      "L3 只要浸在液体（或气体）中物体都受浮力，方向竖直向上，与是否漂浮无关。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0004",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "浮力是怎样产生的？",
+    "answer": "上下表面压力差",
+    "scaffold_hints": [
+      "L1 从液体压强分析。",
+      "L2 下深处压强大。",
+      "L3 物体浸入液体后，下表面处液体压强大、向上压力大，上表面压强小、向下压力小，上下压力差形成向上的浮力。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0005",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "一个铁块浸入水中下沉，它受浮力吗？如何用实验证明？",
+    "answer": "受浮力",
+    "scaffold_hints": [
+      "L1 下沉≠不受浮力。",
+      "L2 称重法可测。",
+      "L3 受浮力。用弹簧测力计吊铁块，空气中读数G，浸没水中读数F拉，发现F拉<G，说明水对铁块有向上的浮力F浮=G−F拉。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0006",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "设计实验比较同一物体浸在水和盐水中所受浮力大小。",
+    "answer": "称重法对比",
+    "scaffold_hints": [
+      "L1 控制排开体积相同。",
+      "L2 浸没同深度比较示数。",
+      "L3 用弹簧测力计吊同一物体分别完全浸没在水和盐水中（都不触底），读出示数，由F浮=G−F拉比较；盐水密度大浮力更大、示数更小。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

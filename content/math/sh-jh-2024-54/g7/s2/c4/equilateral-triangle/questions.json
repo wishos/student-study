@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7b-c4-0015",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "等边三角形每个内角都是____度。",
+    "answer": "60",
+    "scaffold_hints": [
+      "L1 180÷3。",
+      "L2 60°。",
+      "L3 等边三角形三角相等，每个=180°÷3=60°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0016",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "等边三角形有____条对称轴。",
+    "answer": "3",
+    "scaffold_hints": [
+      "L1 对称轴数量。",
+      "L2 3 条。",
+      "L3 等边三角形有 3 条对称轴，分别是三条边中线（也是高、角平分线）所在的直线。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0017",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "等边三角形是（　）\nA. 锐角三角形　B. 直角三角形　C. 钝角三角形　D. 不能确定",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 三个角都是 60°。",
+      "L2 60°<90°，锐角三角形。",
+      "L3 等边三角形三个角都是 60°，都小于 90°，所以是锐角三角形。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0018",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "等边三角形边长 6 cm，求周长。",
+    "answer": "18 cm",
+    "scaffold_hints": [
+      "L1 三边相等。",
+      "L2 6×3=18。",
+      "L3 等边三角形三边相等，周长=6×3=18 cm。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0019",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "等腰三角形顶角是 60°，判断它是什么三角形。",
+    "answer": "等边三角形",
+    "scaffold_hints": [
+      "L1 求底角。",
+      "L2 底角=(180−60)÷2=60，三角都 60。",
+      "L3 底角=(180°−60°)÷2=60°。三个角都是 60°，所以是等边三角形。结论：顶角为 60° 的等腰三角形是等边三角形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0020",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "等腰三角形顶角为____度时，它是等边三角形。",
+    "answer": "60",
+    "scaffold_hints": [
+      "L1 等边的条件。",
+      "L2 60°。",
+      "L3 等腰三角形顶角为 60° 时，两底角各 (180−60)÷2=60°，三角相等，成为等边三角形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0021",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "等边三角形 ABC 边长为 a，D 是 BC 中点。求 AD 的长（提示：用勾股定理，AB²=AD²+BD²）。",
+    "answer": "AD=(√3/2)a",
+    "scaffold_hints": [
+      "L1 三线合一 + 勾股定理。",
+      "L2 BD=a/2，AD²=a²−(a/2)²=3a²/4，AD=(√3/2)a。",
+      "L3 等边三角形中 AD 是中线也是高，BD=a/2。由勾股定理（后续将学）AD²=AB²−BD²=a²−a²/4=3a²/4，所以 AD=(√3/2)a。这给出等边三角形的高与边长关系。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

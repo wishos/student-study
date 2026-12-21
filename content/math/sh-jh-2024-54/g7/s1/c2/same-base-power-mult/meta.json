@@ -1,0 +1,19 @@
+{
+  "id": "math-sh2024-g7a-c2-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 1,
+  "chapter": "11 整式的乘除",
+  "title": "同底数幂的乘法",
+  "prerequisites": [
+    "math-sh2024-g6a-c1-kp04"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "幂运算",
+    "同底数幂"
+  ],
+  "source": "沪教版（五四制·2024）七上 11.1 整式的乘法"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c4-001",
+    "kp_id": "math-sh2024-g6b-c4-kp01",
+    "wrong_pattern": "表面积只算侧面积，忘记加两个底面",
+    "root_cause": "对'表面积'包含哪些面理解不全",
+    "fix_strategy": "画圆柱图标出三个面：侧面+上底+下底。无盖容器才只加一个底，要看清题意。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c4-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c4-002",
+    "kp_id": "math-sh2024-g6b-c4-kp01",
+    "wrong_pattern": "把侧面展开长方形的长当成直径而不是底面周长",
+    "root_cause": "展开图与圆柱要素的对应不清",
+    "fix_strategy": "实际卷一张纸：围成圆柱时，长方形的长绕底面一圈，所以长=底面周长=2πr，不是直径。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c4-0002"
+    ]
+  }
+]

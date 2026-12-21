@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c2-001",
+    "kp_id": "physics-sh2024-g8a-c2-kp01",
+    "wrong_pattern": "说某物体运动却没指明参照物",
+    "root_cause": "默认以地面为准但未声明",
+    "fix_strategy": "描述运动必须先明确参照物",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c2-0001"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c2-002",
+    "kp_id": "physics-sh2024-g8a-c2-kp01",
+    "wrong_pattern": "认为运动的物体不能被选作参照物",
+    "root_cause": "误以为参照物必须静止",
+    "fix_strategy": "任何物体都可作参照物，选定后假定它不动",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c2-0004"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c4-001",
+    "kp_id": "physics-sh2024-g8a-c4-kp01",
+    "wrong_pattern": "把入射角当成光线与镜面的夹角",
+    "root_cause": "角的基准搞错",
+    "fix_strategy": "角度一律从法线量起，与镜面夹角要互余",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c4-0003"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c4-002",
+    "kp_id": "physics-sh2024-g8a-c4-kp01",
+    "wrong_pattern": "认为漫反射不遵守反射定律",
+    "root_cause": "误解漫反射",
+    "fix_strategy": "漫反射每条光线仍遵守反射定律，只是表面不平射向各方向",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c4-0004"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8a-c3-011",
+    "kp_id": "math-sh2024-g8a-c3-kp06",
+    "wrong_pattern": "方程两根都保留，出现负数长度",
+    "root_cause": "要检验实际意义",
+    "fix_strategy": "长度、人数、增长率等必须为正或合理。负根要舍去。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c3-0036"
+    ]
+  },
+  {
+    "id": "pf-math-g8a-c3-012",
+    "kp_id": "math-sh2024-g8a-c3-kp06",
+    "wrong_pattern": "增长率问题列式错误，如直接乘 2 次写成 2(1+x)",
+    "root_cause": "连续两次增长用乘方",
+    "fix_strategy": "连续两次增长率 x：a(1+x)²，不是 a(1+2x)。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c3-0037"
+    ]
+  }
+]

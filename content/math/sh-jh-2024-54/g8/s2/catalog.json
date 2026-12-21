@@ -1,0 +1,146 @@
+{
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "research_date": "2026-12-19",
+  "source_doc": "docs/research/textbook-catalog-2024-g6-g8.md",
+  "cohorts": {
+    "2026届": "六上旧教材（四年全程旧教材，考新结构卷）",
+    "2027届": "六上旧教材，七至九年级新教材",
+    "2028届起": "全新教材（本目录适用）"
+  },
+  "chapters": [
+    {
+      "code": "c1",
+      "title": "23 四边形",
+      "sections": [
+        {
+          "no": "23.1",
+          "title": "多边形",
+          "kp_ids": [
+            "math-sh2024-g8b-c1-kp01"
+          ]
+        },
+        {
+          "no": "23.2",
+          "title": "平行四边形",
+          "kp_ids": [
+            "math-sh2024-g8b-c1-kp02",
+            "math-sh2024-g8b-c1-kp03"
+          ]
+        },
+        {
+          "no": "23.3",
+          "title": "矩形、菱形与正方形",
+          "kp_ids": [
+            "math-sh2024-g8b-c1-kp04",
+            "math-sh2024-g8b-c1-kp05",
+            "math-sh2024-g8b-c1-kp06"
+          ]
+        },
+        {
+          "no": "23.4",
+          "title": "三角形的中位线与重心",
+          "kp_ids": [
+            "math-sh2024-g8b-c1-kp07",
+            "math-sh2024-g8b-c1-kp08"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c2",
+      "title": "24 平面直角坐标系",
+      "sections": [
+        {
+          "no": "24.1",
+          "title": "平面直角坐标系",
+          "kp_ids": [
+            "math-sh2024-g8b-c2-kp01"
+          ]
+        },
+        {
+          "no": "24.2",
+          "title": "两点间的距离公式",
+          "kp_ids": [
+            "math-sh2024-g8b-c2-kp02"
+          ]
+        },
+        {
+          "no": "24.3",
+          "title": "平移与轴对称",
+          "kp_ids": [
+            "math-sh2024-g8b-c2-kp03"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c3",
+      "title": "25 一次函数",
+      "sections": [
+        {
+          "no": "25.1",
+          "title": "变量与函数",
+          "kp_ids": [
+            "math-sh2024-g8b-c3-kp01"
+          ]
+        },
+        {
+          "no": "25.2",
+          "title": "正比例函数",
+          "kp_ids": [
+            "math-sh2024-g8b-c3-kp02"
+          ]
+        },
+        {
+          "no": "25.3",
+          "title": "一次函数",
+          "kp_ids": [
+            "math-sh2024-g8b-c3-kp03"
+          ]
+        },
+        {
+          "no": "25.4",
+          "title": "一次函数的应用",
+          "kp_ids": [
+            "math-sh2024-g8b-c3-kp04"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c4",
+      "title": "26 反比例函数",
+      "sections": [
+        {
+          "no": "26.1",
+          "title": "反比例函数",
+          "kp_ids": [
+            "math-sh2024-g8b-c4-kp01"
+          ]
+        },
+        {
+          "no": "26.2",
+          "title": "反比例函数的图像与性质",
+          "kp_ids": [
+            "math-sh2024-g8b-c4-kp02"
+          ]
+        },
+        {
+          "no": "26.3",
+          "title": "反比例函数的应用",
+          "kp_ids": [
+            "math-sh2024-g8b-c4-kp03"
+          ]
+        }
+      ]
+    }
+  ],
+  "version_diff": [],
+  "pending_verification": [
+    "节名为多来源交叉核实结果，精确用字以纸质教材为准",
+    "各节课时数未列，如需排课粒度待补搜教师用书"
+  ]
+}

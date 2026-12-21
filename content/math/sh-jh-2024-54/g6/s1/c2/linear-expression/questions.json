@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g6a-c2-0015",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "一次式 5x−3 中，x 的系数是____，常数项是____。",
+    "answer": "5；−3",
+    "scaffold_hints": [
+      "L1 把式子读作 5x 加上负 3。",
+      "L2 系数是 5，常数项是 −3。",
+      "L3 5x−3 可写成 5x+(−3)。x 前的数字因数是 5，所以系数是 5；不含字母的项是 −3，所以常数项是 −3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0016",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列代数式中，是一次式的是（　）\nA. x²+1　B. 2/x　C. 3x−1　D. xy",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 检查字母次数和字母位置。",
+      "L2 只有 3x−1 符合 ax+b。",
+      "L3 A 中 x 的指数是 2；B 中 x 在分母；D 中 xy 含两个字母相乘。只有 C：3x−1 能写成 ax+b，是一次式。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0017",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "一次式 −x+4 中，x 的系数是____。",
+    "answer": "−1",
+    "scaffold_hints": [
+      "L1 −x 表示 −1 乘 x。",
+      "L2 系数是 −1。",
+      "L3 −x = −1×x，所以系数是 −1，不能写成 1，也不能漏掉负号。常数项是 4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0018",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "判断 2(x+1) 是不是一次式，并说明理由。",
+    "answer": "是；展开为 2x+2",
+    "scaffold_hints": [
+      "L1 先去括号整理成 ax+b 的形式。",
+      "L2 2(x+1)=2x+2。",
+      "L3 2(x+1)=2×x+2×1=2x+2，符合 ax+b 的形式（a=2，b=2），所以是一次式。判断时不能只看原式外观，要先整理。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0019",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "当 x=−1 时，求一次式 3x−2 的值。",
+    "answer": "−5",
+    "scaffold_hints": [
+      "L1 代入负数并注意符号。",
+      "L2 3×(−1)−2=−3−2=−5。",
+      "L3 把 x=−1 代入，得 3×(−1)−2=−3−2=−5。这里 −3−2 表示在 −3 的基础上再减 2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0020",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若一次式 ax+2 中 x 的系数是 −4，则 a=____；当 x=3 时，该一次式的值是____。",
+    "answer": "−4；−10",
+    "scaffold_hints": [
+      "L1 系数就是 a。",
+      "L2 a=−4；代入得 −4×3+2=−10。",
+      "L3 一次式 ax+2 中 a 就是 x 的系数，所以 a=−4。式子为 −4x+2；当 x=3 时，−4×3+2=−12+2=−10。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0021",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "某出租车收费为起步价 10 元，另按每千米 2 元计费。行驶 x 千米的费用可用一次式表示为____元；行驶 8 千米需付____元。",
+    "answer": "2x+10；26",
+    "scaffold_hints": [
+      "L1 总费用=起步价+每千米费用×里程。",
+      "L2 费用=10+2x=2x+10；x=8 时 2×8+10=26。",
+      "L3 起步价 10 元固定，行驶 x 千米另收 2x 元，所以费用为 2x+10（元），这是一次式。x=8 时费用=2×8+10=16+10=26（元）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

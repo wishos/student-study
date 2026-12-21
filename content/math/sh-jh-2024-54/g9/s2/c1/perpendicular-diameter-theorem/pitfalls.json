@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9b-c1-005",
+    "kp_id": "math-sh2024-g9b-c1-kp03",
+    "wrong_pattern": "把弦心距当半弦",
+    "root_cause": "先画直角三角形",
+    "fix_strategy": "半径是斜边，弦心距和半弦是两条直角边。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c1-0013"
+    ]
+  },
+  {
+    "id": "pf-math-g9b-c1-006",
+    "kp_id": "math-sh2024-g9b-c1-kp03",
+    "wrong_pattern": "逆定理忘记弦不是直径",
+    "root_cause": " converse 条件",
+    "fix_strategy": "平分弦（非直径）的直径垂直于弦。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c1-0014"
+    ]
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c1-0007",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "量筒读数时视线应与量筒内液体____相平。",
+    "answer": "凹液面最低处",
+    "scaffold_hints": [
+      "L1 正确读数方法。",
+      "L2 避免视差。",
+      "L3 量筒读数视线要与凹液面最低处相平，仰视偏小、俯视偏大。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0008",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "量筒中水体积20 mL，放入石块后35 mL，石块体积为____ cm³。",
+    "answer": "15",
+    "scaffold_hints": [
+      "L1 排水法求体积。",
+      "L2 1 mL=1 cm³。",
+      "L3 V石=35−20=15 mL=15 cm³。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0009",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "测液体密度：杯+液总质量120 g，倒入量筒20 cm³后，杯+剩液质量100 g，求液体密度。",
+    "answer": "1.0 g/cm³",
+    "scaffold_hints": [
+      "L1 差量法求液体质量。",
+      "L2 液体质量=120−100=20 g。",
+      "L3 倒入量筒的液体质量m=120−100=20 g，ρ=m/V=20/20=1.0 g/cm³。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0010",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "先测石块体积再测质量，测得密度会偏大还是偏小？为什么？",
+    "answer": "偏大",
+    "scaffold_hints": [
+      "L1 分析误差来源。",
+      "L2 石块沾水使质量测大。",
+      "L3 先测体积石块沾水，再测质量时质量偏大，由ρ=m/V知算得密度偏大。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0011",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "量筒读数时仰视，读数与实际体积相比（　）\nA. 偏大　B. 偏小　C. 相等　D. 无法判断",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 分析视差方向。",
+      "L2 仰视视线向上，读数偏低。",
+      "L3 仰视时视线由下向上，读数偏小；俯视偏大，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0012",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "设计测一枚鸡蛋密度的方法（鸡蛋会沉底）。",
+    "answer": "天平+量筒排水",
+    "scaffold_hints": [
+      "L1 鸡蛋沉底可完全浸没。",
+      "L2 测质量和排水体积。",
+      "L3 天平测鸡蛋质量m；量筒装适量水记V₁，放入鸡蛋完全浸没记V₂，V=V₂−V₁，ρ=m/V。（若漂浮可用针压法使其浸没）"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

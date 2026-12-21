@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c3-005",
+    "kp_id": "math-sh2024-g9a-c3-kp03",
+    "wrong_pattern": "已知两边仍用三角比绕远路",
+    "root_cause": "优先勾股",
+    "fix_strategy": "已知两边求第三边直接用勾股定理最简便。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c3-0013"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c3-006",
+    "kp_id": "math-sh2024-g9a-c3-kp03",
+    "wrong_pattern": "把 ∠B 算成 90°−∠A 时忘记单位",
+    "root_cause": "角度要一致",
+    "fix_strategy": "两锐角互余，∠B=90°−∠A。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c3-0014"
+    ]
+  }
+]

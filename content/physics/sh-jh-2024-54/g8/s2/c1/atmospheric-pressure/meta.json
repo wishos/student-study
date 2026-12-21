@@ -1,0 +1,21 @@
+{
+  "id": "physics-sh2024-g8b-c1-kp05",
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "6 密度与压强",
+  "title": "大气压强",
+  "prerequisites": [
+    "physics-sh2024-g8b-c1-kp04"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "大气压",
+    "托里拆利",
+    "标准大气压",
+    "沸点"
+  ],
+  "source": "沪科版（五四制·2024）八下 6.5 大气压强"
+}

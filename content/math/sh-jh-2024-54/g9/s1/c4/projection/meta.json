@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g9a-c4-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "chapter": "30 投影与视图",
+  "title": "投影",
+  "prerequisites": [
+    "math-sh2024-g7b-c2-kp02"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "投影",
+    "平行投影",
+    "中心投影"
+  ],
+  "source": "沪教版（五四制·2024）九上 30.1 投影"
+}

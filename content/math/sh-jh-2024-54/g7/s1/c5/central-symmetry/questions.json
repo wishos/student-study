@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c5-0022",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "把一个图形绕某点旋转____度后与原图形重合，叫中心对称。",
+    "answer": "180",
+    "scaffold_hints": [
+      "L1 中心对称的旋转角。",
+      "L2 180°。",
+      "L3 中心对称是绕对称中心旋转 180° 后与原图形重合。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0023",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "中心对称中，对称中心是对应点连线的____。",
+    "answer": "中点",
+    "scaffold_hints": [
+      "L1 对称中心的位置。",
+      "L2 中点。",
+      "L3 中心对称中，对称中心平分对应点的连线，即 O 是 AA′ 的中点，OA=OA′。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0024",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列图形中，是中心对称图形的是（　）\nA. 等腰三角形　B. 等边三角形　C. 平行四边形　D. 正五边形",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找旋转 180° 能重合的。",
+      "L2 平行四边形是。",
+      "L3 平行四边形绕对角线交点旋转 180° 能重合，是中心对称图形。三角形、正五边形都不是（旋转 180° 不重合）。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0025",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "点 A 关于点 O 中心对称的点是 A′。已知 AO=5 cm，求 OA′ 的长。",
+    "answer": "5 cm",
+    "scaffold_hints": [
+      "L1 O 是 AA′ 中点。",
+      "L2 OA′=OA=5 cm。",
+      "L3 中心对称中对称中心是对应点连线的中点，所以 OA′=OA=5 cm。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0026",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "线段、平行四边形、圆中，是中心对称图形的有____个。",
+    "answer": "3",
+    "scaffold_hints": [
+      "L1 逐一判断。",
+      "L2 都是中心对称图形，共 3 个。",
+      "L3 线段（绕中点）、平行四边形（绕对角线交点）、圆（绕圆心）旋转 180° 都能重合，都是中心对称图形，共 3 个。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0027",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "在坐标系中，点 P(2,−3) 关于原点 O 中心对称的点 P′ 的坐标是____。",
+    "answer": "(−2,3)",
+    "scaffold_hints": [
+      "L1 关于原点对称：x、y 都变号。",
+      "L2 P′(−2,3)。",
+      "L3 关于原点中心对称，横纵坐标都变号：P(2,−3)→P′(−2,3)。原点是 PP′ 的中点。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0028",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "矩形是轴对称图形也是中心对称图形。分别说出它的对称轴条数和对称中心。",
+    "answer": "2 条对称轴；对称中心是对角线交点",
+    "scaffold_hints": [
+      "L1 矩形的对称性。",
+      "L2 对称轴 2 条（对边中点连线），中心是对角线交点。",
+      "L3 矩形有 2 条对称轴（两组对边中点的连线所在直线，注意一般矩形对角线不是对称轴）；对称中心是两条对角线的交点。矩形绕该点旋转 180° 与自身重合。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

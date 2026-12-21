@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9a-c4-0001",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "太阳光下物体的影子属于（　）\nA. 中心投影　B. 平行投影　C. 正投影　D. 轴投影",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 看投射线。",
+      "L2 太阳光近似平行。",
+      "L3 太阳光线近似平行，形成平行投影。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c4-0002",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "灯泡照射形成的投影是____投影。",
+    "answer": "中心",
+    "scaffold_hints": [
+      "L1 看光源。",
+      "L2 中心。",
+      "L3 点光源发出的投射线交于一点，是中心投影。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c4-0003",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "平行投影中，同一时刻物高与影长成____。",
+    "answer": "比例",
+    "scaffold_hints": [
+      "L1 相似三角形。",
+      "L2 比例。",
+      "L3 同一时刻太阳光方向相同，物高与影长成比例。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c4-0004",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "杆高 2 米，影长 3 米；同时树影长 12 米，求树高。",
+    "answer": "8 米",
+    "scaffold_hints": [
+      "L1 物高影长成比例。",
+      "L2 2/3=h/12。",
+      "L3 2/3=h/12，h=8。答：树高 8 米。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c4-0005",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "中心投影中，物体离点光源越远，影子通常会怎样？",
+    "answer": "变大",
+    "scaffold_hints": [
+      "L1 想象灯光。",
+      "L2 光线发散。",
+      "L3 点光源投射线发散，物体离光源越远，投射到同一平面的影子通常越大。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c4-0006",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "用一根 1 米标杆测旗杆：标杆影长 1.5 米，旗杆影长 18 米，求旗杆高。",
+    "answer": "12 米",
+    "scaffold_hints": [
+      "L1 比例。",
+      "L2 1/1.5=h/18。",
+      "L3 由 1/1.5=h/18 得 h=12。答：旗杆高 12 米。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

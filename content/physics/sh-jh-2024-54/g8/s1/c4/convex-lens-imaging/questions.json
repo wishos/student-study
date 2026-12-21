@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c4-0019",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "照相机利用 u>2f 时成倒立、____、实像。",
+    "answer": "缩小",
+    "scaffold_hints": [
+      "L1 物远像小。",
+      "L2 u>2f成缩小实像。",
+      "L3 照相机物距远大于2f，成倒立缩小的实像。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0020",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "放大镜使用时物距应满足（　）\nA. u>2f　B. u=2f　C. f<u<2f　D. u<f",
+    "answer": "D",
+    "scaffold_hints": [
+      "L1 放大镜成放大虚像。",
+      "L2 u<f成正立放大虚像。",
+      "L3 放大镜要成正立放大的虚像，须把物体放在焦点以内（u<f），选D。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0021",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "凸透镜焦距10 cm，物体放在距透镜30 cm处，成什么像？",
+    "answer": "倒立、缩小的实像",
+    "scaffold_hints": [
+      "L1 比较u与2f。",
+      "L2 u=30>2f=20。",
+      "L3 u=30 cm>2f=20 cm，成倒立、缩小的实像，像在f与2f之间，应用为照相机。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0022",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "凸透镜焦距15 cm，物体放在距透镜20 cm处，成什么像？应用于什么？",
+    "answer": "倒立、放大的实像；投影仪",
+    "scaffold_hints": [
+      "L1 f<u<2f。",
+      "L2 15<20<30。",
+      "L3 f=15 cm<u=20 cm<2f=30 cm，成倒立放大的实像，是投影仪（幻灯机）原理。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0023",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "关于实像和虚像，正确的是（　）\nA. 实像一定正立　B. 虚像能用光屏承接　C. 实像由实际光线会聚而成　D. 虚像都是倒立的",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 实像由光线会聚。",
+      "L2 实像能呈现在光屏上。",
+      "L3 实像是实际光线会聚形成、能用光屏承接；虚像是光线反向延长线交点、不能承接。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0024",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "用蜡烛、凸透镜、光屏做成像实验，光屏上得不到像，可能原因有哪些？",
+    "answer": "物距≤f或三者不同高",
+    "scaffold_hints": [
+      "L1 排查成像条件。",
+      "L2 u>f且中心等高。",
+      "L3 可能：①物距小于或等于焦距不成实像；②烛焰、透镜、光屏中心不在同一高度；③像距超出光具座范围。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

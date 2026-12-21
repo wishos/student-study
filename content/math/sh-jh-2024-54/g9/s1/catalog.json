@@ -1,0 +1,147 @@
+{
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "research_date": "2026-12-19",
+  "source_doc": "docs/research/textbook-catalog-2024-grade9.md",
+  "cohorts": {
+    "2026届": "六上旧教材（四年全程旧教材，考新结构卷）",
+    "2027届": "六上旧教材，七至九年级新教材",
+    "2028届起": "全新教材（本目录适用）"
+  },
+  "chapters": [
+    {
+      "code": "c1",
+      "title": "27 二次函数",
+      "sections": [
+        {
+          "no": "27.1",
+          "title": "二次函数的概念",
+          "kp_ids": [
+            "math-sh2024-g9a-c1-kp01"
+          ]
+        },
+        {
+          "no": "27.2",
+          "title": "二次函数的图像与性质",
+          "kp_ids": [
+            "math-sh2024-g9a-c1-kp02",
+            "math-sh2024-g9a-c1-kp03"
+          ]
+        },
+        {
+          "no": "27.3",
+          "title": "确定二次函数的表达式",
+          "kp_ids": [
+            "math-sh2024-g9a-c1-kp04"
+          ]
+        },
+        {
+          "no": "27.4",
+          "title": "二次函数与一元二次方程",
+          "kp_ids": [
+            "math-sh2024-g9a-c1-kp05"
+          ]
+        },
+        {
+          "no": "27.5",
+          "title": "二次函数的简单应用",
+          "kp_ids": [
+            "math-sh2024-g9a-c1-kp06"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c2",
+      "title": "28 相似三角形",
+      "sections": [
+        {
+          "no": "28.1",
+          "title": "成比例的线段",
+          "kp_ids": [
+            "math-sh2024-g9a-c2-kp01"
+          ]
+        },
+        {
+          "no": "28.2",
+          "title": "相似三角形",
+          "kp_ids": [
+            "math-sh2024-g9a-c2-kp02",
+            "math-sh2024-g9a-c2-kp03"
+          ]
+        },
+        {
+          "no": "28.3",
+          "title": "相似多边形",
+          "kp_ids": [
+            "math-sh2024-g9a-c2-kp04"
+          ]
+        },
+        {
+          "no": "28.4",
+          "title": "位似多边形",
+          "kp_ids": [
+            "math-sh2024-g9a-c2-kp05"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c3",
+      "title": "29 三角初步",
+      "sections": [
+        {
+          "no": "29.1",
+          "title": "锐角的正弦、余弦与正切",
+          "kp_ids": [
+            "math-sh2024-g9a-c3-kp01",
+            "math-sh2024-g9a-c3-kp02"
+          ]
+        },
+        {
+          "no": "29.2",
+          "title": "解直角三角形",
+          "kp_ids": [
+            "math-sh2024-g9a-c3-kp03",
+            "math-sh2024-g9a-c3-kp04"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c4",
+      "title": "30 投影与视图",
+      "sections": [
+        {
+          "no": "30.1",
+          "title": "投影",
+          "kp_ids": [
+            "math-sh2024-g9a-c4-kp01"
+          ]
+        },
+        {
+          "no": "30.2",
+          "title": "三视图",
+          "kp_ids": [
+            "math-sh2024-g9a-c4-kp02"
+          ]
+        },
+        {
+          "no": "30.3",
+          "title": "立体模型的制作",
+          "kp_ids": [
+            "math-sh2024-g9a-c4-kp03"
+          ]
+        }
+      ]
+    }
+  ],
+  "version_diff": [],
+  "pending_verification": [
+    "节名为多来源交叉核实结果，精确用字以纸质教材为准",
+    "各节课时数未列，如需排课粒度待补搜教师用书",
+    "九年级下册旧教材目录为第27/28章，本目录只采用新教材第31-33章"
+  ]
+}

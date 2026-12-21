@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c5-0007",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "重力计算公式为____，其中g约等于____ N/kg。",
+    "answer": "G=mg；9.8",
+    "scaffold_hints": [
+      "L1 重力与质量关系。",
+      "L2 G与m成正比。",
+      "L3 G=mg，g≈9.8 N/kg，表示质量1 kg的物体受到的重力约9.8 N。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0008",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp02"
+    ],
+    "type": "计算",
+    "difficulty": 2,
+    "stem": "质量60 kg的同学受到的重力是多少？",
+    "answer": "588 N",
+    "scaffold_hints": [
+      "L1 套用G=mg。",
+      "L2 G=60×9.8。",
+      "L3 G=mg=60 kg×9.8 N/kg=588 N。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0009",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "关于重力方向，正确的是（　）\nA. 垂直向下　B. 竖直向下　C. 沿斜面向下　D. 指向物体重心",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 重力方向固定。",
+      "L2 竖直向下即垂直水平面。",
+      "L3 重力方向总是竖直向下；垂直斜面向下是压力方向，两者不同，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0010",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "弹簧测力计使用前应做哪些检查？",
+    "answer": "看量程分度值、调零、轻轻拉动",
+    "scaffold_hints": [
+      "L1 规范操作。",
+      "L2 保证准确不损坏。",
+      "L3 ①看清量程和分度值，所测力不超量程；②检查指针是否指零，必要时调零；③轻轻来回拉动挂钩，避免弹簧卡壳。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0011",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "把质量为2 kg的物体从地球带到月球，其质量和重力如何变化？（月球g约为地球的1/6）",
+    "answer": "质量不变；重力变小",
+    "scaffold_hints": [
+      "L1 质量属性 vs 重力。",
+      "L2 G=mg，g变小。",
+      "L3 质量是物体属性不变，仍为2 kg；月球g约为地球1/6，重力G也约为地球上重力的1/6，即变小。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0012",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "用弹簧测力计测一石块重力，指针指在2.6 N处，求其质量（g取10 N/kg）。",
+    "answer": "0.26 kg",
+    "scaffold_hints": [
+      "L1 由G求m。",
+      "L2 m=G/g。",
+      "L3 石块重力G=2.6 N，m=G/g=2.6÷10=0.26 kg。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

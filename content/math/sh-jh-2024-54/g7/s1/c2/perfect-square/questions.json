@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c2-0029",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "(x+1)²=____。",
+    "answer": "x²+2x+1",
+    "scaffold_hints": [
+      "L1 用完全平方公式。",
+      "L2 x²+2·x·1+1²。",
+      "L3 (x+1)²=x²+2x+1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0030",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "(x−1)²=____。",
+    "answer": "x²−2x+1",
+    "scaffold_hints": [
+      "L1 差的平方。",
+      "L2 x²−2x+1。",
+      "L3 (x−1)²=x²−2x+1。末项 1 为正。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0031",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp05"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "(a+2)² 展开正确的是（　）\nA. a²+4　B. a²+4a+4　C. a²+2a+4　D. a²+4a+2",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 中间项是 2·a·2=4a。",
+      "L2 a²+4a+4。",
+      "L3 (a+2)²=a²+2·a·2+2²=a²+4a+4。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0032",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "计算：(2x−3)²。",
+    "answer": "4x²−12x+9",
+    "scaffold_hints": [
+      "L1 a=2x，b=3。",
+      "L2 (2x)²−2·2x·3+9=4x²−12x+9。",
+      "L3 (2x−3)²=(2x)²−2·(2x)·3+3²=4x²−12x+9。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0033",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "计算：(x+2y)²−(x−2y)²。",
+    "answer": "8xy",
+    "scaffold_hints": [
+      "L1 分别展开再相减。",
+      "L2 (x²+4xy+4y²)−(x²−4xy+4y²)=8xy。",
+      "L3 (x+2y)²=x²+4xy+4y²，(x−2y)²=x²−4xy+4y²。相减=8xy。也可看作平方差：(A+B)(A−B) 形式。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0034",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若 x²+6x+k 是完全平方式，则 k=____。",
+    "answer": "9",
+    "scaffold_hints": [
+      "L1 中间项 6x=2·x·? 。",
+      "L2 6=2×3，k=3²=9。",
+      "L3 完全平方式 x²+2ax+a²。由 6x=2·x·3 得 a=3，k=a²=9。所以 x²+6x+9=(x+3)²。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0035",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp05"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "用简便方法计算 102²。",
+    "answer": "10404",
+    "scaffold_hints": [
+      "L1 改写成 (100+2)²。",
+      "L2 100²+2·100·2+2²=10000+400+4=10404。",
+      "L3 102²=(100+2)²=100²+2×100×2+2²=10000+400+4=10404。用完全平方公式避免竖式。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

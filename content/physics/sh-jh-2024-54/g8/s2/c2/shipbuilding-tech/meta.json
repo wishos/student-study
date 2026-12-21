@@ -1,0 +1,21 @@
+{
+  "id": "physics-sh2024-g8b-c2-kp04",
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "7 浮力",
+  "title": "我国造船技术的发展",
+  "prerequisites": [
+    "physics-sh2024-g8b-c2-kp03"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "综合",
+  "tags": [
+    "跨学科实践",
+    "造船",
+    "浮力应用",
+    "技术发展"
+  ],
+  "source": "沪科版（五四制·2024）八下 第7章 跨学科实践 我国造船技术的发展"
+}

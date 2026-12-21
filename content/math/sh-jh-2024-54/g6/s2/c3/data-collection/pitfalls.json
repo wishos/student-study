@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c3-003",
+    "kp_id": "math-sh2024-g6b-c3-kp02",
+    "wrong_pattern": "'正'字计数时数错笔画",
+    "root_cause": "一个'正'字是 5 笔，半个数错",
+    "fix_strategy": "强调完整'正'字=5，余数另数。训练快速换算：3 个正字加 2 笔=17。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c3-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c3-004",
+    "kp_id": "math-sh2024-g6b-c3-kp02",
+    "wrong_pattern": "调查只问几个人就下结论，样本不具代表性",
+    "root_cause": "抽样不随机、样本量太小",
+    "fix_strategy": "举例：只问男生喜不喜欢跳舞，结论必然有偏。要随机抽样且样本量足够。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c3-0009"
+    ]
+  }
+]

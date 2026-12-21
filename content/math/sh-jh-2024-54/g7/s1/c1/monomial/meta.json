@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g7a-c1-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 1,
+  "chapter": "10 整式的加减",
+  "title": "单项式",
+  "prerequisites": [
+    "math-sh2024-g6a-c2-kp01",
+    "math-sh2024-g6a-c1-kp04"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "整式",
+    "单项式",
+    "系数次数"
+  ],
+  "source": "沪教版（五四制·2024）七上 10.1 整式"
+}

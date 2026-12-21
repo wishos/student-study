@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g8a-c1-kp03",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 1,
+  "chapter": "19 实数",
+  "title": "实数的概念与运算",
+  "prerequisites": [
+    "math-sh2024-g8a-c1-kp01",
+    "math-sh2024-g8a-c1-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "实数",
+    "无理数",
+    "数轴"
+  ],
+  "source": "沪教版（五四制·2024）八上 19.2 实数"
+}

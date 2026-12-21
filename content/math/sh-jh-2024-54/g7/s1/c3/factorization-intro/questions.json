@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c3-0001",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "把多项式化成几个整式____的形式，叫因式分解。",
+    "answer": "乘积",
+    "scaffold_hints": [
+      "L1 回忆定义。",
+      "L2 乘积。",
+      "L3 因式分解是把一个多项式化成几个整式乘积的形式。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0002",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "因式分解是整式乘法的____运算。",
+    "answer": "逆",
+    "scaffold_hints": [
+      "L1 乘法是展开，分解是？",
+      "L2 逆运算。",
+      "L3 整式乘法把乘积展开成多项式，因式分解反过来把多项式化为乘积，二者互为逆运算。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0003",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列变形是因式分解的是（　）\nA. x²−1=(x+1)(x−1)　B. (x+1)(x−1)=x²−1　C. x²+2x=x(x+2)+0　D. x²−1+2=x²+1",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 找'多项式→乘积'。",
+      "L2 A 是多项式化为乘积。",
+      "L3 A 正确（多项式→乘积）；B 是整式乘法（相反方向）；C 结果不是纯乘积；D 是恒等变形。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0004",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "把 6x²+3x 因式分解（提取公因式）。",
+    "answer": "3x(2x+1)",
+    "scaffold_hints": [
+      "L1 公因式是什么？",
+      "L2 6x² 与 3x 的公因式是 3x。",
+      "L3 6x²+3x=3x·2x+3x·1=3x(2x+1)。提取公因式 3x 后，括号内是各项除以 3x 的商。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0005",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "把 x²−4 因式分解。",
+    "answer": "(x+2)(x−2)",
+    "scaffold_hints": [
+      "L1 符合平方差公式。",
+      "L2 x²−2²=(x+2)(x−2)。",
+      "L3 x²−4=x²−2²=(x+2)(x−2)。逆用平方差公式 a²−b²=(a+b)(a−b)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0006",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "因式分解 x²−9=____。",
+    "answer": "(x+3)(x−3)",
+    "scaffold_hints": [
+      "L1 9 是谁的平方？",
+      "L2 3²。",
+      "L3 x²−9=x²−3²=(x+3)(x−3)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0007",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "把 x⁴−16 分解因式（提示：先用平方差，再看能否继续）。",
+    "answer": "(x²+4)(x+2)(x−2)",
+    "scaffold_hints": [
+      "L1 先看成 (x²)²−4²。",
+      "L2 x⁴−16=(x²+4)(x²−4)=(x²+4)(x+2)(x−2)。",
+      "L3 x⁴−16=(x²)²−4²=(x²+4)(x²−4)。其中 x²−4 还能分解为 (x+2)(x−2)，而 x²+4 在实数范围内不能再分。所以 x⁴−16=(x²+4)(x+2)(x−2)。因式分解要分解彻底。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

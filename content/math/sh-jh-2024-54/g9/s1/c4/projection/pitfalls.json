@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c4-001",
+    "kp_id": "math-sh2024-g9a-c4-kp01",
+    "wrong_pattern": "把太阳光当中心投影",
+    "root_cause": "太阳光近似平行",
+    "fix_strategy": "太阳光线可看作平行投影。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c4-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c4-002",
+    "kp_id": "math-sh2024-g9a-c4-kp01",
+    "wrong_pattern": "认为中心投影保持比例",
+    "root_cause": "中心投影会放大缩小",
+    "fix_strategy": "中心投影下同一物体离光源不同，影子大小不同。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c4-0002"
+    ]
+  }
+]

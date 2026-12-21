@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8a-c4-0008",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "角平分线上的点到角____的距离相等。",
+    "answer": "两边",
+    "scaffold_hints": [
+      "L1 角平分线性质。",
+      "L2 到角两边距离相等。",
+      "L3 角平分线上的点到角两边的距离相等。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0009",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "到角两边距离相等的点在____上。",
+    "answer": "角平分线",
+    "scaffold_hints": [
+      "L1 角平分线判定。",
+      "L2 角平分线上。",
+      "L3 到角两边距离相等的点在这个角的平分线上，这是性质的逆定理。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0010",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "点 P 在 ∠AOB 的平分线上，P 到 OA 的距离是 3，则 P 到 OB 的距离是（　）\nA. 1.5　B. 3　C. 6　D. 不确定",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 角平分线性质。",
+      "L2 3。",
+      "L3 角平分线上的点到两边距离相等，所以到 OB 的距离也是 3。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0011",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "点 P 到 ∠AOB 两边 OA、OB 的距离都是 4 cm，说明 P 的位置。",
+    "answer": "P 在 ∠AOB 的平分线上",
+    "scaffold_hints": [
+      "L1 用判定。",
+      "L2 距离相等→在角平分线上。",
+      "L3 由角平分线的判定，到角两边距离相等的点在角平分线上，所以 P 在 ∠AOB 的平分线上。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0012",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "角平分线上的点到角两边的距离，指的是到两边的____的长度。",
+    "answer": "垂线段",
+    "scaffold_hints": [
+      "L1 距离的定义。",
+      "L2 垂线段。",
+      "L3 这里距离指从点向角两边所作垂线段的长度，必须垂直。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0013",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "三角形三个内角的平分线相交于一点，这点到三边的距离有什么关系？",
+    "answer": "相等",
+    "scaffold_hints": [
+      "L1 内心性质。",
+      "L2 到三边距离相等。",
+      "L3 三角形三条角平分线交于一点（内心）。由角平分线性质，该点到三边距离相等。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0014",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "要在两条相交道路形成的角内建一个加油站，使它到两条道路距离相等，应建在哪里？",
+    "answer": "建在角的平分线上",
+    "scaffold_hints": [
+      "L1 角平分线判定的应用。",
+      "L2 到两边距离相等的点在角平分线上。",
+      "L3 到两条道路（角的两边）距离相等的点在角平分线上，所以加油站应建在这个角的平分线上（实际选址还要考虑其他因素）。这是角平分线性质的实际应用。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

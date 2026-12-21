@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7b-c2-0001",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "对顶角____。",
+    "answer": "相等",
+    "scaffold_hints": [
+      "L1 对顶角的性质。",
+      "L2 相等。",
+      "L3 对顶角相等。这是相交线的基本性质。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0002",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "邻补角的和等于____度。",
+    "answer": "180",
+    "scaffold_hints": [
+      "L1 邻补角互补。",
+      "L2 180°。",
+      "L3 邻补角互补，和为 180°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0003",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "两直线相交，若一个角是 60°，则它的对顶角是（　）\nA. 30°　B. 60°　C. 120°　D. 150°",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 对顶角相等。",
+      "L2 60°。",
+      "L3 对顶角相等，所以是 60°。选 B。（它的邻补角才是 120°。）"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0004",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "两直线相交，∠1=50°，求它的邻补角 ∠2 和对顶角 ∠3。",
+    "answer": "∠2=130°，∠3=50°",
+    "scaffold_hints": [
+      "L1 邻补互补，对顶相等。",
+      "L2 ∠2=180−50=130；∠3=50。",
+      "L3 ∠1 的邻补角 ∠2=180°−50°=130°；对顶角 ∠3=∠1=50°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0005",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若 ∠1 与 ∠2 是对顶角，∠1=3x，∠2=x+40°，则 x=____。",
+    "answer": "20",
+    "scaffold_hints": [
+      "L1 对顶角相等列方程。",
+      "L2 3x=x+40，2x=40，x=20。",
+      "L3 对顶角相等：3x=x+40，解得 2x=40，x=20。此时两角都是 60°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0006",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "两直线相交形成的四个角中，若一个是 90°，其余三个角各是多少度？",
+    "answer": "都是 90°",
+    "scaffold_hints": [
+      "L1 利用邻补和对顶关系。",
+      "L2 邻补角=180−90=90，对顶角=90。",
+      "L3 一个角是 90°，它的邻补角=180°−90°=90°，对顶角=90°。所以四个角都是 90°，两直线垂直。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0007",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "两直线相交，其中一个角比它的邻补角小 40°。求这两个角。",
+    "answer": "70° 和 110°",
+    "scaffold_hints": [
+      "L1 设小角为 x，邻补角为 180−x。",
+      "L2 x=(180−x)−40 → 2x=140 → x=70，邻补 110。",
+      "L3 设小角为 x，则邻补角为 180°−x。由题意 x=(180−x)−40，得 2x=140，x=70°，邻补角=110°。答：70° 和 110°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

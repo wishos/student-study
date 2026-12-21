@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8a-c3-009",
+    "kp_id": "math-sh2024-g8a-c3-kp05",
+    "wrong_pattern": "两根和写成 b/a 漏负号",
+    "root_cause": "是 −b/a",
+    "fix_strategy": "x₁+x₂=−b/a，注意负号。x²−5x+6=0 中 x₁+x₂=5=−(−5)/1。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c3-0029"
+    ]
+  },
+  {
+    "id": "pf-math-g8a-c3-010",
+    "kp_id": "math-sh2024-g8a-c3-kp05",
+    "wrong_pattern": "用韦达定理前不检查 Δ≥0",
+    "root_cause": "要保证有根",
+    "fix_strategy": "若 Δ<0 无实根，韦达定理在实数范围无从谈起（复数范围仍成立）。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c3-0030"
+    ]
+  }
+]

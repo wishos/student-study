@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8b-c4-0015",
+    "kp_ids": [
+      "math-sh2024-g8b-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "当两个变量的____为定值时，它们成反比例关系。",
+    "answer": "乘积",
+    "scaffold_hints": [
+      "L1 反比例的识别。",
+      "L2 乘积。",
+      "L3 两个变量乘积为定值（xy=k）时成反比例。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c4-0016",
+    "kp_ids": [
+      "math-sh2024-g8b-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "路程一定时，速度与时间成____比例。",
+    "answer": "反",
+    "scaffold_hints": [
+      "L1 速度×时间=路程。",
+      "L2 反比例。",
+      "L3 速度×时间=路程（定值），乘积定值，所以速度与时间成反比例。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c4-0017",
+    "kp_ids": [
+      "math-sh2024-g8b-c4-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列成反比例的是（　）\nA. 正方形周长与边长　B. 圆面积与半径平方　C. 路程一定时速度与时间　D. 单价一定时总价与数量",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找乘积定值的。",
+      "L2 速度与时间乘积=路程定值。",
+      "L3 A、D 是正比例；B 是正比例（面积与半径平方）；C 速度×时间=路程定值，成反比例。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c4-0018",
+    "kp_ids": [
+      "math-sh2024-g8b-c4-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "路程 120 km，汽车速度 v 与时间 t 的函数关系是？",
+    "answer": "v=120/t",
+    "scaffold_hints": [
+      "L1 v×t=120。",
+      "L2 v=120/t。",
+      "L3 v×t=120，所以 v=120/t（反比例函数）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c4-0019",
+    "kp_ids": [
+      "math-sh2024-g8b-c4-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "反比例函数 y=k/x 经过 (3,4)，求当 x=6 时 y 的值。",
+    "answer": "2",
+    "scaffold_hints": [
+      "L1 先求 k。",
+      "L2 k=12，y=12/6=2。",
+      "L3 k=xy=3×4=12，y=12/x。x=6 时 y=12÷6=2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c4-0020",
+    "kp_ids": [
+      "math-sh2024-g8b-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "矩形面积 36，长 x 与宽 y 的关系是 y=____。",
+    "answer": "36/x",
+    "scaffold_hints": [
+      "L1 xy=36。",
+      "L2 36/x。",
+      "L3 xy=36，所以 y=36/x，是反比例函数。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c4-0021",
+    "kp_ids": [
+      "math-sh2024-g8b-c4-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "某水池注水速度 v（m³/h）与注满时间 t（h）成反比例。若 v=20 时需 6 小时，求：要用 5 小时注满，注水速度应是多少？",
+    "answer": "24 m³/h",
+    "scaffold_hints": [
+      "L1 先求总量 k。",
+      "L2 k=v×t=20×6=120；t=5 时 v=120/5=24。",
+      "L3 水池总量 k=v×t=20×6=120 m³。函数关系 v=120/t。要用 5 小时注满，v=120÷5=24 m³/h。答：24 m³/h。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c4-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

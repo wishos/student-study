@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c1-007",
+    "kp_id": "math-sh2024-g6b-c1-kp04",
+    "wrong_pattern": "求'比原价贵百分之几'时用现价作除数",
+    "root_cause": "'单位 1'判断错误，除错了基准量",
+    "fix_strategy": "'比谁'谁就是单位 1 作除数。'现价比原价贵百分之几'用 (现−原)÷原价。画线段图标出基准。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c1-0022"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c1-008",
+    "kp_id": "math-sh2024-g6b-c1-kp04",
+    "wrong_pattern": "先涨 10% 再降 10% 认为回到原价",
+    "root_cause": "忽视两次变化的单位 1 不同",
+    "fix_strategy": "设具体数 100 验证：100→110→99。强调每次变化的基准是当前价格，不是原价。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c1-0023"
+    ]
+  }
+]

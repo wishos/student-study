@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g8b-c3-kp03",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "25 一次函数",
+  "title": "一次函数的图像与性质",
+  "prerequisites": [
+    "math-sh2024-g8b-c3-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "一次函数",
+    "图像",
+    "性质"
+  ],
+  "source": "沪教版（五四制·2024）八下 25.3 一次函数"
+}

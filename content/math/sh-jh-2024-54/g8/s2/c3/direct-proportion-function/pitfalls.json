@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8b-c3-003",
+    "kp_id": "math-sh2024-g8b-c3-kp02",
+    "wrong_pattern": "认为 y=kx 中 k 可以为 0",
+    "root_cause": "k≠0",
+    "fix_strategy": "k=0 时 y=0 是 x 轴，不是正比例函数。k 必须非 0。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c3-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g8b-c3-004",
+    "kp_id": "math-sh2024-g8b-c3-kp02",
+    "wrong_pattern": "k<0 时增减性判断错",
+    "root_cause": "k<0 递减",
+    "fix_strategy": "k<0 时 y 随 x 增大而减小，直线下降，经过二、四象限。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c3-0009"
+    ]
+  }
+]

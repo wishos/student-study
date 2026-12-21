@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7b-c4-0022",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "线段垂直平分线上的点到线段____的距离相等。",
+    "answer": "两个端点",
+    "scaffold_hints": [
+      "L1 中垂线性质。",
+      "L2 到两端点距离相等。",
+      "L3 线段垂直平分线上的点到线段两个端点的距离相等。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0023",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "到线段两个端点距离相等的点，在这条线段的____上。",
+    "answer": "垂直平分线",
+    "scaffold_hints": [
+      "L1 中垂线判定。",
+      "L2 垂直平分线上。",
+      "L3 到线段两端距离相等的点在这条线段的垂直平分线上，这是性质的逆命题。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0024",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "点 P 在线段 AB 的垂直平分线上，PA=3，则 PB=（　）\nA. 1.5　B. 3　C. 6　D. 无法确定",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 中垂线性质。",
+      "L2 PB=PA=3。",
+      "L3 中垂线上的点到两端距离相等，PB=PA=3。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0025",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "线段 AB 长 8 cm，M 是中点，直线 l 过 M 且 l⊥AB。判断 l 是不是 AB 的垂直平分线。",
+    "answer": "是",
+    "scaffold_hints": [
+      "L1 垂直且平分。",
+      "L2 l 过中点 M 且垂直 AB，满足定义。",
+      "L3 垂直平分线要求垂直且经过中点。l 过中点 M 且 l⊥AB，两个条件都满足，所以 l 是 AB 的垂直平分线。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0026",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "点 P 满足 PA=PB，A、B 是线段两端。点 P 在什么位置？",
+    "answer": "在线段 AB 的垂直平分线上",
+    "scaffold_hints": [
+      "L1 用判定。",
+      "L2 到两端等距，在中垂线上。",
+      "L3 由垂直平分线的判定：到线段两端距离相等的点在这条线段的垂直平分线上。所以 P 在 AB 的垂直平分线上。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0027",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "三角形三边的垂直平分线相交于一点，这点到三角形____的距离相等。",
+    "answer": "三个顶点",
+    "scaffold_hints": [
+      "L1 外心性质。",
+      "L2 到三个顶点距离相等。",
+      "L3 三角形三边垂直平分线交于一点（外心），由中垂线性质，这点到三个顶点的距离相等。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0028",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "在 ΔABC 中，AB=AC，AD⊥BC 于 D。说明 AD 是 BC 的垂直平分线。",
+    "answer": "AD⊥BC 且 D 是 BC 中点",
+    "scaffold_hints": [
+      "L1 三线合一 + 中垂线定义。",
+      "L2 等腰三角形三线合一，AD 是高也是中线，故 D 为中点；又 AD⊥BC，满足中垂线定义。",
+      "L3 等腰三角形 AB=AC 中，底边上的高 AD 也是中线（三线合一），所以 D 是 BC 中点，即 AD 平分 BC；又 AD⊥BC。AD 既垂直又平分 BC，所以 AD 是 BC 的垂直平分线。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

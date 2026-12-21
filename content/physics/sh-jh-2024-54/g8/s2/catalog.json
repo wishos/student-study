@@ -1,0 +1,187 @@
+{
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "research_date": "2026-12-19",
+  "source_doc": "docs/research/textbook-catalog-2024-physics-g8.md",
+  "cohorts": {
+    "2028届起": "全新教材（本目录适用；物理自八年级起独立分科）"
+  },
+  "chapters": [
+    {
+      "code": "c1",
+      "title": "6 密度与压强",
+      "sections": [
+        {
+          "no": "6.1",
+          "title": "物质的密度",
+          "kp_ids": [
+            "physics-sh2024-g8b-c1-kp01"
+          ]
+        },
+        {
+          "no": "6.2",
+          "title": "固体、液体密度的测量",
+          "kp_ids": [
+            "physics-sh2024-g8b-c1-kp02"
+          ]
+        },
+        {
+          "no": "6.3",
+          "title": "压力与压强",
+          "kp_ids": [
+            "physics-sh2024-g8b-c1-kp03"
+          ]
+        },
+        {
+          "no": "6.4",
+          "title": "液体压强",
+          "kp_ids": [
+            "physics-sh2024-g8b-c1-kp04"
+          ]
+        },
+        {
+          "no": "6.5",
+          "title": "大气压强",
+          "kp_ids": [
+            "physics-sh2024-g8b-c1-kp05"
+          ]
+        },
+        {
+          "no": "6.6",
+          "title": "流体压强与流速的关系",
+          "kp_ids": [
+            "physics-sh2024-g8b-c1-kp06"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c2",
+      "title": "7 浮力",
+      "sections": [
+        {
+          "no": "7.1",
+          "title": "浮力",
+          "kp_ids": [
+            "physics-sh2024-g8b-c2-kp01"
+          ]
+        },
+        {
+          "no": "7.2",
+          "title": "阿基米德原理",
+          "kp_ids": [
+            "physics-sh2024-g8b-c2-kp02"
+          ]
+        },
+        {
+          "no": "7.3",
+          "title": "浮沉的条件及应用",
+          "kp_ids": [
+            "physics-sh2024-g8b-c2-kp03"
+          ]
+        },
+        {
+          "no": "实践",
+          "title": "我国造船技术的发展",
+          "kp_ids": [
+            "physics-sh2024-g8b-c2-kp04"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c3",
+      "title": "8 简单机械 功和能",
+      "sections": [
+        {
+          "no": "8.1",
+          "title": "杠杆",
+          "kp_ids": [
+            "physics-sh2024-g8b-c3-kp01"
+          ]
+        },
+        {
+          "no": "8.2",
+          "title": "滑轮",
+          "kp_ids": [
+            "physics-sh2024-g8b-c3-kp02"
+          ]
+        },
+        {
+          "no": "8.3",
+          "title": "功与功率",
+          "kp_ids": [
+            "physics-sh2024-g8b-c3-kp03"
+          ]
+        },
+        {
+          "no": "8.4",
+          "title": "机械能及其转化",
+          "kp_ids": [
+            "physics-sh2024-g8b-c3-kp04"
+          ]
+        },
+        {
+          "no": "8.5",
+          "title": "机械效率",
+          "kp_ids": [
+            "physics-sh2024-g8b-c3-kp05"
+          ]
+        },
+        {
+          "no": "实践",
+          "title": "斜拉桥的原理与模型制作",
+          "kp_ids": [
+            "physics-sh2024-g8b-c3-kp06"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "c4",
+      "title": "9 物态变化",
+      "sections": [
+        {
+          "no": "9.1",
+          "title": "温度",
+          "kp_ids": [
+            "physics-sh2024-g8b-c4-kp01"
+          ]
+        },
+        {
+          "no": "9.2",
+          "title": "汽化和液化",
+          "kp_ids": [
+            "physics-sh2024-g8b-c4-kp02"
+          ]
+        },
+        {
+          "no": "9.3",
+          "title": "熔化和凝固",
+          "kp_ids": [
+            "physics-sh2024-g8b-c4-kp03"
+          ]
+        },
+        {
+          "no": "9.4",
+          "title": "升华和凝华",
+          "kp_ids": [
+            "physics-sh2024-g8b-c4-kp04"
+          ]
+        }
+      ]
+    }
+  ],
+  "version_diff": [
+    {
+      "old": "旧教材第一章走进物理世界 / 第二章声音与环境 / 第三章光和眼睛 / 第四章物质的形态及其变化 / 第五章质量与密度",
+      "new": "新教材第1章测量 / 第2章机械运动 / 第3章声现象 / 第4章光现象 / 第5章运动和力（八上）；第6-9章（八下）"
+    }
+  ],
+  "pending_verification": [
+    "节名精确用字以纸质教材为准",
+    "物理自八年级起独立分科，六年级为科学课，本学科不建 g6"
+  ]
+}

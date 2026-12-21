@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g6a-c4-kp02",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 1,
+  "chapter": "4 线段与角",
+  "title": "角",
+  "prerequisites": [
+    "math-sh2024-g6a-c4-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "角",
+    "顶点",
+    "角平分线",
+    "角的度量"
+  ],
+  "source": "沪教版（五四制·2024）六上 4.2 角"
+}

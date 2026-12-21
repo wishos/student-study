@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8b-c3-0022",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "求一次函数解析式常用的方法是____法。",
+    "answer": "待定系数",
+    "scaffold_hints": [
+      "L1 求解析式方法。",
+      "L2 待定系数法。",
+      "L3 设 y=kx+b，代入已知两组对应值求 k、b，叫待定系数法。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0023",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "一次函数 y=kx+b 有两个待定系数，它们是____和____。",
+    "answer": "k；b",
+    "scaffold_hints": [
+      "L1 待定系数。",
+      "L2 k 和 b。",
+      "L3 一次函数 y=kx+b 的待定系数是 k 和 b。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0024",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "一次函数过点 (0,1) 和 (1,3)，则 k 是（　）\nA. 1　B. 2　C. 3　D. 4",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 待定系数。",
+      "L2 b=1，3=k+1，k=2。",
+      "L3 由 (0,1) 得 b=1；由 (1,3) 得 3=k+1，k=2。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0025",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "一次函数过点 (1,2)、(3,6)，求解析式。",
+    "answer": "y=2x",
+    "scaffold_hints": [
+      "L1 列方程组。",
+      "L2 k+b=2，3k+b=6，解得 k=2,b=0。",
+      "L3 代入得 k+b=2、3k+b=6。相减 2k=4，k=2；b=0。解析式 y=2x。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0026",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "某弹簧长度 y(cm) 与挂重 x(kg) 满足一次函数。挂 2 kg 时长 12 cm，挂 5 kg 时长 15 cm，求函数关系。",
+    "answer": "y=x+10",
+    "scaffold_hints": [
+      "L1 待定系数法。",
+      "L2 2k+b=12，5k+b=15，k=1,b=10。",
+      "L3 设 y=kx+b。2k+b=12，5k+b=15。相减 3k=3，k=1；b=10。所以 y=x+10。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0027",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "一次函数 y=kx+b 过 (0,−3)、(2,1)，则 k=____，b=____。",
+    "answer": "2；−3",
+    "scaffold_hints": [
+      "L1 待定系数。",
+      "L2 b=−3；1=2k−3，k=2。",
+      "L3 由 (0,−3) 得 b=−3；由 (2,1) 得 1=2k−3，k=2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0028",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "甲、乙两车从 A 地出发。甲车函数 s₁=60t，乙车 s₂=40t+60（s 单位 km，t 单位 h）。何时两车相遇？",
+    "answer": "t=3 小时",
+    "scaffold_hints": [
+      "L1 令两函数相等。",
+      "L2 60t=40t+60，20t=60，t=3。",
+      "L3 相遇时路程相等：60t=40t+60，20t=60，t=3 小时。此时 s=180 km。这体现用一次函数交点解决实际问题的思想。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

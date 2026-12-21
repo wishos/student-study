@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g6b-c4-0008",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "圆柱底面半径 2 cm、高 5 cm，体积是____cm³（π 取 3.14）。",
+    "answer": "62.8",
+    "scaffold_hints": [
+      "L1 V=πr²h。",
+      "L2 3.14×4×5=62.8。",
+      "L3 V=πr²h=3.14×2²×5=3.14×4×5=62.8 cm³。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0009",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "圆柱体积公式 V=____。",
+    "answer": "πr²h",
+    "scaffold_hints": [
+      "L1 底面积乘高。",
+      "L2 底面积 πr²，乘高 h。",
+      "L3 V=底面积×高=πr²×h=πr²h。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0010",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "底面半径 1 cm、高 10 cm 的圆柱体积是（　）cm³（π 取 3.14）。\nA. 31.4　B. 62.8　C. 3.14　D. 10",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 V=πr²h，r²=1。",
+      "L2 3.14×1×10=31.4。",
+      "L3 V=πr²h=3.14×1²×10=31.4 cm³。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0011",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "一个圆柱形水池，底面直径 4 m、深 2 m，它的容积是多少立方米（π 取 3.14）？",
+    "answer": "25.12 m³",
+    "scaffold_hints": [
+      "L1 先由直径求半径，再用 V=πr²h。",
+      "L2 r=2；V=3.14×4×2=25.12。",
+      "L3 半径 r=4÷2=2 m。容积 V=πr²h=3.14×2²×2=3.14×4×2=25.12 m³。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0012",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "一个圆柱体积是 282.6 cm³，底面半径 3 cm，求它的高（π 取 3.14）。",
+    "answer": "10 cm",
+    "scaffold_hints": [
+      "L1 由 V=πr²h 逆求 h。",
+      "L2 h=V÷(πr²)=282.6÷28.26=10。",
+      "L3 底面积=πr²=3.14×9=28.26 cm²。高 h=V÷底面积=282.6÷28.26=10 cm。验算：28.26×10=282.6。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0013",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "底面半径扩大到原来的 2 倍、高不变，圆柱体积扩大到原来的____倍。",
+    "answer": "4",
+    "scaffold_hints": [
+      "L1 看 V=πr²h 中 r 是平方。",
+      "L2 r 乘 2，r² 乘 4，V 乘 4。",
+      "L3 V=πr²h 中 r 是平方，半径扩大 2 倍，r² 扩大 4 倍，高不变则体积扩大 4 倍。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0014",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "一个圆柱形玻璃杯内底面半径 4 cm，装有深 10 cm 的水。将一个体积为 100.48 cm³ 的小球完全浸没水中（水未溢出），水面上升多少厘米（π 取 3.14）？",
+    "answer": "2 cm",
+    "scaffold_hints": [
+      "L1 上升部分水的体积=小球体积。",
+      "L2 底面积=3.14×16=50.24；上升高=100.48÷50.24=2。",
+      "L3 小球浸没后，水面上升部分的圆柱体积等于小球体积。杯底面积=πr²=3.14×16=50.24 cm²。上升高度=排开体积÷底面积=100.48÷50.24=2 cm。答：水面上升 2 cm。这是体积守恒的应用。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

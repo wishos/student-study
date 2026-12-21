@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c2-005",
+    "kp_id": "math-sh2024-g6b-c2-kp03",
+    "wrong_pattern": "把 S=πr² 算成 π·2r 或 (πr)²",
+    "root_cause": "混淆 r² 与 2r，或对公式结构理解错误",
+    "fix_strategy": "强调 r²= r×r（半径自乘），2r= r+r（直径）。用 r=3 代入：πr²=9π，π·2r=6π，明显不同。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c2-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c2-006",
+    "kp_id": "math-sh2024-g6b-c2-kp03",
+    "wrong_pattern": "已知直径直接代入 S=πr² 用 d 当 r",
+    "root_cause": "没先由直径求半径",
+    "fix_strategy": "拿到直径先写 r=d÷2，再代入面积公式。养成'先标 r'的习惯。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c2-0016"
+    ]
+  }
+]

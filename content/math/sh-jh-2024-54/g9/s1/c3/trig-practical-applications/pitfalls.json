@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c3-007",
+    "kp_id": "math-sh2024-g9a-c3-kp04",
+    "wrong_pattern": "把坡角当仰角",
+    "root_cause": "基准线不同",
+    "fix_strategy": "坡角相对斜面，仰角相对水平线，先画水平线。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c3-0019"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c3-008",
+    "kp_id": "math-sh2024-g9a-c3-kp04",
+    "wrong_pattern": "忘记加仪器高度",
+    "root_cause": "测量高=计算高差+目高",
+    "fix_strategy": "若仪器离地 h，目标总高=高差+h。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c3-0020"
+    ]
+  }
+]

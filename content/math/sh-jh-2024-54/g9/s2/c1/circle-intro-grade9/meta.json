@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g9b-c1-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 2,
+  "chapter": "31 圆",
+  "title": "圆的认识与确定",
+  "prerequisites": [
+    "math-sh2024-g6b-c2-kp01",
+    "math-sh2024-g8b-c2-kp02"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "圆",
+    "圆心",
+    "半径"
+  ],
+  "source": "沪教版（五四制·2024）九下 31.1 圆的基本性质"
+}

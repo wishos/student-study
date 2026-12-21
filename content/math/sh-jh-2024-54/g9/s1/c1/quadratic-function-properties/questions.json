@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9a-c1-0013",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "抛物线 y=x²−4x+1 的对称轴是（　）\nA. x=2　B. x=−2　C. x=4　D. x=1",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 代入对称轴公式。",
+      "L2 x=−(−4)/(2·1)=2。",
+      "L3 a=1，b=−4，x=−b/(2a)=4/2=2。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0014",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "抛物线 y=2(x−3)²+5 的顶点坐标是____。",
+    "answer": "(3,5)",
+    "scaffold_hints": [
+      "L1 看顶点式。",
+      "L2 h=3，k=5。",
+      "L3 顶点式 y=a(x−h)²+k 的顶点是 (h,k)，所以顶点为 (3,5)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0015",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "抛物线 y=−x²+2x 有最____值，值为____。",
+    "answer": "大；1",
+    "scaffold_hints": [
+      "L1 a<0 看最大值。",
+      "L2 顶点 x=1，y=1。",
+      "L3 a=−1<0，开口向下，有最大值；x=−2/(−2)=1，y=−1+2=1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0016",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "求抛物线 y=x²−6x+5 的顶点坐标。",
+    "answer": "(3,−4)",
+    "scaffold_hints": [
+      "L1 先求对称轴再代入。",
+      "L2 x=3，y=9−18+5=−4。",
+      "L3 x=−(−6)/2=3，代入得 y=9−18+5=−4，顶点为 (3,−4)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0017",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "用配方法把 y=x²−4x+7 化为顶点式，并写出最小值。",
+    "answer": "y=(x−2)²+3，最小值 3",
+    "scaffold_hints": [
+      "L1 配成完全平方。",
+      "L2 x²−4x+7=(x−2)²+3。",
+      "L3 y=x²−4x+7=(x²−4x+4)+3=(x−2)²+3。a>0，最小值为 3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0018",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "某物体高度 h=−t²+4t+5（米），求最大高度及达到时刻。",
+    "answer": "9 米，t=2 秒",
+    "scaffold_hints": [
+      "L1 求顶点。",
+      "L2 t=2，h=−4+8+5=9。",
+      "L3 a=−1<0，有最大值；t=−4/(−2)=2，h=−4+8+5=9。所以 2 秒时最大高度 9 米。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

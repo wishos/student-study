@@ -1,0 +1,21 @@
+{
+  "id": "physics-sh2024-g8b-c2-kp01",
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "7 浮力",
+  "title": "浮力",
+  "prerequisites": [
+    "physics-sh2024-g8b-c1-kp04"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "浮力",
+    "称重法",
+    "浮力方向",
+    "阿基米德"
+  ],
+  "source": "沪科版（五四制·2024）八下 7.1 浮力"
+}

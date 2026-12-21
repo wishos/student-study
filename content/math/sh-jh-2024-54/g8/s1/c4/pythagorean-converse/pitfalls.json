@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8a-c4-007",
+    "kp_id": "math-sh2024-g8a-c4-kp04",
+    "wrong_pattern": "不找最长边就套 a²+b²=c²",
+    "root_cause": "c 必须是最长边",
+    "fix_strategy": "先确定最长边作 c，再验证另两边平方和。若随便指定 c 会误判。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c4-0022"
+    ]
+  },
+  {
+    "id": "pf-math-g8a-c4-008",
+    "kp_id": "math-sh2024-g8a-c4-kp04",
+    "wrong_pattern": "把定理与逆定理混用",
+    "root_cause": "方向不同",
+    "fix_strategy": "定理由直角得等式，逆定理由等式得直角。看题目已知什么。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c4-0023"
+    ]
+  }
+]

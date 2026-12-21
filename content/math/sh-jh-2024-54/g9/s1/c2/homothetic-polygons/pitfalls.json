@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c2-009",
+    "kp_id": "math-sh2024-g9a-c2-kp05",
+    "wrong_pattern": "把位似当成普通平移",
+    "root_cause": "对应点连线不交于一点",
+    "fix_strategy": "位似必须满足对应点连线共点，且对应边平行。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c2-0025"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c2-010",
+    "kp_id": "math-sh2024-g9a-c2-kp05",
+    "wrong_pattern": "忽略位似比符号",
+    "root_cause": "负号表示中心另一侧",
+    "fix_strategy": "k<0 时像与原点在位似中心两侧，方向相反。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c2-0026"
+    ]
+  }
+]

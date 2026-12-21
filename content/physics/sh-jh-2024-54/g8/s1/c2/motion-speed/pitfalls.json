@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c2-003",
+    "kp_id": "physics-sh2024-g8a-c2-kp02",
+    "wrong_pattern": "平均速度算成各段速度的算术平均",
+    "root_cause": "忘用总路程除以总时间",
+    "fix_strategy": "v平均=s总/t总，不是(v₁+v₂)/2",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c2-0010"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c2-004",
+    "kp_id": "physics-sh2024-g8a-c2-kp02",
+    "wrong_pattern": "km/h 与 m/s 换算方向搞反",
+    "root_cause": "乘除3.6弄错",
+    "fix_strategy": "m/s→km/h 乘3.6，km/h→m/s 除以3.6",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c2-0008"
+    ]
+  }
+]

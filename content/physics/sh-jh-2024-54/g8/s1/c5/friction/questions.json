@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c5-0019",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "滑动摩擦力大小与____大小和接触面的____程度有关。",
+    "answer": "压力；粗糙",
+    "scaffold_hints": [
+      "L1 两个影响因素。",
+      "L2 压力越大越粗糙摩擦越大。",
+      "L3 滑动摩擦力与压力大小和接触面粗糙程度有关，与其他因素无关。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0020",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列为了增大摩擦的是（　）\nA. 给车轴加油　B. 鞋底刻花纹　C. 气垫船　D. 用滚轮搬箱子",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 增大还是减小。",
+      "L2 花纹增大粗糙。",
+      "L3 鞋底花纹使接触面更粗糙以增大摩擦；其余都是减小摩擦，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0021",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "同一木块平放和侧放在水平面上匀速拉动，滑动摩擦力是否相同？为什么？",
+    "answer": "相同",
+    "scaffold_hints": [
+      "L1 接触面积无关。",
+      "L2 压力和粗糙程度相同。",
+      "L3 两种放法压力和接触面粗糙程度都相同，滑动摩擦力与接触面积无关，故相同。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0022",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "自行车上哪些地方要增大摩擦、哪些要减小摩擦？各举一例并说明方法。",
+    "answer": "刹车增大/车轴减小",
+    "scaffold_hints": [
+      "L1 有益增大有害减小。",
+      "L2 按需要选择方法。",
+      "L3 增大：刹车皮用橡胶并用力捏闸（增大压力和粗糙）；减小：车轴装滚珠轴承并加润滑油（变滑动为滚动、使接触面分离）。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0023",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "人走路时鞋底受到的摩擦力方向（　）\nA. 总向后　B. 总向前　C. 与相对运动趋势相反　D. 竖直向上",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 摩擦力阻碍相对运动趋势。",
+      "L2 后蹬时相对地向后趋势。",
+      "L3 走路后蹬时鞋底相对地面有向后运动趋势，摩擦力向前提供动力；总之与相对运动趋势方向相反，选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0024",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "设计实验探究滑动摩擦力与压力大小的关系，写出方法。",
+    "answer": "控制粗糙，改变压力",
+    "scaffold_hints": [
+      "L1 控制变量法。",
+      "L2 同一接触面加砝码。",
+      "L3 用同一木块在同一水平面上，用弹簧测力计水平匀速拉动读出示数（等于摩擦力）；在木块上逐次加砝码改变压力，重复测量，比较摩擦力与压力关系。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c4-003",
+    "kp_id": "math-sh2024-g6b-c4-kp02",
+    "wrong_pattern": "把体积公式写成 πrh 或 2πrh",
+    "root_cause": "与侧面积公式混淆，r 的平方漏掉",
+    "fix_strategy": "体积是'底面积×高'，底面积是 πr²，所以 V=πr²h。侧面积才是 2πrh，二者意义不同。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c4-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c4-004",
+    "kp_id": "math-sh2024-g6b-c4-kp02",
+    "wrong_pattern": "单位换算错误，如 cm³ 与 mL 混用",
+    "root_cause": "体积与容积单位换算不熟",
+    "fix_strategy": "记 1 cm³=1 mL，1 dm³=1 L，1 m³=1000 L。计算前统一单位。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c4-0009"
+    ]
+  }
+]

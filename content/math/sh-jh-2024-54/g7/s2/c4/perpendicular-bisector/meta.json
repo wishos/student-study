@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g7b-c4-kp04",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 2,
+  "chapter": "18 等腰三角形",
+  "title": "线段垂直平分线",
+  "prerequisites": [
+    "math-sh2024-g7b-c4-kp01",
+    "math-sh2024-g7b-c2-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "垂直平分线",
+    "性质",
+    "判定"
+  ],
+  "source": "沪教版（五四制·2024）七下 18.4 线段垂直平分线"
+}

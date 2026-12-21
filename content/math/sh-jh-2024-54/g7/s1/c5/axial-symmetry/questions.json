@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c5-0015",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "沿一条直线折叠，图形两部分完全重合，这个图形叫____图形。",
+    "answer": "轴对称",
+    "scaffold_hints": [
+      "L1 轴对称的定义。",
+      "L2 轴对称图形。",
+      "L3 沿一条直线折叠后两部分完全重合的图形叫轴对称图形，这条直线是对称轴。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0016",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "轴对称中，对应点的连线被对称轴____。",
+    "answer": "垂直平分",
+    "scaffold_hints": [
+      "L1 对应点连线的性质。",
+      "L2 垂直平分。",
+      "L3 轴对称中对应点的连线垂直于对称轴且被对称轴平分。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0017",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列图形中，是轴对称图形的是（　）\nA. 一般平行四边形　B. 等腰三角形　C. 一般三角形　D. 不等边四边形",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 找折叠能重合的。",
+      "L2 等腰三角形有对称轴。",
+      "L3 等腰三角形沿底边中线折叠能重合，是轴对称图形。一般平行四边形、一般三角形、不等边四边形都不具备轴对称性。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0018",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "点 A 到对称轴 l 的距离是 3 cm，它的对称点 A′ 到 l 的距离是多少？",
+    "answer": "3 cm",
+    "scaffold_hints": [
+      "L1 对应点到对称轴距离相等。",
+      "L2 A′ 到 l 也是 3 cm。",
+      "L3 轴对称中对应点到对称轴的距离相等，所以 A′ 到 l 的距离也是 3 cm。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0019",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "圆有____条对称轴。",
+    "answer": "无数",
+    "scaffold_hints": [
+      "L1 圆的对称性。",
+      "L2 过圆心的任意直线都是对称轴。",
+      "L3 圆的任意一条直径所在的直线都是对称轴，所以圆有无数条对称轴。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0020",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "正方形有几条对称轴？",
+    "answer": "4 条",
+    "scaffold_hints": [
+      "L1 数正方形的对称轴。",
+      "L2 2 条对角线+2 条中线=4 条。",
+      "L3 正方形有 4 条对称轴：两条对角线所在直线，两条对边中点连线所在直线。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0021",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "在平面直角坐标系中，点 A(3,2) 关于 x 轴对称的点是 A′，写出 A′ 坐标；再写出关于 y 轴对称的点 A″。",
+    "answer": "A′(3,−2)；A″(−3,2)",
+    "scaffold_hints": [
+      "L1 关于 x 轴：x 不变 y 变号。",
+      "L2 A′(3,−2)；关于 y 轴：y 不变 x 变号，A″(−3,2)。",
+      "L3 关于 x 轴对称：横坐标不变、纵坐标变号，A′(3,−2)。关于 y 轴对称：纵坐标不变、横坐标变号，A″(−3,2)。这是轴对称在坐标系中的应用。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

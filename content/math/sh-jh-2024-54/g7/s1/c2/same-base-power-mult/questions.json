@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c2-0001",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "a²·a⁴=____。",
+    "answer": "a⁶",
+    "scaffold_hints": [
+      "L1 同底数幂相乘指数怎么办？",
+      "L2 2+4=6。",
+      "L3 底数 a 不变，指数相加：a²·a⁴=a²⁺⁴=a⁶。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0002",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "2³·2²=____。",
+    "answer": "2⁵=32",
+    "scaffold_hints": [
+      "L1 底数 2 不变，指数相加。",
+      "L2 2³⁺²=2⁵=32。",
+      "L3 2³·2²=2³⁺²=2⁵=32。底数是数时法则同样适用。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0003",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列计算正确的是（　）\nA. a²·a³=a⁶　B. a²·a³=a⁵　C. a²+a³=a⁵　D. a²·a³=2a⁵",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 逐个检验。",
+      "L2 a²·a³=a⁵。",
+      "L3 A 指数错乘；B 正确；C 加法不能合并指数；D 系数错。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0004",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "计算：x·x³·x²。",
+    "answer": "x⁶",
+    "scaffold_hints": [
+      "L1 x 的指数是多少？",
+      "L2 x=x¹，1+3+2=6。",
+      "L3 x 的指数是 1，所以 x·x³·x²=x¹⁺³⁺²=x⁶。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0005",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "计算：(−2)³·(−2)²。",
+    "answer": "(−2)⁵=−32",
+    "scaffold_hints": [
+      "L1 底数是 −2，保持不变。",
+      "L2 (−2)³⁺²=(−2)⁵=−32。",
+      "L3 底数 −2 不变，指数相加：(−2)³·(−2)²=(−2)⁵=−32。注意底数含负号要整体看待。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0006",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若 aᵐ·a⁴=a⁷，则 m=____。",
+    "answer": "3",
+    "scaffold_hints": [
+      "L1 指数相加等于 7。",
+      "L2 m+4=7，m=3。",
+      "L3 由 aᵐ·a⁴=aᵐ⁺⁴=a⁷ 得 m+4=7，m=3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0007",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "计算机存储中 1 GB=2³⁰ 字节，1 MB=2²⁰ 字节。1 GB 是多少个 MB？用幂的运算表示。",
+    "answer": "2³⁰÷2²⁰=2¹⁰=1024 个 MB",
+    "scaffold_hints": [
+      "L1 这是除法，思考指数的逆运算。",
+      "L2 2³⁰÷2²⁰=2³⁰⁻²⁰=2¹⁰。",
+      "L3 求 1 GB 含多少 MB：2³⁰÷2²⁰=2³⁰⁻²⁰=2¹⁰=1024。这里用了同底数幂的除法（指数相减），与乘法的指数相加互为逆运算。答：1024 MB。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

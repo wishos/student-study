@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c1-003",
+    "kp_id": "math-sh2024-g7a-c1-kp02",
+    "wrong_pattern": "把 3x²−2x+1 的项写成 3x²、2x、1，丢掉负号",
+    "root_cause": "项要带符号",
+    "fix_strategy": "强调减号属于后一项：−2x。把减法看成加负数：3x²+(−2x)+1。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c1-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c1-004",
+    "kp_id": "math-sh2024-g7a-c1-kp02",
+    "wrong_pattern": "把多项式次数算成各项次数之和",
+    "root_cause": "次数是最高项次数，不是求和",
+    "fix_strategy": "3x²−2x+1 各项次数 2、1、0，取最高 2，不是 2+1+0=3。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c1-0009"
+    ]
+  }
+]

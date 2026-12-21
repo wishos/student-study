@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9b-c3-003",
+    "kp_id": "math-sh2024-g9b-c3-kp02",
+    "wrong_pattern": "分子分母颠倒",
+    "root_cause": "m/n 不是 n/m",
+    "fix_strategy": "概率=有利结果数/所有等可能结果数。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c3-0007"
+    ]
+  },
+  {
+    "id": "pf-math-g9b-c3-004",
+    "kp_id": "math-sh2024-g9b-c3-kp02",
+    "wrong_pattern": "忽略等可能前提",
+    "root_cause": "不均匀不能用 m/n",
+    "fix_strategy": "公式要求每个基本结果等可能。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c3-0008"
+    ]
+  }
+]

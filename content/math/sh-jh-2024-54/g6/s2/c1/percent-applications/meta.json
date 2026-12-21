@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g6b-c1-kp04",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 2,
+  "chapter": "5 比与比例",
+  "title": "百分数的应用",
+  "prerequisites": [
+    "math-sh2024-g6b-c1-kp03"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "百分数",
+    "增长率",
+    "折扣"
+  ],
+  "source": "沪教版（五四制·2024）六下 5.2 百分数"
+}

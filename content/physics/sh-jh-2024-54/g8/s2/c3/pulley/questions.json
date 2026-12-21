@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c3-0007",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "定滑轮的实质是____杠杆，特点是不能省力但能改变____。",
+    "answer": "等臂；力的方向",
+    "scaffold_hints": [
+      "L1 定滑轮特点。",
+      "L2 等臂不省力。",
+      "L3 定滑轮实质是等臂杠杆，不省力，但能改变力的方向。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0008",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "不计摩擦和动滑轮重，动滑轮能省____力。",
+    "answer": "一半",
+    "scaffold_hints": [
+      "L1 动滑轮特点。",
+      "L2 F=G/2。",
+      "L3 动滑轮实质是动力臂为阻力臂2倍的杠杆，能省一半力（F=G/2）。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0009",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp02"
+    ],
+    "type": "计算",
+    "difficulty": 3,
+    "stem": "滑轮组中3段绳子承担物重，物重300 N（不计动滑轮重摩擦），求拉力。",
+    "answer": "100 N",
+    "scaffold_hints": [
+      "L1 用滑轮组公式。",
+      "L2 F=300/3。",
+      "L3 n=3，F=G/n=300/3=100 N。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0010",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "滑轮组提升重物，承担物重的绳子段数n=4，物体上升0.5 m，绳子自由端移动多少？",
+    "answer": "2 m",
+    "scaffold_hints": [
+      "L1 用s=nh。",
+      "L2 s=4×0.5。",
+      "L3 绳子自由端移动距离s=nh=4×0.5=2 m。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0011",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "使用滑轮组的好处是（　）\nA. 一定省力　B. 一定改变方向　C. 既能省力又能改变方向（视绕法而定）　D. 省功",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 滑轮组综合特点。",
+      "L2 结合定动滑轮优点。",
+      "L3 滑轮组结合定、动滑轮，一般能省力，绕法合适还能改变力方向；任何机械都不省功。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0012",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "升旗时为什么要装定滑轮而不是动滑轮？",
+    "answer": "改变方向便于向下拉",
+    "scaffold_hints": [
+      "L1 比较两种滑轮。",
+      "L2 定滑轮改变方向。",
+      "L3 升旗需要人站在地面向下拉绳而旗帜向上升，定滑轮能改变力的方向且不省力正合适；动滑轮不能改变方向，用起来不方便。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

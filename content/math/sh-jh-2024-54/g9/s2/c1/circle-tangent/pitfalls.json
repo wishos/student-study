@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9b-c1-009",
+    "kp_id": "math-sh2024-g9b-c1-kp05",
+    "wrong_pattern": "只说垂直半径就判切线",
+    "root_cause": "缺少过半径外端",
+    "fix_strategy": "还必须经过半径在圆上的端点。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c1-0025"
+    ]
+  },
+  {
+    "id": "pf-math-g9b-c1-010",
+    "kp_id": "math-sh2024-g9b-c1-kp05",
+    "wrong_pattern": "把切点与圆心混淆",
+    "root_cause": "切点是公共点",
+    "fix_strategy": "切点是直线与圆唯一的公共点，不是圆心。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c1-0026"
+    ]
+  }
+]

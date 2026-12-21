@@ -1,0 +1,19 @@
+{
+  "id": "math-sh2024-g7a-c4-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 1,
+  "chapter": "13 分式",
+  "title": "分式的概念",
+  "prerequisites": [
+    "math-sh2024-g6a-c2-kp01"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "分式",
+    "分母不为零"
+  ],
+  "source": "沪教版（五四制·2024）七上 13.1 分式及其性质"
+}

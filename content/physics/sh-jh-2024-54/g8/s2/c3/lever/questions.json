@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c3-0001",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "杠杆平衡条件是____。",
+    "answer": "F₁l₁=F₂l₂",
+    "scaffold_hints": [
+      "L1 记住平衡条件。",
+      "L2 动力×动力臂=阻力×阻力臂。",
+      "L3 杠杆平衡条件为 F₁l₁=F₂l₂。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0002",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp01"
+    ],
+    "type": "计算",
+    "difficulty": 2,
+    "stem": "动力臂0.4 m、阻力臂0.1 m，阻力100 N，求动力（杠杆平衡）。",
+    "answer": "25 N",
+    "scaffold_hints": [
+      "L1 套平衡条件。",
+      "L2 F₁×0.4=100×0.1。",
+      "L3 由F₁l₁=F₂l₂：F₁=F₂l₂/l₁=100×0.1/0.4=25 N。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0003",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "关于力臂，正确的是（　）\nA. 支点到作用点的距离　B. 支点到力的作用线的垂直距离　C. 杆的长度　D. 阻力臂一定大于动力臂",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 力臂的准确定义。",
+      "L2 垂直到作用线。",
+      "L3 力臂是支点到力的作用线的垂直距离，不是到作用点的距离，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0004",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "动力臂小于阻力臂时，杠杆是省力还是费力？举一例。",
+    "answer": "费力杠杆；如筷子",
+    "scaffold_hints": [
+      "L1 比较力臂。",
+      "L2 l₁<l₂费力。",
+      "L3 l₁<l₂时由F₁l₁=F₂l₂得F₁>F₂，是费力杠杆，但省距离，如筷子、镊子。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0005",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "用撬棒撬石头时，为什么手握在离支点尽量远处更省力？",
+    "answer": "增大动力臂",
+    "scaffold_hints": [
+      "L1 阻力与阻力臂一定。",
+      "L2 动力臂越大动力越小。",
+      "L3 石头的阻力与阻力臂一定，由F₁=F₂l₂/l₁知手握得离支点越远、动力臂l₁越大，所需动力F₁越小，越省力。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0006",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "指出天平、钓鱼竿、开瓶器各属哪类杠杆。",
+    "answer": "等臂/费力/省力",
+    "scaffold_hints": [
+      "L1 比较力臂。",
+      "L2 按l₁l₂关系分类。",
+      "L3 天平是等臂杠杆（l₁=l₂）；钓鱼竿动力臂小于阻力臂是费力杠杆（省距离）；开瓶器动力臂大于阻力臂是省力杠杆。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

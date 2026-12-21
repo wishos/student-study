@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c4-003",
+    "kp_id": "math-sh2024-g9a-c4-kp02",
+    "wrong_pattern": "把左视图画成右视图",
+    "root_cause": "方向规定",
+    "fix_strategy": "三视图通常取主、左、俯，左视图是从左面看。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c4-0007"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c4-004",
+    "kp_id": "math-sh2024-g9a-c4-kp02",
+    "wrong_pattern": "俯视图画成正面形状",
+    "root_cause": "观察方向错",
+    "fix_strategy": "俯视图是从上往下看得到的平面图形。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c4-0008"
+    ]
+  }
+]

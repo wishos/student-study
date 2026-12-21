@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c1-003",
+    "kp_id": "physics-sh2024-g8a-c1-kp02",
+    "wrong_pattern": "停表小盘过半格却把大盘读成0~30 s",
+    "root_cause": "没判断大盘是否已转过半圈",
+    "fix_strategy": "小盘指针过半格，大盘应读30~60 s 再加",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c1-0010"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c1-004",
+    "kp_id": "physics-sh2024-g8a-c1-kp02",
+    "wrong_pattern": "用累积法时把总时间当成一次时间",
+    "root_cause": "忘记除以次数n",
+    "fix_strategy": "周期=总时间÷次数，注意单位一致",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c1-0011"
+    ]
+  }
+]

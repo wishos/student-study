@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7b-c4-007",
+    "kp_id": "math-sh2024-g7b-c4-kp04",
+    "wrong_pattern": "把垂直平分线说成'垂直的线'或'平分的线'",
+    "root_cause": "要同时满足垂直且平分",
+    "fix_strategy": "垂直平分线必须既垂直于线段、又经过线段中点，两个条件缺一不可。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c4-0022"
+    ]
+  },
+  {
+    "id": "pf-math-g7b-c4-008",
+    "kp_id": "math-sh2024-g7b-c4-kp04",
+    "wrong_pattern": "性质和判定混用",
+    "root_cause": "性质：线→距离相等；判定：距离相等→在线上",
+    "fix_strategy": "性质由'点在线上'推'距离相等'；判定反过来。审题看条件和结论。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c4-0023"
+    ]
+  }
+]

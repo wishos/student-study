@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8b-c2-005",
+    "kp_id": "math-sh2024-g8b-c2-kp03",
+    "wrong_pattern": "平移方向弄反，向左却加",
+    "root_cause": "右加左减",
+    "fix_strategy": "向右 x 加、向左 x 减；向上 y 加、向下 y 减。画坐标轴记方向。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c2-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g8b-c2-006",
+    "kp_id": "math-sh2024-g8b-c2-kp03",
+    "wrong_pattern": "关于 x 轴与 y 轴对称搞混",
+    "root_cause": "关于 x 轴 y 变号",
+    "fix_strategy": "关于 x 轴对称：x 不变、y 变号（关于谁谁不变）。关于 y 轴对称：y 不变、x 变号。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c2-0016"
+    ]
+  }
+]

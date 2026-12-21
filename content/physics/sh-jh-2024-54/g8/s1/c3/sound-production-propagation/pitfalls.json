@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c3-001",
+    "kp_id": "physics-sh2024-g8a-c3-kp01",
+    "wrong_pattern": "认为“振动停止声音立即消失”",
+    "root_cause": "混淆发声与传播",
+    "fix_strategy": "振动停止不再发声，但已发出的声音仍在传播",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c3-0004"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c3-002",
+    "kp_id": "physics-sh2024-g8a-c3-kp01",
+    "wrong_pattern": "认为声音能在真空中传播",
+    "root_cause": "忽略介质条件",
+    "fix_strategy": "声音传播必须有介质，真空不能传声",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c3-0002"
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g7a-c4-kp03",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 1,
+  "chapter": "13 分式",
+  "title": "分式的乘除",
+  "prerequisites": [
+    "math-sh2024-g7a-c4-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "分式",
+    "乘法",
+    "除法"
+  ],
+  "source": "沪教版（五四制·2024）七上 13.2 分式的运算"
+}

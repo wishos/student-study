@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c2-005",
+    "kp_id": "physics-sh2024-g8b-c2-kp03",
+    "wrong_pattern": "认为漂浮时浮力大于重力",
+    "root_cause": "漂浮是平衡状态",
+    "fix_strategy": "漂浮时F浮=G，二力平衡",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c2-0016"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c2-006",
+    "kp_id": "physics-sh2024-g8b-c2-kp03",
+    "wrong_pattern": "把上浮过程中的物体当成平衡状态",
+    "root_cause": "上浮时合力不为零",
+    "fix_strategy": "上浮中F浮>G，只有漂浮/悬浮时才平衡",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c2-0017"
+    ]
+  }
+]

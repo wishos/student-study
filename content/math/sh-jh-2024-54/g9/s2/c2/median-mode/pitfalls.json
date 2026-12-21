@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9b-c2-005",
+    "kp_id": "math-sh2024-g9b-c2-kp03",
+    "wrong_pattern": "不排序直接取中间",
+    "root_cause": "必须先排序",
+    "fix_strategy": "求中位数前一定先按大小排列。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c2-0013"
+    ]
+  },
+  {
+    "id": "pf-math-g9b-c2-006",
+    "kp_id": "math-sh2024-g9b-c2-kp03",
+    "wrong_pattern": "认为众数一定唯一",
+    "root_cause": "可能无或多个",
+    "fix_strategy": "一组数据可以没有众数，也可以有多个众数。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c2-0014"
+    ]
+  }
+]

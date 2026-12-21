@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g9a-c4-kp03",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "chapter": "30 投影与视图",
+  "title": "立体模型的制作",
+  "prerequisites": [
+    "math-sh2024-g9a-c4-kp02",
+    "math-sh2024-g8b-c4-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "综合",
+  "tags": [
+    "三视图",
+    "模型",
+    "空间想象"
+  ],
+  "source": "沪教版（五四制·2024）九上 30.3 立体模型的制作"
+}

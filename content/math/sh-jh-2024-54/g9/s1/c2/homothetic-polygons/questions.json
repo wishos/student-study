@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9a-c2-0025",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp05"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "位似图形的对应点连线一定经过（　）\nA. 原点　B. 位似中心　C. 重心　D. 垂心",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 位似定义。",
+      "L2 位似中心。",
+      "L3 位似图形对应点连线都经过位似中心。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0026",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "位似是特殊的____变换。",
+    "answer": "相似",
+    "scaffold_hints": [
+      "L1 关系。",
+      "L2 相似。",
+      "L3 位似保持形状相似，并额外要求对应点连线共点。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0027",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "位似比的绝对值大于 1 时，图形被____。",
+    "answer": "放大",
+    "scaffold_hints": [
+      "L1 看 |k|。",
+      "L2 放大。",
+      "L3 |k|>1 表示放大，0<|k|<1 表示缩小。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0028",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "以 O 为中心，位似比 2，把点 A（OA=3）变换到 A′，求 OA′。",
+    "answer": "6",
+    "scaffold_hints": [
+      "L1 乘以位似比。",
+      "L2 3×2=6。",
+      "L3 OA′=|2|·OA=6。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0029",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "两个位似多边形位似比 −1/2，说明位置关系。",
+    "answer": "在中心两侧，缩小为原来一半且方向相反",
+    "scaffold_hints": [
+      "L1 看符号与绝对值。",
+      "L2 负号反向，1/2 缩小。",
+      "L3 k<0 表示像与原图在位似中心两侧；|k|=1/2 表示缩小为原来的一半。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0030",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp05"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "在坐标系中以原点为位似中心，把三角形各顶点坐标乘 3，所得三角形与原三角形是什么关系？",
+    "answer": "位似，位似比 3",
+    "scaffold_hints": [
+      "L1 坐标变化。",
+      "L2 各坐标同乘 3。",
+      "L3 各顶点坐标同乘 3，对应点与原点共线且距离变为 3 倍，所以是位似变换，位似比 3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

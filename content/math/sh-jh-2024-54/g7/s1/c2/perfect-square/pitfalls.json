@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c2-009",
+    "kp_id": "math-sh2024-g7a-c2-kp05",
+    "wrong_pattern": "(a+b)² 写成 a²+b²，漏掉 2ab",
+    "root_cause": "漏中间项",
+    "fix_strategy": "用展开验证：(a+b)(a+b)=a²+2ab+b²。记口诀'首平方、尾平方、首尾乘积 2 倍放中央'。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c2-0029"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c2-010",
+    "kp_id": "math-sh2024-g7a-c2-kp05",
+    "wrong_pattern": "(a−b)² 写成 a²−2ab−b²，末项符号错",
+    "root_cause": "末项符号搞错",
+    "fix_strategy": "(a−b)²=a²−2ab+b²，末项 b² 恒为正（b 无论正负平方都非负）。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c2-0030"
+    ]
+  }
+]

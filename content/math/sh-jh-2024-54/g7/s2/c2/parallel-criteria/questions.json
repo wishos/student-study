@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7b-c2-0015",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "同位角____，两直线平行。",
+    "answer": "相等",
+    "scaffold_hints": [
+      "L1 判定方法之一。",
+      "L2 相等。",
+      "L3 同位角相等，两直线平行。这是平行线的判定方法之一。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0016",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "同旁内角____，两直线平行。",
+    "answer": "互补",
+    "scaffold_hints": [
+      "L1 同旁内角的条件。",
+      "L2 互补（和为 180°）。",
+      "L3 同旁内角互补（和为 180°），两直线平行。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0017",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "能判定两直线平行的是（　）\nA. 同位角相等　B. 对顶角相等　C. 邻补角互补　D. 同旁内角相等",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 找判定条件。",
+      "L2 同位角相等可判定平行。",
+      "L3 A 是判定方法；B、C 是相交线的性质，与平行无关；D 应为同旁内角'互补'不是相等。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0018",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "直线 a、b 被 c 所截，同位角 ∠1=65°，∠2=65°，判断 a 与 b 的位置关系。",
+    "answer": "a∥b",
+    "scaffold_hints": [
+      "L1 同位角相等。",
+      "L2 ∠1=∠2=65°，同位角相等，a∥b。",
+      "L3 ∠1 与 ∠2 是同位角且都等于 65°，同位角相等，所以 a∥b。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0019",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "同旁内角 ∠1=110°，∠2=70°，两直线平行吗？",
+    "answer": "平行",
+    "scaffold_hints": [
+      "L1 看是否互补。",
+      "L2 110+70=180，互补，平行。",
+      "L3 ∠1+∠2=110°+70°=180°，同旁内角互补，所以两直线平行。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0020",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "内错角____，两直线平行。",
+    "answer": "相等",
+    "scaffold_hints": [
+      "L1 又一判定方法。",
+      "L2 相等。",
+      "L3 内错角相等，两直线平行。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0021",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "要检验两条直线是否平行，能量出同位角 ∠1=70°，它的邻补角 ∠2=110°。能判定平行吗？说明理由。",
+    "answer": "能，因为同位角相等或对顶角关系可推出",
+    "scaffold_hints": [
+      "L1 分析已知角的关系。",
+      "L2 若 ∠1 是同位角之一且两同位角相等则平行；∠2=110° 是 ∠1 的邻补角，属正常关系，关键看另一同位角是否也 70°。",
+      "L3 若 ∠1=70° 与另一同位角相等（也是 70°），则可判定平行。∠2=110° 只是 ∠1 的邻补角（70+110=180），是相交处必然关系，不额外说明平行。判定平行的依据仍是同位角相等（需确认另一同位角=70°）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c4-003",
+    "kp_id": "physics-sh2024-g8a-c4-kp02",
+    "wrong_pattern": "认为像比人小（走近镜子以为变大）",
+    "root_cause": "视觉错觉",
+    "fix_strategy": "平面镜像始终与物等大，看起来大小变化是视角问题",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c4-0007"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c4-004",
+    "kp_id": "physics-sh2024-g8a-c4-kp02",
+    "wrong_pattern": "把像距测成到镜面两倍",
+    "root_cause": "距离基准错",
+    "fix_strategy": "像距是像到镜面的距离，等于物到镜面的距离",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c4-0009"
+    ]
+  }
+]

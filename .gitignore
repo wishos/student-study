@@ -1,0 +1,20 @@
+# 依赖
+node_modules/
+
+# 构建产物
+.next/
+out/
+build/
+*.tsbuildinfo
+
+# 部署缓存与标记
+.build-cache/
+.wbapp_*.genie
+
+# WorkBuddy 项目数据
+.workbuddy/
+
+# 日志与临时文件
+*.log
+.DS_Store
+Thumbs.db

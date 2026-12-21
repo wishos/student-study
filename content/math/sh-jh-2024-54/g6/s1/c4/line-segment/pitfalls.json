@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6a-c4-001",
+    "kp_id": "math-sh2024-g6a-c4-kp01",
+    "wrong_pattern": "认为射线或直线可以度量长度",
+    "root_cause": "把画在纸上的有限部分当成整个对象",
+    "fix_strategy": "射线和直线都无限延伸，只有线段有两个端点、长度有限。",
+    "countermeasure_q_ids": [
+      "q-math-g6a-c4-0002"
+    ]
+  },
+  {
+    "id": "pf-math-g6a-c4-002",
+    "kp_id": "math-sh2024-g6a-c4-kp01",
+    "wrong_pattern": "中点关系写成 AM=2MB",
+    "root_cause": "把'平分'误解为倍数关系",
+    "fix_strategy": "中点把线段分成两条相等的线段，AM=MB，而不是 2 倍关系。",
+    "countermeasure_q_ids": [
+      "q-math-g6a-c4-0003"
+    ]
+  }
+]

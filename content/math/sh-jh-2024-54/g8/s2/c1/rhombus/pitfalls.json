@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8b-c1-009",
+    "kp_id": "math-sh2024-g8b-c1-kp05",
+    "wrong_pattern": "认为菱形对角线相等",
+    "root_cause": "菱形对角线垂直不一定相等",
+    "fix_strategy": "菱形对角线互相垂直平分，但不一定相等。正方形（既是菱形又是矩形）对角线才相等。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c1-0029"
+    ]
+  },
+  {
+    "id": "pf-math-g8b-c1-010",
+    "kp_id": "math-sh2024-g8b-c1-kp05",
+    "wrong_pattern": "把菱形当正方形",
+    "root_cause": "菱形不一定有直角",
+    "fix_strategy": "菱形只要求四边相等，角不一定是直角。角是直角的菱形才是正方形。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c1-0030"
+    ]
+  }
+]

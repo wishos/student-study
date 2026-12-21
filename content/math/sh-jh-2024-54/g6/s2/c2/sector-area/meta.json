@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g6b-c2-kp04",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 2,
+  "chapter": "6 圆与扇形",
+  "title": "扇形的面积",
+  "prerequisites": [
+    "math-sh2024-g6b-c2-kp03",
+    "math-sh2024-g6b-c2-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "扇形",
+    "面积",
+    "圆心角"
+  ],
+  "source": "沪教版（五四制·2024）六下 6.2 圆与扇形的面积"
+}

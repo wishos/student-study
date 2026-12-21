@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c3-007",
+    "kp_id": "math-sh2024-g7a-c3-kp04",
+    "wrong_pattern": "只找一个因数对就下结论，没验证",
+    "root_cause": "没检验 a+b=p",
+    "fix_strategy": "列全因数对再验证。如 q=6 有 (1,6)(2,3)(−1,−6)(−2,−3)，按 p 选。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c3-0022"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c3-008",
+    "kp_id": "math-sh2024-g7a-c3-kp04",
+    "wrong_pattern": "符号处理错，q 为正却取异号因数",
+    "root_cause": "忽视符号规律",
+    "fix_strategy": "q=ab>0 则 a、b 同号；再结合 p=a+b 的符号确定同为正是同为负。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c3-0023"
+    ]
+  }
+]

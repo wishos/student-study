@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c2-001",
+    "kp_id": "math-sh2024-g6b-c2-kp01",
+    "wrong_pattern": "把半径当直径代入 C=πd，或 C=2πr 中漏乘 2",
+    "root_cause": "对 r 与 d 的关系、公式中 2 的来源不清",
+    "fix_strategy": "画图标出直径=两条半径，写公式时先标注 r 和 d 各是多少再代入。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c2-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c2-002",
+    "kp_id": "math-sh2024-g6b-c2-kp01",
+    "wrong_pattern": "由周长求半径时用 C÷π 而不是 C÷(2π)",
+    "root_cause": "公式逆运算出错，混淆 C=πd 与 C=2πr",
+    "fix_strategy": "先写 r=C÷(2π)，也可先求直径 d=C÷π 再除以 2。用正算验算。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c2-0002"
+    ]
+  }
+]

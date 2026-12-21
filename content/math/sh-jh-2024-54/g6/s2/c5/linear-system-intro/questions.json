@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g6b-c5-0001",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "含有____个未知数，且未知数的次数都是____的方程，叫二元一次方程。",
+    "answer": "两；1",
+    "scaffold_hints": [
+      "L1 回忆定义。",
+      "L2 两个未知数，次数都是 1。",
+      "L3 二元一次方程含两个未知数，且每个未知数的次数都是 1，如 x+y=5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0002",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "x+y=5 的一组解是 x=2, y=____。",
+    "answer": "3",
+    "scaffold_hints": [
+      "L1 代入求另一个未知数。",
+      "L2 2+y=5 → y=3。",
+      "L3 把 x=2 代入 x+y=5 得 2+y=5，y=3。所以 (x,y)=(2,3) 是该方程的一组解。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0003",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列是二元一次方程的是（　）\nA. x+y=3　B. xy=3　C. x²+y=3　D. x+1/y=3",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 检查未知数个数和次数。",
+      "L2 A 两个未知数且次数都是 1。",
+      "L3 A 符合；B 含 xy（二次项）；C 含 x²（二次）；D 含 1/y（不是整式）。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0004",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "判断 x=3, y=2 是不是方程组 {x+y=5, x−y=1} 的解。",
+    "answer": "是",
+    "scaffold_hints": [
+      "L1 分别代入两个方程检验。",
+      "L2 3+2=5 ✓；3−2=1 ✓。",
+      "L3 把 x=3,y=2 代入：第一个方程 3+2=5 成立；第二个方程 3−2=1 成立。两个方程都满足，所以是方程组的解。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0005",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "鸡兔同笼，鸡兔共 35 只、94 只脚。设鸡 x 只、兔 y 只，列出方程组。",
+    "answer": "{x+y=35, 2x+4y=94}",
+    "scaffold_hints": [
+      "L1 找两个等量关系。",
+      "L2 头数关系 x+y=35；脚数关系 2x+4y=94。",
+      "L3 两个条件：①头数：鸡+兔=35，即 x+y=35；②脚数：鸡 2 只脚、兔 4 只脚，共 94，即 2x+4y=94。联立得方程组 {x+y=35, 2x+4y=94}。列方程的关键是找准等量关系。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0006",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "方程组 {x+y=5, x−y=1} 的解是 x=____, y=____。",
+    "answer": "3；2",
+    "scaffold_hints": [
+      "L1 两式相加消去 y。",
+      "L2 相加得 2x=6 → x=3；代入得 y=2。",
+      "L3 两方程相加：(x+y)+(x−y)=5+1 → 2x=6 → x=3。代入 x+y=5 得 y=2。所以解是 x=3,y=2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0007",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "小明买 3 支铅笔和 2 本笔记本共花 14 元，买 1 支铅笔和 1 本笔记本共花 6 元。设铅笔每支 x 元、笔记本每本 y 元，列出方程组并求解。",
+    "answer": "{3x+2y=14, x+y=6}；x=2, y=4",
+    "scaffold_hints": [
+      "L1 两次购买各列一个方程。",
+      "L2 3x+2y=14；x+y=6。由第二式 y=6−x 代入第一式。",
+      "L3 设铅笔 x 元、笔记本 y 元。第一次：3x+2y=14；第二次：x+y=6。由 x+y=6 得 y=6−x，代入 3x+2(6−x)=14 → 3x+12−2x=14 → x=2，y=4。答：铅笔 2 元、笔记本 4 元。这是方程组的典型应用建模。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

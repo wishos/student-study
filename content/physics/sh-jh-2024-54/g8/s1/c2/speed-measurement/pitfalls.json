@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c2-005",
+    "kp_id": "physics-sh2024-g8a-c2-kp03",
+    "wrong_pattern": "把上半程时间与下半程时间相加时重复计算",
+    "root_cause": "搞错各段对应时间",
+    "fix_strategy": "t全程=t上半+t下半，s全程同理，分别对应用v=s/t",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c2-0016"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c2-006",
+    "kp_id": "physics-sh2024-g8a-c2-kp03",
+    "wrong_pattern": "斜面坡度太大导致计时不准",
+    "root_cause": "小车太快来不及计时",
+    "fix_strategy": "减小坡度使小车缓慢运动，提高计时精度",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c2-0015"
+    ]
+  }
+]

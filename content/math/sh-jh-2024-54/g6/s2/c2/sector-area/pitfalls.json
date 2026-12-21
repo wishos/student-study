@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c2-007",
+    "kp_id": "math-sh2024-g6b-c2-kp04",
+    "wrong_pattern": "把扇形面积公式的分母写成 180",
+    "root_cause": "与弧长公式 πrn/180 混淆",
+    "fix_strategy": "面积用 n/360（占整圆面积的比例），弧长化简后才是 /180。记'面积看整圆 360'。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c2-0022"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c2-008",
+    "kp_id": "math-sh2024-g6b-c2-kp04",
+    "wrong_pattern": "求扇形面积时用了直径而非半径",
+    "root_cause": "与圆面积类似的半径混淆",
+    "fix_strategy": "扇形面积用 r²，代入前先确认给的是半径还是直径，是直径先除以 2。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c2-0023"
+    ]
+  }
+]

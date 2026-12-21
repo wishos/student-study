@@ -1,0 +1,19 @@
+{
+  "id": "math-sh2024-g8a-c3-kp03",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 1,
+  "chapter": "21 一元二次方程",
+  "title": "公式法",
+  "prerequisites": [
+    "math-sh2024-g8a-c3-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "一元二次方程",
+    "求根公式"
+  ],
+  "source": "沪教版（五四制·2024）八上 21.2 一元二次方程的解法"
+}

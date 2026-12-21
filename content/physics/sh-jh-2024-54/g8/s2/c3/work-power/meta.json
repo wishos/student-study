@@ -1,0 +1,21 @@
+{
+  "id": "physics-sh2024-g8b-c3-kp03",
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "8 简单机械 功和能",
+  "title": "功与功率",
+  "prerequisites": [
+    "physics-sh2024-g8b-c3-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "功",
+    "功率",
+    "做功两要素",
+    "单位"
+  ],
+  "source": "沪科版（五四制·2024）八下 8.3 功与功率"
+}

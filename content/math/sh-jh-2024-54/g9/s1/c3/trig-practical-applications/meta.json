@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g9a-c3-kp04",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "chapter": "29 三角初步",
+  "title": "三角比的实际应用",
+  "prerequisites": [
+    "math-sh2024-g9a-c3-kp03"
+  ],
+  "difficulty": 4,
+  "cognitive_level": "应用",
+  "tags": [
+    "测量",
+    "仰角",
+    "俯角"
+  ],
+  "source": "沪教版（五四制·2024）九上 29.2 解直角三角形"
+}

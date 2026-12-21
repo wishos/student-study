@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g6b-c4-0001",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "圆柱的侧面展开后是一个____形，它的长等于圆柱的____，宽等于圆柱的____。",
+    "answer": "长方；底面周长；高",
+    "scaffold_hints": [
+      "L1 回忆展开过程。",
+      "L2 长=底面周长，宽=高。",
+      "L3 沿高剪开圆柱侧面并铺平得到长方形，长=底面周长 2πr，宽=圆柱的高 h。这是推导侧面积公式的关键。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0002",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "圆柱底面半径 2 cm、高 5 cm，侧面积是____cm²（π 取 3.14）。",
+    "answer": "62.8",
+    "scaffold_hints": [
+      "L1 侧面积=2πrh。",
+      "L2 2×3.14×2×5=62.8。",
+      "L3 S侧=2πrh=2×3.14×2×5=62.8 cm²。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0003",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "一个圆柱底面半径 3 cm、高 10 cm，求它的表面积（π 取 3.14）。",
+    "answer": "244.92 cm²",
+    "scaffold_hints": [
+      "L1 表面积=侧面积+两个底面积。",
+      "L2 侧=2πrh=188.4；两底=2πr²=56.52；合计244.92。",
+      "L3 侧面积=2πrh=2×3.14×3×10=188.4 cm²。一个底面积=πr²=3.14×9=28.26 cm²，两个=56.52 cm²。表面积=188.4+56.52=244.92 cm²。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0004",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "圆柱的侧面积公式是 S侧=____。",
+    "answer": "2πrh",
+    "scaffold_hints": [
+      "L1 底面周长乘高。",
+      "L2 2πr×h=2πrh。",
+      "L3 侧面展开是长 2πr、宽 h 的长方形，面积=2πr×h=2πrh。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0005",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "一个无盖圆柱形水桶，底面直径 4 dm、高 5 dm，做这个水桶至少需要多少铁皮（π 取 3.14）？",
+    "answer": "75.36 dm²",
+    "scaffold_hints": [
+      "L1 无盖=侧面积+一个底面积。",
+      "L2 r=2；侧=2πrh=62.8；一底=πr²=12.56；合计75.36。",
+      "L3 半径 r=4÷2=2 dm。侧面积=2πrh=2×3.14×2×5=62.8 dm²。无盖只需一个底：πr²=3.14×4=12.56 dm²。共需 62.8+12.56=75.36 dm²。注意'无盖'只加一个底面。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0006",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "圆柱底面半径扩大到原来的 2 倍、高不变，侧面积扩大到原来的（　）倍。\nA. 2　B. 4　C. 8　D. 不变",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 看侧面积公式中 r 的次数。",
+      "L2 S侧=2πrh，r 一次方，乘 2 则 S 乘 2。",
+      "L3 S侧=2πrh 中 r 是一次方，h 不变时 r 扩大 2 倍，侧面积也扩大 2 倍。选 A（注意表面积因含 r² 项，变化更复杂）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c4-0007",
+    "kp_ids": [
+      "math-sh2024-g6b-c4-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "一根圆柱形通风管，底面半径 10 cm、长 2 m。制作这样一节通风管需要多少平方厘米铁皮（π 取 3.14，通风管无底面）？",
+    "answer": "12560 cm²",
+    "scaffold_hints": [
+      "L1 通风管只有侧面，无底面；注意长要换算成 cm。",
+      "L2 2 m=200 cm；S侧=2πrh=2×3.14×10×200=12560。",
+      "L3 通风管两端开口、无底面，只需侧面积。长 2 m=200 cm 即高 h=200。S侧=2πrh=2×3.14×10×200=12560 cm²。关键：通风管只算侧面，且单位要统一成 cm。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c4-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

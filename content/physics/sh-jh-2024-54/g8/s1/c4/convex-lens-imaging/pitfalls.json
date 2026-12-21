@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c4-007",
+    "kp_id": "physics-sh2024-g8a-c4-kp04",
+    "wrong_pattern": "把实像虚像的正倒搞混",
+    "root_cause": "口诀不清",
+    "fix_strategy": "实像都倒立，虚像正立（凸透镜情形）",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c4-0019"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c4-008",
+    "kp_id": "physics-sh2024-g8a-c4-kp04",
+    "wrong_pattern": "认为u=f时能成很大的像",
+    "root_cause": "焦点处不成像",
+    "fix_strategy": "u=f时折射光平行，不能成像",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c4-0022"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c2-005",
+    "kp_id": "math-sh2024-g7a-c2-kp03",
+    "wrong_pattern": "(x+1)(x+2) 只算 x·x+1·2=x²+2，漏掉交叉项",
+    "root_cause": "多项式乘法漏项",
+    "fix_strategy": "每项都要乘：x·x+x·2+1·x+1·2=x²+2x+x+2=x²+3x+2。用'每个乘每个'口诀。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c2-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c2-006",
+    "kp_id": "math-sh2024-g7a-c2-kp03",
+    "wrong_pattern": "单项式乘多项式漏乘常数项",
+    "root_cause": "分配律用不全",
+    "fix_strategy": "−2x(x−3)=−2x·x+(−2x)·(−3)=−2x²+6x，常数项也要乘，注意符号。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c2-0016"
+    ]
+  }
+]

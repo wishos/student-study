@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c4-009",
+    "kp_id": "physics-sh2024-g8a-c4-kp05",
+    "wrong_pattern": "把近视镜说成凸透镜",
+    "root_cause": "矫正透镜搞反",
+    "fix_strategy": "近视用凹透镜（发散），远视用凸透镜（会聚）",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c4-0026"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c4-010",
+    "kp_id": "physics-sh2024-g8a-c4-kp05",
+    "wrong_pattern": "认为视网膜上的像是正立的",
+    "root_cause": "忽略成像倒立",
+    "fix_strategy": "视网膜上成倒立缩小实像，视觉由大脑处理为正立",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c4-0025"
+    ]
+  }
+]

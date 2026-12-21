@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7b-c1-0008",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "解不等式 2x>6，得 x____3。",
+    "answer": ">",
+    "scaffold_hints": [
+      "L1 系数 2 是正数。",
+      "L2 x>3。",
+      "L3 两边除以正数 2，方向不变：x>3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0009",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "解不等式 −2x>6，得 x____−3。",
+    "answer": "<",
+    "scaffold_hints": [
+      "L1 系数 −2 是负数。",
+      "L2 x<−3。",
+      "L3 两边除以 −2（负数），方向改变：x<−3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0010",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "不等式 3x−6>0 的解集是（　）\nA. x>2　B. x<2　C. x>6　D. x>−2",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 移项后系数为正。",
+      "L2 3x>6，x>2。",
+      "L3 3x−6>0 → 3x>6 → x>2（除以正数 3 不变号）。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0011",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "解不等式 2(x−1)≥x+3。",
+    "answer": "x≥5",
+    "scaffold_hints": [
+      "L1 去括号再移项。",
+      "L2 2x−2≥x+3 → x≥5。",
+      "L3 去括号：2x−2≥x+3。移项：2x−x≥3+2，x≥5。系数为正，不变号。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0012",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "解不等式 −3x+2<8。",
+    "answer": "x>−2",
+    "scaffold_hints": [
+      "L1 先移项，注意最后变号。",
+      "L2 −3x<6，除以 −3 变号得 x>−2。",
+      "L3 −3x+2<8 → −3x<6。两边除以 −3（负数），不等号变号：x>−2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0013",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "不等式 2x−1≤5 的解集是 x____3。",
+    "answer": "≤",
+    "scaffold_hints": [
+      "L1 移项合并。",
+      "L2 2x≤6，x≤3。",
+      "L3 2x−1≤5 → 2x≤6 → x≤3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0014",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "小明有 20 元，想买单价 3 元的笔记本，他最多能买几本？用不等式求解。",
+    "answer": "最多 6 本",
+    "scaffold_hints": [
+      "L1 设买 x 本，总价不超过 20。",
+      "L2 3x≤20，x≤20/3≈6.67，x 取整数最大 6。",
+      "L3 设买 x 本，3x≤20，解得 x≤20/3≈6.67。因为本数是整数，所以 x 最大取 6。答：最多买 6 本。这体现了解集在实际问题中要取符合条件的整数。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

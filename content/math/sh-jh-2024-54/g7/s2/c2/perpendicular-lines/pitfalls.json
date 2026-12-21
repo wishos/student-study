@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7b-c2-003",
+    "kp_id": "math-sh2024-g7b-c2-kp02",
+    "wrong_pattern": "把点到直线的任意连线当距离",
+    "root_cause": "必须是垂线段",
+    "fix_strategy": "距离是垂线段的长度，不是任意斜线段。要'垂直'才算。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c2-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g7b-c2-004",
+    "kp_id": "math-sh2024-g7b-c2-kp02",
+    "wrong_pattern": "说'垂线'与'垂线段'混用",
+    "root_cause": "垂线是直线，垂线段是线段",
+    "fix_strategy": "垂线是无限延伸的直线，垂线段是从点到垂足的有限线段，距离指其长度。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c2-0009"
+    ]
+  }
+]

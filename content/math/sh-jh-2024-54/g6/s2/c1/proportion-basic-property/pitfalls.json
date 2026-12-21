@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c1-003",
+    "kp_id": "math-sh2024-g6b-c1-kp02",
+    "wrong_pattern": "混淆内项外项，把 2∶3=4∶6 的内项积算成 2×6",
+    "root_cause": "没记住'两端是外项、中间是内项'的位置关系",
+    "fix_strategy": "画比例式并标出：a∶b=c∶d 中 a、d 在外（外项），b、c 在内（内项）。每次先圈出再计算。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c1-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c1-004",
+    "kp_id": "math-sh2024-g6b-c1-kp02",
+    "wrong_pattern": "解比例 3∶x=6∶8 时列成 3x=6×8",
+    "root_cause": "没掌握 ad=bc 的对应，交叉相乘关系错乱",
+    "fix_strategy": "按位置标 a=3,b=x,c=6,d=8，外项积 ad=3×8，内项积 bc=x×6，列 3×8=6x。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c1-0009"
+    ]
+  }
+]

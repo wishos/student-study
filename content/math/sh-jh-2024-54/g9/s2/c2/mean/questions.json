@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9b-c2-0007",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "数据 2、4、6 的平均数是（　）\nA. 2　B. 3　C. 4　D. 6",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 求和除 3。",
+      "L2 12÷3。",
+      "L3 平均数=(2+4+6)/3=4。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0008",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "数据 5、7、9 的平均数是____。",
+    "answer": "7",
+    "scaffold_hints": [
+      "L1 求和除 3。",
+      "L2 21÷3。",
+      "L3 (5+7+9)/3=7。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0009",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若 3 个数平均数为 8，则总和为____。",
+    "answer": "24",
+    "scaffold_hints": [
+      "L1 逆用公式。",
+      "L2 8×3。",
+      "L3 总和=平均数×个数=8×3=24。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0010",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "某组数据平均数为 6，共 5 个数，其中 4 个和为 25，求第 5 个数。",
+    "answer": "5",
+    "scaffold_hints": [
+      "L1 总和 30。",
+      "L2 30−25。",
+      "L3 总和=6×5=30，第 5 个数=30−25=5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0011",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "平时成绩 80（占 30%），期末 90（占 70%），求总评。",
+    "answer": "87",
+    "scaffold_hints": [
+      "L1 加权平均。",
+      "L2 24+63。",
+      "L3 总评=80×0.3+90×0.7=24+63=87。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0012",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "甲班平均 82 分 40 人，乙班平均 88 分 30 人，求两班总平均。",
+    "answer": "约 84.57",
+    "scaffold_hints": [
+      "L1 加权平均。",
+      "L2 (3280+2640)/70。",
+      "L3 总分=82×40+88×30=3280+2640=5920，总人数 70，平均=5920/70≈84.57。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

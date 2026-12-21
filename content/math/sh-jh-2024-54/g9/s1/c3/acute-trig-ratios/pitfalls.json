@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c3-001",
+    "kp_id": "math-sh2024-g9a-c3-kp01",
+    "wrong_pattern": "斜边与邻边混淆",
+    "root_cause": "先确定直角与斜边",
+    "fix_strategy": "斜边是直角所对最长边，再找 ∠A 的对边和邻边。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c3-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c3-002",
+    "kp_id": "math-sh2024-g9a-c3-kp01",
+    "wrong_pattern": "认为三角形越大 sin A 越大",
+    "root_cause": "比值不随缩放改变",
+    "fix_strategy": "锐角三角比只由角决定，与三角形大小无关。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c3-0002"
+    ]
+  }
+]

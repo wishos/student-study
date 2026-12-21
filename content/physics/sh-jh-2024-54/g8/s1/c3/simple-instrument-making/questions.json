@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c3-0019",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "吉他上弦越细，发出声音的音调越（　）\nA. 低　B. 高　C. 不变　D. 响度越小",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 细弦振动快。",
+      "L2 频率高音调高。",
+      "L3 弦越细振动频率越高，音调越高，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0020",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "排箫中较短的管子发出的音调较____。",
+    "answer": "高",
+    "scaffold_hints": [
+      "L1 空气柱短频率高。",
+      "L2 短管空气柱短振动快。",
+      "L3 短管内空气柱短，振动频率高，音调高。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0021",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用橡皮筋做土吉他，怎样使弹出的音调升高？说出两种方法。",
+    "answer": "缩短/绷紧",
+    "scaffold_hints": [
+      "L1 改变振动部分。",
+      "L2 短、紧则频率高。",
+      "L3 ①缩短橡皮筋振动部分的长度（如按住中间）；②把橡皮筋绷得更紧，都能提高频率、升高音调。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0022",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "探究弦粗细对音调的影响，应怎样设计实验？",
+    "answer": "控制变量",
+    "scaffold_hints": [
+      "L1 只变粗细。",
+      "L2 长短松紧材料相同。",
+      "L3 取长度、材料、松紧相同而粗细不同的几根弦，用同样大小的力拨动，比较音调高低；只改变粗细这一因素。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0023",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "制作一支能吹出不同音调的吸管排箫，说明原理。",
+    "answer": "不同长度空气柱",
+    "scaffold_hints": [
+      "L1 空气柱长度决定音调。",
+      "L2 长管低音短管高音。",
+      "L3 取多根不同长度吸管，一端封口，按长度排列 glued 成排箫；吹气时各管空气柱长度不同，振动频率不同，发出不同音调。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0024",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "自制乐器调音时音总偏低，应如何调整？",
+    "answer": "缩短/绷紧",
+    "scaffold_hints": [
+      "L1 音调偏低即频率不足。",
+      "L2 提高振动频率。",
+      "L3 音调偏低说明振动频率偏小：弦乐器把弦绷紧或缩短振动部分；管乐器剪短管子，使频率升高。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

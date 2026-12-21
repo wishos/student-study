@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g9a-c2-kp02",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "chapter": "28 相似三角形",
+  "title": "相似三角形的判定",
+  "prerequisites": [
+    "math-sh2024-g9a-c2-kp01",
+    "math-sh2024-g7b-c3-kp04"
+  ],
+  "difficulty": 4,
+  "cognitive_level": "应用",
+  "tags": [
+    "相似三角形",
+    "判定"
+  ],
+  "source": "沪教版（五四制·2024）九上 28.2 相似三角形"
+}

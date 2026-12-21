@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g6b-c2-kp03",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 2,
+  "chapter": "6 圆与扇形",
+  "title": "圆的面积",
+  "prerequisites": [
+    "math-sh2024-g6b-c2-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "圆",
+    "面积",
+    "转化"
+  ],
+  "source": "沪教版（五四制·2024）六下 6.2 圆与扇形的面积"
+}

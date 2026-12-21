@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8a-c3-003",
+    "kp_id": "math-sh2024-g8a-c3-kp02",
+    "wrong_pattern": "配方时只加不减，改变了等式",
+    "root_cause": "要保持等式成立",
+    "fix_strategy": "加上 (p/2)² 的同时要减去它，或在等式两边同时加。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c3-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g8a-c3-004",
+    "kp_id": "math-sh2024-g8a-c3-kp02",
+    "wrong_pattern": "开平方时只取一个解",
+    "root_cause": "应有正负两解",
+    "fix_strategy": "(x+1)²=4 → x+1=±2，有两个解 x=1 或 x=−3。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c3-0009"
+    ]
+  }
+]

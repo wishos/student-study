@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c1-0007",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "完成换算：2 min＝____ s，1.5 h＝____ min。",
+    "answer": "120；90",
+    "scaffold_hints": [
+      "L1 按60进率换算。",
+      "L2 大单位化小单位乘进率。",
+      "L3 2×60=120 s；1.5×60=90 min。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c1-0008",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "单摆摆动20次用时40 s，其周期为____ s。",
+    "answer": "2",
+    "scaffold_hints": [
+      "L1 周期是一次摆动的时间。",
+      "L2 用总时间除以次数。",
+      "L3 T=t/n=40/20=2 s。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c1-0009",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "关于误差，下列说法正确的是（　）\nA. 误差就是错误　B. 多次测量取平均可减小误差　C. 误差可以避免　D. 工具越精确误差越大",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 误差与错误不同。",
+      "L2 误差只能减小不能消灭。",
+      "L3 误差不是错误，不可避免；多次测量取平均是减小误差的常用方法。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c1-0010",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "停表小盘指针在3与4之间且过半格，大盘指针指在12 s处，读数为多少？",
+    "answer": "3 min 42 s（即222 s）",
+    "scaffold_hints": [
+      "L1 小盘过半格要加30 s。",
+      "L2 大盘应读30~60 s。",
+      "L3 小盘过半说明已过3.5 min，大盘读42 s（12+30），总时间=3×60+42=222 s。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c1-0011",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "某摆摆动30次，秒表读数为60.0 s。求周期；若只测1次，误差会怎样？",
+    "answer": "2.0 s；误差变大",
+    "scaffold_hints": [
+      "L1 先算周期。",
+      "L2 累积法减小误差。",
+      "L3 T=60.0/30=2.0 s。只测1次时起停反应时间占比大，相对误差明显增大，故用累积法。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c1-0012",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "设计实验测量心脏跳动一次的时间，写出做法与数据处理。",
+    "answer": "测多次取平均",
+    "scaffold_hints": [
+      "L1 单次太短不便测。",
+      "L2 测n次总时间求平均。",
+      "L3 用秒表测静息时脉搏跳动50次的总时间t，周期T=t/50；重复几次取平均，可减小计时误差。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g9a-c1-kp04",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "chapter": "27 二次函数",
+  "title": "待定系数法求二次函数表达式",
+  "prerequisites": [
+    "math-sh2024-g9a-c1-kp01",
+    "math-sh2024-g9a-c1-kp03"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "二次函数",
+    "待定系数法"
+  ],
+  "source": "沪教版（五四制·2024）九上 27.3 确定二次函数的表达式"
+}

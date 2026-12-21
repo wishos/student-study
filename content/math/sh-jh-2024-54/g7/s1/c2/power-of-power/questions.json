@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c2-0008",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "(a³)²=____。",
+    "answer": "a⁶",
+    "scaffold_hints": [
+      "L1 幂的乘方指数怎么变？",
+      "L2 3×2=6。",
+      "L3 (a³)²=a³ˣ²=a⁶。幂的乘方，指数相乘。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0009",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "(ab)⁴=____。",
+    "answer": "a⁴b⁴",
+    "scaffold_hints": [
+      "L1 积的乘方分给每个因数。",
+      "L2 a⁴b⁴。",
+      "L3 (ab)⁴=a⁴b⁴。积的乘方把指数分给每个因数。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0010",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "计算 (2x)³ 正确的是（　）\nA. 2x³　B. 6x³　C. 8x³　D. 8x",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 系数 2 也要立方。",
+      "L2 2³x³=8x³。",
+      "L3 (2x)³=2³·x³=8x³。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0011",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "计算：(−3a²b)²。",
+    "answer": "9a⁴b²",
+    "scaffold_hints": [
+      "L1 每个因数都要平方。",
+      "L2 (−3)²·(a²)²·b²=9a⁴b²。",
+      "L3 (−3a²b)²=(−3)²·(a²)²·b²=9·a⁴·b²=9a⁴b²。注意 (−3)²=9，负号平方变正。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0012",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "计算：(x²)³·x⁴。",
+    "answer": "x¹⁰",
+    "scaffold_hints": [
+      "L1 先算乘方再算乘法。",
+      "L2 (x²)³=x⁶，x⁶·x⁴=x¹⁰。",
+      "L3 先算幂的乘方：(x²)³=x⁶；再算同底数幂乘法：x⁶·x⁴=x⁶⁺⁴=x¹⁰。混合运算要注意顺序。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0013",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若 (aᵐ)³=a¹²，则 m=____。",
+    "answer": "4",
+    "scaffold_hints": [
+      "L1 指数相乘等于 12。",
+      "L2 3m=12，m=4。",
+      "L3 由 (aᵐ)³=a³ᵐ=a¹² 得 3m=12，m=4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c2-0014",
+    "kp_ids": [
+      "math-sh2024-g7a-c2-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "一个正方体棱长为 2a²，求它的体积（用幂的形式表示）。",
+    "answer": "(2a²)³=8a⁶",
+    "scaffold_hints": [
+      "L1 正方体体积=棱长³。",
+      "L2 (2a²)³=2³·(a²)³=8a⁶。",
+      "L3 正方体体积=棱长³=(2a²)³=2³·(a²)³=8a⁶。这里同时用到积的乘方和幂的乘方。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

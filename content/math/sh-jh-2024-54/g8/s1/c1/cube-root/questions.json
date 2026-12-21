@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8a-c1-0008",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "27 的立方根是____。",
+    "answer": "3",
+    "scaffold_hints": [
+      "L1 ∛27。",
+      "L2 ∛27=3。",
+      "L3 因为 3³=27，所以 ∛27=3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0009",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "∛(−8)=____。",
+    "answer": "−2",
+    "scaffold_hints": [
+      "L1 负数立方根。",
+      "L2 (−2)³=−8。",
+      "L3 因为 (−2)³=−8，所以 ∛(−8)=−2。负数有立方根。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0010",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "−64 的立方根是（　）\nA. −4　B. 4　C. ±4　D. 不存在",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 ∛(−64)。",
+      "L2 (−4)³=−64。",
+      "L3 因为 (−4)³=−64，所以 ∛(−64)=−4。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0011",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "求 125 的立方根。",
+    "answer": "5",
+    "scaffold_hints": [
+      "L1 谁立方得 125？",
+      "L2 5³=125。",
+      "L3 因为 5³=125，所以 ∛125=5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0012",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若 x³=−27，则 x=____。",
+    "answer": "−3",
+    "scaffold_hints": [
+      "L1 立方根唯一。",
+      "L2 x=−3。",
+      "L3 x³=−27，x=∛(−27)=−3。立方根只有一个解。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0013",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "计算：∛8 + ∛(−1)。",
+    "answer": "1",
+    "scaffold_hints": [
+      "L1 分别求立方根。",
+      "L2 2+(−1)=1。",
+      "L3 ∛8=2，∛(−1)=−1，所以 ∛8+∛(−1)=2−1=1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0014",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "一个正方体铁块的体积是 216 cm³，求它的棱长。",
+    "answer": "6 cm",
+    "scaffold_hints": [
+      "L1 棱长=∛体积。",
+      "L2 ∛216=6。",
+      "L3 正方体体积=棱长³，棱长=∛216=6 cm（因为 6³=216）。答：棱长 6 cm。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

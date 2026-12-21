@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c1-005",
+    "kp_id": "math-sh2024-g7a-c1-kp03",
+    "wrong_pattern": "把 3a 与 3a² 当成同类项合并",
+    "root_cause": "只看字母相同，忽略指数",
+    "fix_strategy": "同类项要求字母 AND 指数都相同。3a 与 3a² 指数不同，不是同类项，不能合并。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c1-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c1-006",
+    "kp_id": "math-sh2024-g7a-c1-kp03",
+    "wrong_pattern": "合并 3x+2y 得 5xy 或 5x",
+    "root_cause": "不同类项强行合并",
+    "fix_strategy": "x 与 y 字母不同，不能合并，结果仍是 3x+2y。只有同类项才合并。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c1-0016"
+    ]
+  }
+]

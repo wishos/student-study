@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c3-009",
+    "kp_id": "physics-sh2024-g8b-c3-kp05",
+    "wrong_pattern": "认为机械效率可以等于或大于100%",
+    "root_cause": "忽略额外功",
+    "fix_strategy": "总有额外功，η恒小于1",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c3-0028"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c3-010",
+    "kp_id": "physics-sh2024-g8b-c3-kp05",
+    "wrong_pattern": "把总功当成有用功",
+    "root_cause": "分清三种功",
+    "fix_strategy": "总功是有用功与额外功之和",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c3-0027"
+    ]
+  }
+]

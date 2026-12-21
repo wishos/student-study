@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c5-001",
+    "kp_id": "math-sh2024-g7a-c5-kp01",
+    "wrong_pattern": "认为平移后图形会变大或变形",
+    "root_cause": "平移是全等变换",
+    "fix_strategy": "平移只挪位置，形状大小完全不变，前后图形全等。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c5-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c5-002",
+    "kp_id": "math-sh2024-g7a-c5-kp01",
+    "wrong_pattern": "混淆平移的方向与距离",
+    "root_cause": "两要素不清",
+    "fix_strategy": "平移必须说清'向哪个方向'、'移动多远'。如向右平移 3 cm。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c5-0002"
+    ]
+  }
+]

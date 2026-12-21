@@ -1,0 +1,19 @@
+{
+  "id": "math-sh2024-g6b-c1-kp03",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 2,
+  "chapter": "5 比与比例",
+  "title": "百分数的意义与互化",
+  "prerequisites": [
+    "math-sh2024-g6b-c1-kp01"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "百分数",
+    "互化"
+  ],
+  "source": "沪教版（五四制·2024）六下 5.2 百分数"
+}

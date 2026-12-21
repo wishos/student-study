@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7b-c1-003",
+    "kp_id": "math-sh2024-g7b-c1-kp02",
+    "wrong_pattern": "系数化为 1 时系数为负却没变号",
+    "root_cause": "最常见错误",
+    "fix_strategy": "最后一步先看系数正负：负就变号。养成检查习惯。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c1-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g7b-c1-004",
+    "kp_id": "math-sh2024-g7b-c1-kp02",
+    "wrong_pattern": "移项时不等号方向改变",
+    "root_cause": "移项属于加减，不变号",
+    "fix_strategy": "移项本质是两边同加减，方向不变。只有乘除负数才变号。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c1-0009"
+    ]
+  }
+]

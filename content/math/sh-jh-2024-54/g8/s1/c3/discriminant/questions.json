@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8a-c3-0022",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "当 Δ____0 时，方程有两个不相等的实数根。",
+    "answer": ">",
+    "scaffold_hints": [
+      "L1 判别式与根。",
+      "L2 >。",
+      "L3 Δ>0 时有两个不相等的实数根。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0023",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "当 Δ=0 时，方程有____个相等的实数根。",
+    "answer": "两",
+    "scaffold_hints": [
+      "L1 重根。",
+      "L2 两个。",
+      "L3 Δ=0 时有两个相等的实数根（重根）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0024",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "方程 x²−2x+1=0 的根的情况是（　）\nA. 两不等实根　B. 两相等实根　C. 无实根　D. 无法判断",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 算 Δ。",
+      "L2 Δ=4−4=0，两相等实根。",
+      "L3 Δ=(−2)²−4×1×1=4−4=0，有两个相等的实数根（x=1）。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0025",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "判断方程 x²+x+1=0 的根的情况。",
+    "answer": "无实数根",
+    "scaffold_hints": [
+      "L1 算 Δ。",
+      "L2 Δ=1−4=−3<0。",
+      "L3 Δ=1²−4×1×1=1−4=−3<0，所以方程没有实数根。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0026",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "若方程 x²−4x+k=0 有两个相等的实数根，求 k。",
+    "answer": "k=4",
+    "scaffold_hints": [
+      "L1 Δ=0 列方程。",
+      "L2 16−4k=0，k=4。",
+      "L3 Δ=(−4)²−4×1×k=16−4k。两相等实根要求 Δ=0：16−4k=0，k=4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0027",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "方程 2x²+3x−1=0 的 Δ=____。",
+    "answer": "17",
+    "scaffold_hints": [
+      "L1 算判别式。",
+      "L2 9+8=17。",
+      "L3 Δ=3²−4×2×(−1)=9+8=17>0，有两个不等实根。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0028",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "若方程 x²−2x+k=0 有两个不相等的实数根，求 k 的取值范围。",
+    "answer": "k<1",
+    "scaffold_hints": [
+      "L1 Δ>0 列不等式。",
+      "L2 Δ=4−4k>0，k<1。",
+      "L3 Δ=(−2)²−4×1×k=4−4k。两不等实根要求 Δ>0：4−4k>0，解得 k<1。答：k<1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

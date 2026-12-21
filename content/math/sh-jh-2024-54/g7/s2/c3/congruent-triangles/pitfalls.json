@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7b-c3-005",
+    "kp_id": "math-sh2024-g7b-c3-kp03",
+    "wrong_pattern": "写全等式时对应顶点错位",
+    "root_cause": "顺序要对",
+    "fix_strategy": "ΔABC≌ΔDEF 表示 A↔D、B↔E、C↔F。写之前先确定对应关系。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c3-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g7b-c3-006",
+    "kp_id": "math-sh2024-g7b-c3-kp03",
+    "wrong_pattern": "由全等推出非对应边相等",
+    "root_cause": "只有对应元素相等",
+    "fix_strategy": "全等只保证对应边、对应角相等，非对应的元素不一定相等。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c3-0016"
+    ]
+  }
+]

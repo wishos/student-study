@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6a-c3-001",
+    "kp_id": "math-sh2024-g6a-c3-kp01",
+    "wrong_pattern": "把 3x+2 叫作方程",
+    "root_cause": "只看到未知数，忽略等式条件",
+    "fix_strategy": "3x+2 只是代数式；必须加等号，如 3x+2=8 才是方程。",
+    "countermeasure_q_ids": [
+      "q-math-g6a-c3-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g6a-c3-002",
+    "kp_id": "math-sh2024-g6a-c3-kp01",
+    "wrong_pattern": "不检验就宣称某数是方程的解",
+    "root_cause": "把'看起来合理'当成'代入成立'",
+    "fix_strategy": "把数值代回原方程两边分别计算，左右相等才是解。",
+    "countermeasure_q_ids": [
+      "q-math-g6a-c3-0003"
+    ]
+  }
+]

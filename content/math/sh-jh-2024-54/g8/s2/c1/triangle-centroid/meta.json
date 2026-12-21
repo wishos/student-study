@@ -1,0 +1,19 @@
+{
+  "id": "math-sh2024-g8b-c1-kp08",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "23 四边形",
+  "title": "三角形的重心",
+  "prerequisites": [
+    "math-sh2024-g8b-c1-kp07"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "重心",
+    "中线"
+  ],
+  "source": "沪教版（五四制·2024）八下 23.4 三角形的中位线与重心"
+}

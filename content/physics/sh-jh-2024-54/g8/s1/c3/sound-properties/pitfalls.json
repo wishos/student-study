@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c3-003",
+    "kp_id": "physics-sh2024-g8a-c3-kp02",
+    "wrong_pattern": "把“声音大”说成“音调高”",
+    "root_cause": "混淆响度与音调",
+    "fix_strategy": "大小指响度（振幅），尖细低沉指音调（频率）",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c3-0007"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c3-004",
+    "kp_id": "physics-sh2024-g8a-c3-kp02",
+    "wrong_pattern": "认为用力弹琴会改变音调",
+    "root_cause": "混淆振幅与频率",
+    "fix_strategy": "用力改变振幅即响度，音调由频率决定不变",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c3-0009"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c1-005",
+    "kp_id": "math-sh2024-g9a-c1-kp03",
+    "wrong_pattern": "对称轴公式漏掉负号",
+    "root_cause": "记成 x=b/2a",
+    "fix_strategy": "对称轴是 x=−b/(2a)，符号要看清。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c1-0013"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c1-006",
+    "kp_id": "math-sh2024-g9a-c1-kp03",
+    "wrong_pattern": "a<0 时说有最小值",
+    "root_cause": "开口向下有最大值",
+    "fix_strategy": "a<0 抛物线开口向下，顶点是最高点，函数有最大值。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c1-0014"
+    ]
+  }
+]

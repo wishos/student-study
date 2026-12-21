@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g6b-c4-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 2,
+  "chapter": "8 圆柱与圆锥",
+  "title": "圆柱的认识与表面积",
+  "prerequisites": [
+    "math-sh2024-g6b-c2-kp01",
+    "math-sh2024-g6b-c2-kp03"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "圆柱",
+    "表面积",
+    "侧面展开"
+  ],
+  "source": "沪教版（五四制·2024）六下 8.1 圆柱及其侧面展开图"
+}

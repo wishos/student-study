@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c4-003",
+    "kp_id": "math-sh2024-g7a-c4-kp02",
+    "wrong_pattern": "约分 (x²+x)/x 时约成 x²+1",
+    "root_cause": "只约掉部分项",
+    "fix_strategy": "要先分解：x²+x=x(x+1)，约去 x 得 x+1。约分是约去公'因式'，不是公'项'。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c4-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c4-004",
+    "kp_id": "math-sh2024-g7a-c4-kp02",
+    "wrong_pattern": "约分时忽略 C≠0 的条件",
+    "root_cause": "基本性质前提",
+    "fix_strategy": "约去 x 时要求 x≠0。若 x=0 原式无意义。约分要注明取值条件。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c4-0009"
+    ]
+  }
+]

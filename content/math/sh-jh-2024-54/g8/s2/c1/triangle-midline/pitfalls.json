@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8b-c1-013",
+    "kp_id": "math-sh2024-g8b-c1-kp07",
+    "wrong_pattern": "把中位线与中线混淆",
+    "root_cause": "中位线连接两边中点，中线连顶点与对边中点",
+    "fix_strategy": "中位线两端都是边的中点；中线一端是顶点、一端是对边中点。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c1-0043"
+    ]
+  },
+  {
+    "id": "pf-math-g8b-c1-014",
+    "kp_id": "math-sh2024-g8b-c1-kp07",
+    "wrong_pattern": "中位线长度关系写成等于第三边",
+    "root_cause": "应等于第三边的一半",
+    "fix_strategy": "中位线=第三边÷2，不是等于第三边。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c1-0044"
+    ]
+  }
+]

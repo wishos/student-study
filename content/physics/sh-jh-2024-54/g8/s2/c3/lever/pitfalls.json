@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c3-001",
+    "kp_id": "physics-sh2024-g8b-c3-kp01",
+    "wrong_pattern": "把力臂当成支点到作用点的长度",
+    "root_cause": "力臂是到作用线垂距",
+    "fix_strategy": "从支点向力的作用线作垂线，垂线段长才是力臂",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c3-0004"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c3-002",
+    "kp_id": "physics-sh2024-g8b-c3-kp01",
+    "wrong_pattern": "认为费力杠杆没有用",
+    "root_cause": "费力但省距离",
+    "fix_strategy": "费力杠杆省距离（如镊子、筷子），有实际应用",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c3-0005"
+    ]
+  }
+]

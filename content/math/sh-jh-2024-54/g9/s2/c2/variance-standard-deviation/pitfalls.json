@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9b-c2-007",
+    "kp_id": "math-sh2024-g9b-c2-kp04",
+    "wrong_pattern": "直接用 x−x̄ 求平均",
+    "root_cause": "正负会抵消",
+    "fix_strategy": "必须先平方再求平均。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c2-0019"
+    ]
+  },
+  {
+    "id": "pf-math-g9b-c2-008",
+    "kp_id": "math-sh2024-g9b-c2-kp04",
+    "wrong_pattern": "方差与标准差单位混淆",
+    "root_cause": "标准差同原单位",
+    "fix_strategy": "标准差是方差的算术平方根，与原数据同单位。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c2-0020"
+    ]
+  }
+]

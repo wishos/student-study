@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9a-c4-0013",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "由三视图还原几何体时，通常先确定（　）\nA. 颜色　B. 俯视图的底面布局　C. 材料　D. 标题",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 还原步骤。",
+      "L2 底面布局。",
+      "L3 俯视图反映物体的平面布局，是还原的第一步。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c4-0014",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "三视图包括主视图、左视图和____视图。",
+    "answer": "俯",
+    "scaffold_hints": [
+      "L1 基本定义。",
+      "L2 俯。",
+      "L3 三视图为主视图、左视图、俯视图。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c4-0015",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "用小正方体搭模型时，俯视图决定各位置的____。",
+    "answer": "个数与排列",
+    "scaffold_hints": [
+      "L1 底面布局。",
+      "L2 个数与排列。",
+      "L3 俯视图给出底面上哪些位置有小正方体。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c4-0016",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "某几何体俯视图是 2×2 方格，主视图两列高度均为 2，至少需要多少个小正方体？",
+    "answer": "8",
+    "scaffold_hints": [
+      "L1 每层 4 个，两层。",
+      "L2 2×2×2。",
+      "L3 俯视图 2×2 表明底面 4 个位置；主视图两列高均为 2，至少两层，共 4×2=8 个。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c4-0017",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "由三视图制作模型后，怎样检验模型是否正确？",
+    "answer": "重新画出三视图并与原图逐一对照",
+    "scaffold_hints": [
+      "L1 闭环验证。",
+      "L2 再画三视图。",
+      "L3 从正面、左面、上面重新观察模型并画三视图，与原三视图逐项比较，一致才正确。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c4-0018",
+    "kp_ids": [
+      "math-sh2024-g9a-c4-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "用橡皮泥制作一个主视图为三角形、俯视图为圆的模型，可以是什么形状？",
+    "answer": "圆锥",
+    "scaffold_hints": [
+      "L1 联想常见几何体。",
+      "L2 圆锥正面看三角形，上面看圆。",
+      "L3 圆锥从正面看是三角形，从上面看是圆，符合两个视图要求。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

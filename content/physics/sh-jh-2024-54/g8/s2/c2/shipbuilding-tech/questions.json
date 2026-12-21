@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c2-0019",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "钢铁轮船能浮在水面，主要因为（　）\nA. 钢铁密度小于水　B. 做成空心增大排开水体积　C. 船很重　D. 水的浮力消失",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 空心结构。",
+      "L2 增大V排增大浮力。",
+      "L3 钢铁密度大于水，但做成空心可增大排开水体积从而增大浮力，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0020",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "轮船满载时排开水的质量叫做船的____。",
+    "answer": "排水量",
+    "scaffold_hints": [
+      "L1 记住术语。",
+      "L2 反映船的大小。",
+      "L3 轮船满载时排开水的质量叫排水量，等于船和货物的总质量。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0021",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "轮船从长江驶入大海，是浮起一些还是下沉一些？为什么？",
+    "answer": "浮起一些",
+    "scaffold_hints": [
+      "L1 漂浮时浮力等于重力不变。",
+      "L2 海水密度大所需V排小。",
+      "L3 轮船始终漂浮F浮=G不变，海水密度大于江水，由V排=F浮/(ρg)知在海水中排开体积更小，故船浮起一些。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0022",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "轮船装货后吃水深度如何变化？为什么？",
+    "answer": "变深",
+    "scaffold_hints": [
+      "L1 载重增大。",
+      "L2 需排更多水。",
+      "L3 装货后船的总重增大，漂浮需浮力增大，由F浮=ρgV排知V排要增大，船浸入水中体积变大，吃水变深。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0023",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "用橡皮泥设计一个小船，使它尽量多载重物，说明依据。",
+    "answer": "做成空心增大V排",
+    "scaffold_hints": [
+      "L1 同质量橡皮泥。",
+      "L2 空心增大排水体积。",
+      "L3 把橡皮泥捏成空心船形而非实心团，增大排开水体积V排，可获得更大浮力F浮=ρ水gV排，从而承载更多重物。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0024",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "简述我国造船技术从古至今在利用浮力上的进步。",
+    "answer": "独木舟到空心巨轮",
+    "scaffold_hints": [
+      "L1 浮力原理应用深化。",
+      "L2 材料与结构进步。",
+      "L3 从独木舟、木帆船到钢铁空心巨轮、潜水艇、航母，核心是越来越善于通过空心结构和浮力调控获得所需浮力，材料与制造工艺不断进步。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7b-c3-0001",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "三角形任意两边之和____第三边。",
+    "answer": "大于",
+    "scaffold_hints": [
+      "L1 三边关系。",
+      "L2 大于。",
+      "L3 三角形任意两边之和大于第三边。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0002",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列三条线段能组成三角形的是（　）\nA. 2,3,5　B. 2,3,6　C. 3,4,5　D. 1,2,4",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 较短两边和是否大于最长边。",
+      "L2 3+4=7>5，可以。",
+      "L3 A:2+3=5（等于，不行）；B:2+3=5<6（不行）；C:3+4=7>5（可以）；D:1+2=3<4（不行）。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0003",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "三角形两边长为 3 和 5，第三边 x 的取值范围是____。",
+    "answer": "2<x<8",
+    "scaffold_hints": [
+      "L1 用三边关系。",
+      "L2 5−3<x<5+3，即 2<x<8。",
+      "L3 由三边关系：5−3<x<5+3，即 2<x<8。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0004",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "等腰三角形两边长为 4 和 9，求它的周长。",
+    "answer": "22",
+    "scaffold_hints": [
+      "L1 分情况讨论哪条是腰。",
+      "L2 若腰 4：4+4=8<9 不行；腰 9：9+9>4 行，周长 9+9+4=22。",
+      "L3 若腰为 4，则三边 4,4,9，4+4=8<9，不能组成三角形。若腰为 9，三边 9,9,4，满足条件。所以周长=9+9+4=22。等腰三角形题要分类讨论并检验三边关系。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0005",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "三角形两边长为 5 和 12，第三边最长整数是____。",
+    "answer": "16",
+    "scaffold_hints": [
+      "L1 先求范围再取整。",
+      "L2 12−5=7<x<17，最大整数 16。",
+      "L3 第三边 x 满足 7<x<17，最长整数是 16。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0006",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "判断：长为 a、b、c 的三条线段，若 a+b>c，一定能组成三角形。对吗？",
+    "answer": "不对",
+    "scaffold_hints": [
+      "L1 只查一个不等式够吗？",
+      "L2 还要检查其他两边组合。",
+      "L3 不对。三边关系要求任意两边之和都大于第三边。只验证 a+b>c 不够，还需 a+c>b、b+c>a。若已知 c 是最长边，则只需验证 a+b>c。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0007",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "用长 10 cm 的铁丝围成一个三角形，其中一边长 3 cm，另外两边都是整数，求另两边的长。",
+    "answer": "4 cm 和 3 cm（或 3 和 4）等多种；如 3,3,4",
+    "scaffold_hints": [
+      "L1 周长固定，用三边关系约束。",
+      "L2 另两边和=7，差<3。设 x≤y，x+y=7，y−x<3，可取 (3,4)。",
+      "L3 周长 10，一边 3，另两边和为 7。设另两边为 x、y（x≤y），x+y=7。需满足 x+3>y，即 x+(3)>7−x，2x>4，x>2；且 y−x<3。整数解如 x=3,y=4：3+3>4 ✓。所以另两边可为 3 cm 和 4 cm。（还有 x=4? 不行因 x≤y。）答：例如 3 cm、4 cm。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

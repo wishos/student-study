@@ -1,0 +1,21 @@
+{
+  "id": "physics-sh2024-g8b-c4-kp02",
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "9 物态变化",
+  "title": "汽化和液化",
+  "prerequisites": [
+    "physics-sh2024-g8b-c4-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "汽化",
+    "蒸发",
+    "沸腾",
+    "液化"
+  ],
+  "source": "沪科版（五四制·2024）八下 9.2 汽化和液化"
+}

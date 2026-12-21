@@ -1,0 +1,19 @@
+{
+  "id": "physics-sh2024-g8b-c4-kp01",
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "9 物态变化",
+  "title": "温度",
+  "prerequisites": [],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "温度",
+    "温度计",
+    "摄氏温标",
+    "体温计"
+  ],
+  "source": "沪科版（五四制·2024）八下 9.1 温度"
+}

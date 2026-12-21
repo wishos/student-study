@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9b-c1-001",
+    "kp_id": "math-sh2024-g9b-c1-kp01",
+    "wrong_pattern": "只给圆心就认为圆确定",
+    "root_cause": "缺少半径",
+    "fix_strategy": "确定圆还需要半径或圆上一点。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c1-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g9b-c1-002",
+    "kp_id": "math-sh2024-g9b-c1-kp01",
+    "wrong_pattern": "把 d>r 说成在圆内",
+    "root_cause": "方向记反",
+    "fix_strategy": "d 是点到圆心的距离，d>r 表示在圆外。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c1-0002"
+    ]
+  }
+]

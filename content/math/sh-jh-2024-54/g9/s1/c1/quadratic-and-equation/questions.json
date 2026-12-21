@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9a-c1-0025",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp05"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "抛物线 y=x²−2x+1 与 x 轴交点个数是（　）\nA. 0　B. 1　C. 2　D. 3",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 算判别式。",
+      "L2 Δ=4−4=0。",
+      "L3 Δ=0，抛物线与 x 轴只有一个交点（相切）。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0026",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "抛物线 y=ax²+bx+c 与 x 轴交点横坐标就是方程____的实根。",
+    "answer": "ax²+bx+c=0",
+    "scaffold_hints": [
+      "L1 令 y=0。",
+      "L2 ax²+bx+c=0。",
+      "L3 令 y=0 即得 ax²+bx+c=0，其根就是交点横坐标。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0027",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若 Δ=b²−4ac<0，抛物线与 x 轴有____个交点。",
+    "answer": "0",
+    "scaffold_hints": [
+      "L1 判别式符号。",
+      "L2 无实根。",
+      "L3 Δ<0 时方程无实数根，抛物线与 x 轴没有交点。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0028",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "判断 y=x²−4x+4 与 x 轴的位置关系。",
+    "answer": "相切于 (2,0)",
+    "scaffold_hints": [
+      "L1 算 Δ。",
+      "L2 Δ=16−16=0。",
+      "L3 Δ=0，方程有一个实根 x=2，抛物线与 x 轴相切于 (2,0)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0029",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "已知抛物线 y=x²−4x+m 与 x 轴有两个不同交点，求 m 的取值范围。",
+    "answer": "m<4",
+    "scaffold_hints": [
+      "L1 令 Δ>0。",
+      "L2 16−4m>0。",
+      "L3 Δ=(−4)²−4m=16−4m>0，解得 m<4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0030",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp05"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "二次函数 y=x²−2x−3 的图像在 x 轴上方时，x 的取值范围是什么？",
+    "answer": "x<−1 或 x>3",
+    "scaffold_hints": [
+      "L1 先求交点。",
+      "L2 根为 −1 和 3，开口向上。",
+      "L3 令 y=0 得 (x−3)(x+1)=0，根为 −1、3。抛物线开口向上，图像在 x 轴上方对应 x<−1 或 x>3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

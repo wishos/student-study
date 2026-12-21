@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c3-005",
+    "kp_id": "physics-sh2024-g8a-c3-kp03",
+    "wrong_pattern": "把B超说成利用声传递能量",
+    "root_cause": "混淆信息与能量",
+    "fix_strategy": "B超是获取图像信息，碎石才是利用能量",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c3-0013"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c3-006",
+    "kp_id": "physics-sh2024-g8a-c3-kp03",
+    "wrong_pattern": "戴耳塞说成在声源处减弱噪声",
+    "root_cause": "搞错控噪环节",
+    "fix_strategy": "戴耳塞是在人耳处减弱",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c3-0017"
+    ]
+  }
+]

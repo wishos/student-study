@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c1-0001",
+    "kp_ids": [
+      "math-sh2024-g7a-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "单项式 −5x 的系数是____，次数是____。",
+    "answer": "−5；1",
+    "scaffold_hints": [
+      "L1 系数含符号吗？字母的指数是多少？",
+      "L2 系数 −5；x=x¹ 次数 1。",
+      "L3 单项式的系数是数字因数含符号，−5x 的系数是 −5。次数是字母指数之和，x 的指数是 1，所以次数为 1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c1-0002",
+    "kp_ids": [
+      "math-sh2024-g7a-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "单项式 3a²b 的次数是____。",
+    "answer": "3",
+    "scaffold_hints": [
+      "L1 b 的指数是多少？",
+      "L2 a 指数 2，b 指数 1，和=3。",
+      "L3 3a²b 中 a 的指数是 2，b 的指数是 1（省略没写就是 1），次数=2+1=3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c1-0003",
+    "kp_ids": [
+      "math-sh2024-g7a-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列是单项式的是（　）\nA. x+1　B. 2/x　C. −3ab　D. a−b",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 单项式是数与字母的乘积。",
+      "L2 −3ab 是数与字母相乘。",
+      "L3 A、D 含加减（是多项式）；B 含 1/x（字母在分母，不是整式）；C 是数与字母的乘积，是单项式。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c1-0004",
+    "kp_ids": [
+      "math-sh2024-g7a-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "写出单项式 −2/3·x²y³ 的系数和次数。",
+    "answer": "系数 −2/3，次数 5",
+    "scaffold_hints": [
+      "L1 分数系数怎么算？指数怎么加？",
+      "L2 系数 −2/3；次数 2+3=5。",
+      "L3 系数是数字因数 −2/3（含负号）。次数是所有字母指数之和：x 指数 2，y 指数 3，共 5。答：系数 −2/3，次数 5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c1-0005",
+    "kp_ids": [
+      "math-sh2024-g7a-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "单项式 7 的次数是____。",
+    "answer": "0",
+    "scaffold_hints": [
+      "L1 单独的数是单项式吗？",
+      "L2 是，0 次。",
+      "L3 单独一个非零常数是单项式，不含字母，次数规定为 0。所以 7 是 0 次单项式。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c1-0006",
+    "kp_ids": [
+      "math-sh2024-g7a-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "若 −3xᵐy² 是 5 次单项式，求 m。",
+    "answer": "m=3",
+    "scaffold_hints": [
+      "L1 次数是字母指数和。",
+      "L2 m+2=5，m=3。",
+      "L3 单项式 −3xᵐy² 的次数是 m+2。由题意 m+2=5，所以 m=3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c1-0007",
+    "kp_ids": [
+      "math-sh2024-g7a-c1-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "用单项式表示：一个长方体长 a、宽 b、高 c，它的体积是____，这个单项式的次数是____。",
+    "answer": "abc；3",
+    "scaffold_hints": [
+      "L1 长方体体积怎么算？",
+      "L2 V=abc；次数 1+1+1=3。",
+      "L3 长方体体积=长×宽×高=abc。这是单项式，各字母指数都是 1，次数=1+1+1=3。答：体积 abc，次数 3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

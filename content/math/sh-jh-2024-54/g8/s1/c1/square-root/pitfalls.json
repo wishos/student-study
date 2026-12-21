@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8a-c1-001",
+    "kp_id": "math-sh2024-g8a-c1-kp01",
+    "wrong_pattern": "把 √9 写成 ±3",
+    "root_cause": "混淆平方根与算术平方根",
+    "fix_strategy": "√9 是算术平方根，只等于 3。9 的平方根才是 ±3，写作 ±√9。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c1-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g8a-c1-002",
+    "kp_id": "math-sh2024-g8a-c1-kp01",
+    "wrong_pattern": "认为 √(−4)=−2",
+    "root_cause": "负数无平方根",
+    "fix_strategy": "在实数范围内负数没有平方根，√(−4) 无意义。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c1-0002"
+    ]
+  }
+]

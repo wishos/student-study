@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8b-c1-007",
+    "kp_id": "math-sh2024-g8b-c1-kp04",
+    "wrong_pattern": "认为矩形对角线垂直",
+    "root_cause": "矩形对角线相等但不一定垂直",
+    "fix_strategy": "矩形对角线相等且互相平分，但不一定垂直。菱形对角线才垂直。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c1-0022"
+    ]
+  },
+  {
+    "id": "pf-math-g8b-c1-008",
+    "kp_id": "math-sh2024-g8b-c1-kp04",
+    "wrong_pattern": "说矩形是特殊的菱形",
+    "root_cause": "矩形和菱形是不同方向的特殊化",
+    "fix_strategy": "矩形强调'直角'，菱形强调'等边'。正方形既是矩形又是菱形。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c1-0023"
+    ]
+  }
+]

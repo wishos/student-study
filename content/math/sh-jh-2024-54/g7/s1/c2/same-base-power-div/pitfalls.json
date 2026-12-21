@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c2-011",
+    "kp_id": "math-sh2024-g7a-c2-kp06",
+    "wrong_pattern": "a⁵÷a² 算成 a⁵÷² 或指数相加",
+    "root_cause": "与乘法法则混淆",
+    "fix_strategy": "除法指数相减：5−2=3。乘法才相加。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c2-0036"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c2-012",
+    "kp_id": "math-sh2024-g7a-c2-kp06",
+    "wrong_pattern": "认为 0⁰=1",
+    "root_cause": "忽略底数不为 0",
+    "fix_strategy": "a⁰=1 要求 a≠0。0⁰ 无意义。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c2-0037"
+    ]
+  }
+]

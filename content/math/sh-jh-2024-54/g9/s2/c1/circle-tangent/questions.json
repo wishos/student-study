@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9b-c1-0025",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp05"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "圆的切线与过切点的半径（　）\nA. 平行　B. 垂直　C. 重合　D. 成 45°",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 切线性质。",
+      "L2 垂直。",
+      "L3 切线垂直于过切点的半径。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0026",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "直线与圆只有一个公共点时，这条直线叫圆的____。",
+    "answer": "切线",
+    "scaffold_hints": [
+      "L1 定义。",
+      "L2 切线。",
+      "L3 只有一个公共点的直线是圆的切线。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0027",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "判定切线需要：经过半径外端且____这条半径。",
+    "answer": "垂直于",
+    "scaffold_hints": [
+      "L1 判定条件。",
+      "L2 垂直于。",
+      "L3 过半径外端并垂直于半径的直线是切线。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0028",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "圆半径 5，圆心到直线 l 距离 5，l 是切线吗？",
+    "answer": "是",
+    "scaffold_hints": [
+      "L1 d=r。",
+      "L2 d=5=r。",
+      "L3 圆心到直线距离等于半径，直线与圆相切，所以 l 是切线。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0029",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "AB 是圆 O 的直径，直线 l 过 B 且 l⊥AB，说明 l 是切线。",
+    "answer": "过半径外端且垂直半径",
+    "scaffold_hints": [
+      "L1 套判定。",
+      "L2 OB 是半径，l⊥OB 于 B。",
+      "L3 OB 是半径，B 是半径外端；l 过 B 且垂直 OB，所以 l 是圆 O 的切线。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0030",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp05"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "从圆外一点 P 引两条切线 PA、PB，切点为 A、B，若 PA=6，求 PB 并说明理由。",
+    "answer": "6；切线长相等",
+    "scaffold_hints": [
+      "L1 切线长定理。",
+      "L2 PA=PB。",
+      "L3 从圆外一点引圆的两条切线，切线长相等，所以 PB=PA=6。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

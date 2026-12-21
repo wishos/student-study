@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g9b-c3-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 2,
+  "chapter": "33 随机事件的概率",
+  "title": "随机事件",
+  "prerequisites": [
+    "math-sh2024-g6b-c3-kp01"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "必然事件",
+    "不可能事件",
+    "随机事件"
+  ],
+  "source": "沪教版（五四制·2024）九下 33.1 随机事件及其发生的可能性"
+}

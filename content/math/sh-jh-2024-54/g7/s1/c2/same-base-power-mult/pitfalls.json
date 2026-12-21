@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c2-001",
+    "kp_id": "math-sh2024-g7a-c2-kp01",
+    "wrong_pattern": "把 a²·a³ 算成 a⁶（指数相乘）",
+    "root_cause": "混淆幂的乘法与幂的乘方",
+    "fix_strategy": "展开验证：a²·a³=(aa)(aaa)=aaaaa=a⁵。指数相加。乘方 (a²)³ 才是指数相乘。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c2-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c2-002",
+    "kp_id": "math-sh2024-g7a-c2-kp01",
+    "wrong_pattern": "底数不同也套用法则，如 a²·b³=a⁵",
+    "root_cause": "忽略'同底数'前提",
+    "fix_strategy": "法则要求底数相同。a²·b³ 底数不同，不能合并，保持原式。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c2-0002"
+    ]
+  }
+]

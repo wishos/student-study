@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c4-009",
+    "kp_id": "math-sh2024-g7a-c4-kp05",
+    "wrong_pattern": "解完分式方程不检验，把增根当解",
+    "root_cause": "忽视增根",
+    "fix_strategy": "每次解完必须代入最简公分母检验：公分母=0 的是增根，舍去。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c4-0029"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c4-010",
+    "kp_id": "math-sh2024-g7a-c4-kp05",
+    "wrong_pattern": "去分母时常数项或某项漏乘公分母",
+    "root_cause": "等式性质用错",
+    "fix_strategy": "两边每一项都要乘公分母，包括不含分母的项。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c4-0030"
+    ]
+  }
+]

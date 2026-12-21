@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c4-0022",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "1/x+1/y=____。",
+    "answer": "(x+y)/(xy)",
+    "scaffold_hints": [
+      "L1 先通分。",
+      "L2 公分母 xy，得 y/(xy)+x/(xy)。",
+      "L3 1/x+1/y=y/(xy)+x/(xy)=(x+y)/(xy)。异分母先通分。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0023",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "同分母分式相加：a/c+b/c=____。",
+    "answer": "(a+b)/c",
+    "scaffold_hints": [
+      "L1 分母不变。",
+      "L2 (a+b)/c。",
+      "L3 同分母分式相加，分母不变，分子相加：a/c+b/c=(a+b)/c。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0024",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "2/x+3/x 等于（　）\nA. 5/(2x)　B. 5/x　C. 6/x　D. 5/x²",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 同分母直接加分子。",
+      "L2 2+3=5，分母 x 不变。",
+      "L3 2/x+3/x=(2+3)/x=5/x。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0025",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "计算：1/(x−1) − 1/(x+1)。",
+    "answer": "2/(x²−1)",
+    "scaffold_hints": [
+      "L1 公分母是 (x−1)(x+1)。",
+      "L2 [(x+1)−(x−1)]/(x²−1)=2/(x²−1)。",
+      "L3 通分：公分母 (x−1)(x+1)=x²−1。1/(x−1)=(x+1)/(x²−1)，1/(x+1)=(x−1)/(x²−1)。相减=[(x+1)−(x−1)]/(x²−1)=2/(x²−1)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0026",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "计算：(x/(x+1)) + (1/(x+1))。",
+    "answer": "1",
+    "scaffold_hints": [
+      "L1 同分母。",
+      "L2 (x+1)/(x+1)=1。",
+      "L3 分母相同，分子相加：(x+1)/(x+1)=1（x≠−1）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0027",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "分式 1/(2x) 与 1/(3x²) 的最简公分母是____。",
+    "answer": "6x²",
+    "scaffold_hints": [
+      "L1 系数取最小公倍数，字母取最高次。",
+      "L2 lcm(2,3)=6，x 最高次 x²。",
+      "L3 最简公分母：系数 2 与 3 的最小公倍数是 6，字母 x 的最高次幂是 x²，所以公分母是 6x²。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0028",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "一项工程甲独立完成需 x 天，乙需 y 天。两人合作一天完成工程的几分之几？",
+    "answer": "1/x+1/y=(x+y)/(xy)",
+    "scaffold_hints": [
+      "L1 甲一天完成 1/x，乙一天完成 1/y。",
+      "L2 合作=(1/x+1/y)=(x+y)/(xy)。",
+      "L3 甲一天完成工程的 1/x，乙完成 1/y。合作一天完成 1/x+1/y=(x+y)/(xy)。答：完成 (x+y)/(xy)。这是分式加法在工程问题中的应用。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

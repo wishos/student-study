@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9b-c2-009",
+    "kp_id": "math-sh2024-g9b-c2-kp05",
+    "wrong_pattern": "把频率当频数",
+    "root_cause": "频率是比例",
+    "fix_strategy": "频率=频数/总数，是 0 到 1 之间的比例。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c2-0025"
+    ]
+  },
+  {
+    "id": "pf-math-g9b-c2-010",
+    "kp_id": "math-sh2024-g9b-c2-kp05",
+    "wrong_pattern": "把直方图与条形图混淆",
+    "root_cause": "直方图区间连续",
+    "fix_strategy": "直方图横轴是连续区间，长方形相邻；条形图各类别分开。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c2-0026"
+    ]
+  }
+]

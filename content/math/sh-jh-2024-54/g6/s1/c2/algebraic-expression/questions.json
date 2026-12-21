@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g6a-c2-0008",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列各式中，是代数式的是（　）\nA. 3x+2=8　B. x=5　C. 3x−2　D. 2<3",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 看式子中是否含有等号或不等号。",
+      "L2 A、B 是等式，D 是不等式。",
+      "L3 代数式不含等号、不等号等关系符号。A、B 含等号，D 含小于号；只有 C：3x−2 是代数式。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0009",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "当 a=3 时，代数式 2a+1 的值为____。",
+    "answer": "7",
+    "scaffold_hints": [
+      "L1 把 a 换成 3。",
+      "L2 2×3+1=7。",
+      "L3 把 a=3 代入 2a+1，得 2×3+1=6+1=7。代入后按先乘后加的顺序计算。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0010",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "一件商品原价 m 元，打八折后的售价是____元。",
+    "answer": "0.8m",
+    "scaffold_hints": [
+      "L1 八折就是原价的 80%。",
+      "L2 售价=0.8×m=0.8m。",
+      "L3 打八折表示按原价的 80% 出售，80%=0.8，所以售价=0.8×m=0.8m（元）。也可写成 4m/5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0011",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "当 x=−2 时，求代数式 x²+2x−1 的值。",
+    "answer": "−1",
+    "scaffold_hints": [
+      "L1 负数代入要加括号。",
+      "L2 x²=(−2)²=4，2x=2×(−2)=−4。",
+      "L3 把 x=−2 代入，得 (−2)²+2×(−2)−1=4−4−1=−1。关键是 (−2)²=4，不能写成 −4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0012",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "当 a=1/2，b=−3 时，求代数式 2a−b² 的值。",
+    "answer": "−8",
+    "scaffold_hints": [
+      "L1 分别代入 a 和 b，b 是负数要加括号。",
+      "L2 2a=1，b²=(−3)²=9。",
+      "L3 2a−b²=2×(1/2)−(−3)²=1−9=−8。先算乘方再算减法，且 (−3)²=9。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0013",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若代数式 2x+3 的值为 11，则 x=____。",
+    "answer": "4",
+    "scaffold_hints": [
+      "L1 反过来解关于 x 的简单等式。",
+      "L2 2x=11−3=8，x=4。",
+      "L3 由题意 2x+3=11，移项得 2x=8，所以 x=4。验算：2×4+3=11，符合。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0014",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "梯形面积公式为 S=(a+b)h/2。当 a=3，b=5，h=4 时求 S；若高 h 增加 1，面积增加多少？",
+    "answer": "S=16；面积增加 4",
+    "scaffold_hints": [
+      "L1 先代入求原面积，再代入新高度。",
+      "L2 S=(3+5)×4/2=16；h=5 时 S=(3+5)×5/2=20。",
+      "L3 原面积 S=(3+5)×4÷2=16。高增加 1 后 h=5，新面积=(3+5)×5÷2=20。20−16=4，所以面积增加 4。也可直接看：h 每增加 1，面积增加 (a+b)/2=4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

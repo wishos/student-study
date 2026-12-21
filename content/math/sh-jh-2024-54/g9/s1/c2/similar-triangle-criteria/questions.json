@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9a-c2-0007",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "能判定 △ABC∽△DEF 的是（　）\nA. ∠A=∠D　B. ∠A=∠D，∠B=∠E　C. AB=DE　D. AB/DE=BC/EF",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 找两角。",
+      "L2 两角分别相等。",
+      "L3 B 给出两角分别相等，是相似判定。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0008",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "如果两个三角形有____角分别相等，那么它们相似。",
+    "answer": "两",
+    "scaffold_hints": [
+      "L1 AA 判定。",
+      "L2 两。",
+      "L3 两角分别相等的两个三角形相似。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0009",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若 AB/DE=BC/EF=AC/DF，则 △ABC____△DEF。",
+    "answer": "∽",
+    "scaffold_hints": [
+      "L1 三边成比例。",
+      "L2 相似。",
+      "L3 三边对应成比例的两个三角形相似，记作 ∽。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0010",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "△ABC 中 ∠A=50°，∠B=60°；△DEF 中 ∠D=50°，∠E=60°。两三角形相似吗？",
+    "answer": "相似",
+    "scaffold_hints": [
+      "L1 比较两角。",
+      "L2 ∠A=∠D，∠B=∠E。",
+      "L3 两角分别相等，所以 △ABC∽△DEF。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0011",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "AB=4，AC=6，DE=2，DF=3，且 ∠A=∠D，判断相似。",
+    "answer": "△ABC∽△DEF",
+    "scaffold_hints": [
+      "L1 两边成比例且夹角相等。",
+      "L2 4/2=6/3=2。",
+      "L3 AB/DE=AC/DF=2，且夹角 ∠A=∠D，所以两三角形相似。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0012",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "在 △ABC 中，D、E 分别在 AB、AC 上，DE∥BC，AD=3，AB=5，AE=4，求 AC。",
+    "answer": "20/3",
+    "scaffold_hints": [
+      "L1 平行得相似。",
+      "L2 AD/AB=AE/AC。",
+      "L3 DE∥BC，所以 △ADE∽△ABC，AD/AB=AE/AC，即 3/5=4/AC，AC=20/3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

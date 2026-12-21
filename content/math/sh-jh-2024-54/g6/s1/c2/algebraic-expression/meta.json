@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g6a-c2-kp02",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 1,
+  "chapter": "2 简单的代数式",
+  "title": "代数式与代数式的值",
+  "prerequisites": [
+    "math-sh2024-g6a-c2-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "代数式",
+    "代入求值",
+    "运算顺序"
+  ],
+  "source": "沪教版（五四制·2024）六上 2.2 代数式与代数式的值"
+}

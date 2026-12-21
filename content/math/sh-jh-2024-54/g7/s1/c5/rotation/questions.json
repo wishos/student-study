@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c5-0008",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "旋转由旋转中心、____和____三个要素确定。",
+    "answer": "旋转方向；旋转角",
+    "scaffold_hints": [
+      "L1 旋转的三要素。",
+      "L2 中心、方向、角。",
+      "L3 旋转由旋转中心、旋转方向和旋转角三个要素确定。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0009",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "旋转前后图形的形状和大小____（填'改变'或'不变'）。",
+    "answer": "不变",
+    "scaffold_hints": [
+      "L1 旋转是全等变换吗？",
+      "L2 不变。",
+      "L3 旋转是全等变换，前后图形形状大小都不变，只是位置和方向变了。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0010",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "钟表的分针从 12 转到 3，旋转角和方向是（　）\nA. 顺时针 90°　B. 逆时针 90°　C. 顺时针 180°　D. 逆时针 180°",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 分针正常转动方向。",
+      "L2 顺时针 90°。",
+      "L3 分针正常走时是顺时针，从 12 到 3 转过 1/4 圈=90°。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0011",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "点 P 绕点 O 顺时针旋转 60° 得到 P′。已知 OP=4 cm，求 OP′ 的长。",
+    "answer": "4 cm",
+    "scaffold_hints": [
+      "L1 旋转保持到中心距离。",
+      "L2 OP′=OP=4 cm。",
+      "L3 旋转中对应点到旋转中心距离相等，所以 OP′=OP=4 cm。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0012",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "将图形绕某点旋转 180°，这种旋转也叫作关于该点的____对称。",
+    "answer": "中心",
+    "scaffold_hints": [
+      "L1 旋转 180° 的别名。",
+      "L2 中心对称。",
+      "L3 绕某点旋转 180° 就是关于该点的中心对称。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0013",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "一个图形绕点 O 旋转 90° 后，再绕 O 同方向旋转 90°，合起来相当于绕 O 旋转多少度？",
+    "answer": "180°",
+    "scaffold_hints": [
+      "L1 旋转角可以相加。",
+      "L2 90°+90°=180°。",
+      "L3 同一旋转中心、同一方向的两次旋转，旋转角相加：90°+90°=180°。相当于一次旋转 180°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c5-0014",
+    "kp_ids": [
+      "math-sh2024-g7a-c5-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "正方形绕它的中心至少旋转多少度能与自身重合？",
+    "answer": "90°",
+    "scaffold_hints": [
+      "L1 正方形有几重旋转对称？",
+      "L2 4 重，360°÷4=90°。",
+      "L3 正方形绕中心旋转 90° 的整数倍都能与自身重合。最小旋转角是 360°÷4=90°。这叫旋转对称图形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c5-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

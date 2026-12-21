@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c2-003",
+    "kp_id": "math-sh2024-g7a-c2-kp02",
+    "wrong_pattern": "(a²)³ 算成 a⁵（指数相加）",
+    "root_cause": "与同底数幂乘法混淆",
+    "fix_strategy": "乘方是'重复相乘'：(a²)³=a²·a²·a²=a⁶，指数 2×3=6。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c2-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c2-004",
+    "kp_id": "math-sh2024-g7a-c2-kp02",
+    "wrong_pattern": "(2a)³ 算成 2a³，漏给系数 2 乘方",
+    "root_cause": "积的乘方没分给每个因数",
+    "fix_strategy": "(2a)³=2³·a³=8a³。每个因数都要乘方。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c2-0009"
+    ]
+  }
+]

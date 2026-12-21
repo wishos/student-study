@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9b-c3-005",
+    "kp_id": "math-sh2024-g9b-c3-kp03",
+    "wrong_pattern": "把一次频率当概率",
+    "root_cause": "样本量太小",
+    "fix_strategy": "少量试验的频率波动大，不能当概率。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c3-0013"
+    ]
+  },
+  {
+    "id": "pf-math-g9b-c3-006",
+    "kp_id": "math-sh2024-g9b-c3-kp03",
+    "wrong_pattern": "认为频率永远等于概率",
+    "root_cause": "只是估计",
+    "fix_strategy": "频率随试验变化，只是在大量试验时稳定于概率附近。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c3-0014"
+    ]
+  }
+]

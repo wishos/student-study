@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8a-c1-003",
+    "kp_id": "math-sh2024-g8a-c1-kp02",
+    "wrong_pattern": "认为 ∛(−8) 无意义",
+    "root_cause": "负数有立方根",
+    "fix_strategy": "∛(−8)=−2，因为 (−2)³=−8。负数有且只有一个立方根。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c1-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g8a-c1-004",
+    "kp_id": "math-sh2024-g8a-c1-kp02",
+    "wrong_pattern": "把立方根写成 ±",
+    "root_cause": "立方根唯一",
+    "fix_strategy": "立方根只有一个，不加 ±。∛27=3，不是 ±3。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c1-0009"
+    ]
+  }
+]

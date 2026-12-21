@@ -1,0 +1,19 @@
+{
+  "id": "math-sh2024-g8b-c1-kp05",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "23 四边形",
+  "title": "菱形",
+  "prerequisites": [
+    "math-sh2024-g8b-c1-kp03"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "菱形",
+    "特殊平行四边形"
+  ],
+  "source": "沪教版（五四制·2024）八下 23.3 矩形、菱形与正方形"
+}

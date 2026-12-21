@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8b-c1-001",
+    "kp_id": "math-sh2024-g8b-c1-kp01",
+    "wrong_pattern": "把四边形内角和算成 180°",
+    "root_cause": "与三角形混淆",
+    "fix_strategy": "四边形内角和 360°。用 (n−2)×180°，n=4 得 360°。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c1-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g8b-c1-002",
+    "kp_id": "math-sh2024-g8b-c1-kp01",
+    "wrong_pattern": "外角和也用 (n−2)×180°",
+    "root_cause": "外角和恒为 360°",
+    "fix_strategy": "任意多边形外角和都是 360°，与边数无关。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c1-0002"
+    ]
+  }
+]

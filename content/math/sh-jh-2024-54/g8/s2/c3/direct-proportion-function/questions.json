@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8b-c3-0008",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "正比例函数的一般形式是____（k≠0）。",
+    "answer": "y=kx",
+    "scaffold_hints": [
+      "L1 定义。",
+      "L2 y=kx。",
+      "L3 正比例函数形如 y=kx（k≠0）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0009",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "正比例函数 y=kx 的图像是过____的一条直线。",
+    "answer": "原点",
+    "scaffold_hints": [
+      "L1 图像特征。",
+      "L2 原点。",
+      "L3 正比例函数图像是过原点 (0,0) 的直线。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0010",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "正比例函数 y=2x 的图像经过（　）\nA. 一、三象限　B. 二、四象限　C. 一、二象限　D. 三、四象限",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 k=2>0。",
+      "L2 一、三象限。",
+      "L3 k=2>0，图像上升，经过一、三象限。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0011",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "正比例函数 y=−3x，y 随 x 增大怎样变化？",
+    "answer": "减小",
+    "scaffold_hints": [
+      "L1 k<0。",
+      "L2 k=−3<0，y 随 x 增大而减小。",
+      "L3 k=−3<0，直线下降，y 随 x 增大而减小，图像经过二、四象限。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0012",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "正比例函数图像经过点 (2,6)，求它的解析式。",
+    "answer": "y=3x",
+    "scaffold_hints": [
+      "L1 设 y=kx 代入求 k。",
+      "L2 6=2k，k=3。",
+      "L3 设 y=kx，代入 (2,6)：6=2k，k=3。所以解析式为 y=3x。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0013",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "正比例函数 y=kx 中，k 叫____。",
+    "answer": "比例系数",
+    "scaffold_hints": [
+      "L1 术语。",
+      "L2 比例系数。",
+      "L3 y=kx 中 k 叫比例系数。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0014",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "弹簧挂重物后伸长量与所挂质量成正比。挂 2 kg 伸长 3 cm，写出伸长量 y 与质量 x 的函数关系，并求挂 5 kg 时的伸长量。",
+    "answer": "y=1.5x；5 kg 时 7.5 cm",
+    "scaffold_hints": [
+      "L1 正比例函数建模。",
+      "L2 y=kx，3=2k，k=1.5；x=5 时 y=7.5。",
+      "L3 设 y=kx，由 x=2 时 y=3 得 k=1.5，所以 y=1.5x。挂 5 kg 时 y=1.5×5=7.5 cm。答：伸长 7.5 cm。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

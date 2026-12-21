@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6a-c4-003",
+    "kp_id": "math-sh2024-g6a-c4-kp02",
+    "wrong_pattern": "把 ∠AOB 的顶点说成 A",
+    "root_cause": "角的表示中顶点字母位置记错",
+    "fix_strategy": "∠AOB 中 O 在中间，O 才是顶点；A、B 是两条边上的点。",
+    "countermeasure_q_ids": [
+      "q-math-g6a-c4-0009"
+    ]
+  },
+  {
+    "id": "pf-math-g6a-c4-004",
+    "kp_id": "math-sh2024-g6a-c4-kp02",
+    "wrong_pattern": "认为角的两边画得越长，角就越大",
+    "root_cause": "混淆边的长度与张开程度",
+    "fix_strategy": "角的大小由两条射线张开的程度决定，射线无限延伸，画图长短不影响角度。",
+    "countermeasure_q_ids": [
+      "q-math-g6a-c4-0013"
+    ]
+  }
+]

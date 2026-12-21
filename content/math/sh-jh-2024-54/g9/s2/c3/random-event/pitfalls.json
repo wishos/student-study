@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9b-c3-001",
+    "kp_id": "math-sh2024-g9b-c3-kp01",
+    "wrong_pattern": "把可能性小当成不可能",
+    "root_cause": "概率大于 0 就可能",
+    "fix_strategy": "只要概率大于 0，事件仍有可能发生。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c3-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g9b-c3-002",
+    "kp_id": "math-sh2024-g9b-c3-kp01",
+    "wrong_pattern": "把随机事件概率写成 1",
+    "root_cause": "随机不是必然",
+    "fix_strategy": "随机事件概率满足 0<P<1。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c3-0002"
+    ]
+  }
+]

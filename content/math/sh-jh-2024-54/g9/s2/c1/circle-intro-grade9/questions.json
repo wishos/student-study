@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9b-c1-0001",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "确定一个圆需要（　）\nA. 圆心　B. 半径　C. 圆心和半径　D. 一条弦",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 圆的两要素。",
+      "L2 圆心和半径。",
+      "L3 圆心定位置，半径定大小，两者共同确定一个圆。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0002",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "点到圆心距离等于半径时，点在____。",
+    "answer": "圆上",
+    "scaffold_hints": [
+      "L1 比较 d 与 r。",
+      "L2 圆上。",
+      "L3 d=r 时点在圆上。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0003",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若 OP=5，圆半径 r=3，则点 P 在圆____。",
+    "answer": "外",
+    "scaffold_hints": [
+      "L1 5>3。",
+      "L2 外。",
+      "L3 d=5>r=3，所以点 P 在圆外。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0004",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "以 O 为圆心，过圆内一点 A 能否作出半径？",
+    "answer": "不能只凭 A，需 OA 延长交圆",
+    "scaffold_hints": [
+      "L1 理解半径端点在圆上。",
+      "L2 A 不在圆上。",
+      "L3 半径的一个端点必须在圆上；A 在圆内，OA 不是半径，需延长交圆于 B，OB 才是半径。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0005",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "点 P 到圆心 O 的距离为 4，圆半径为 4，判断 P 的位置。",
+    "answer": "在圆上",
+    "scaffold_hints": [
+      "L1 比较 d 与 r。",
+      "L2 d=r=4。",
+      "L3 OP=r=4，所以点 P 在圆上。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0006",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "半径为 5 的圆内一点 A 满足 OA=3，过 A 的最长弦与最短弦分别多长？",
+    "answer": "10 和 8",
+    "scaffold_hints": [
+      "L1 最长弦是直径，最短弦垂直于 OA。",
+      "L2 直径 10；最短弦=2√(25−9)=8。",
+      "L3 最长弦为直径 2r=10；最短弦过 A 且垂直 OA，半弦长=√(5²−3²)=4，弦长=8。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c2-005",
+    "kp_id": "math-sh2024-g9a-c2-kp03",
+    "wrong_pattern": "面积比也用相似比",
+    "root_cause": "面积是二维量",
+    "fix_strategy": "面积比等于相似比的平方。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c2-0013"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c2-006",
+    "kp_id": "math-sh2024-g9a-c2-kp03",
+    "wrong_pattern": "把周长比写成平方",
+    "root_cause": "周长是一维量",
+    "fix_strategy": "周长比等于相似比，不是平方。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c2-0014"
+    ]
+  }
+]

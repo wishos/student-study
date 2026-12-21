@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6a-c3-005",
+    "kp_id": "math-sh2024-g6a-c3-kp03",
+    "wrong_pattern": "设 x 时没有写清单位或对象",
+    "root_cause": "未知数含义模糊，列式张冠李戴",
+    "fix_strategy": "设句中写完整：'设小红有 x 本书'，而不是只写'设 x'。",
+    "countermeasure_q_ids": [
+      "q-math-g6a-c3-0020"
+    ]
+  },
+  {
+    "id": "pf-math-g6a-c3-006",
+    "kp_id": "math-sh2024-g6a-c3-kp03",
+    "wrong_pattern": "解出 x 后直接交卷，不检验实际意义",
+    "root_cause": "漏掉执行'检'这一步",
+    "fix_strategy": "把 x 代回等量关系验证，并检查是否为负数、小数等不合理结果。",
+    "countermeasure_q_ids": [
+      "q-math-g6a-c3-0021"
+    ]
+  }
+]

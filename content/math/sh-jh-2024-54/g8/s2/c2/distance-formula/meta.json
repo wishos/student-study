@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g8b-c2-kp02",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "24 平面直角坐标系",
+  "title": "两点间的距离公式",
+  "prerequisites": [
+    "math-sh2024-g8b-c2-kp01",
+    "math-sh2024-g8a-c4-kp03"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "坐标系",
+    "距离",
+    "勾股定理"
+  ],
+  "source": "沪教版（五四制·2024）八下 24.2 两点间的距离公式"
+}

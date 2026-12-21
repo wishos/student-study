@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6a-c2-005",
+    "kp_id": "math-sh2024-g6a-c2-kp03",
+    "wrong_pattern": "把 x²+1 或 2/x 当作一次式",
+    "root_cause": "只看有没有字母，没看字母的位置和次数",
+    "fix_strategy": "一次式中字母指数必须是 1 且不在分母里；x² 是二次，2/x 中字母在分母，都不是一次式。",
+    "countermeasure_q_ids": [
+      "q-math-g6a-c2-0016"
+    ]
+  },
+  {
+    "id": "pf-math-g6a-c2-006",
+    "kp_id": "math-sh2024-g6a-c2-kp03",
+    "wrong_pattern": "说 3x−2 的常数项是 2",
+    "root_cause": "漏掉项前面的符号",
+    "fix_strategy": "把式子看成 3x+(−2)，常数项是 −2；移项或代入时都要带符号。",
+    "countermeasure_q_ids": [
+      "q-math-g6a-c2-0015"
+    ]
+  }
+]

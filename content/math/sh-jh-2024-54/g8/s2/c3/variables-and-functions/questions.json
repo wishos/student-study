@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8b-c3-0001",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "在 s=60t 中，自变量是____，因变量是____。",
+    "answer": "t；s",
+    "scaffold_hints": [
+      "L1 谁主动变化。",
+      "L2 t 自变量，s 因变量。",
+      "L3 时间 t 主动变化，是自变量；路程 s 随 t 变化，是因变量。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0002",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "若 x 每取一个值，y 都有____确定的值对应，则 y 是 x 的函数。",
+    "answer": "唯一",
+    "scaffold_hints": [
+      "L1 函数定义。",
+      "L2 唯一。",
+      "L3 函数要求 x 的每一个值对应 y 的唯一确定的值。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0003",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列 y 是 x 的函数的是（　）\nA. y²=x　B. y=2x+1　C. x²+y²=1（y 不唯一）　D. y=±√x",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 找 y 唯一确定的。",
+      "L2 y=2x+1 中 y 唯一。",
+      "L3 A、C、D 中一个 x 对应两个 y，不是函数；B 中 y=2x+1 对每个 x 有唯一 y。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0004",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "正方形周长 C 与边长 a 的关系是 C=4a，指出自变量和因变量。",
+    "answer": "自变量 a，因变量 C",
+    "scaffold_hints": [
+      "L1 谁随谁变。",
+      "L2 边长 a 自变量，周长 C 因变量。",
+      "L3 边长 a 主动变化，是自变量；周长 C=4a 随 a 变化，是因变量，C 是 a 的函数。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0005",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "函数的三种表示方法是解析式法、列表法和____法。",
+    "answer": "图像",
+    "scaffold_hints": [
+      "L1 函数的表示。",
+      "L2 图像法。",
+      "L3 函数可用解析式、表格、图像三种方法表示。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0006",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "对于 y=3x−1，当 x=2 时，y=____。",
+    "answer": "5",
+    "scaffold_hints": [
+      "L1 代入求值。",
+      "L2 3×2−1=5。",
+      "L3 把 x=2 代入 y=3x−1 得 y=6−1=5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c3-0007",
+    "kp_ids": [
+      "math-sh2024-g8b-c3-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "某水库初始水量 100 万 m³，每天流入 2 万 m³。写出水量 W 与天数 t 的函数关系，并求 10 天后的水量。",
+    "answer": "W=100+2t；10 天后 120 万 m³",
+    "scaffold_hints": [
+      "L1 找变化规律。",
+      "L2 W=100+2t；t=10 时 W=120。",
+      "L3 水量 W=100+2t（万 m³），t 是自变量。10 天后 W=100+2×10=120 万 m³。这是函数在实际问题中的应用。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

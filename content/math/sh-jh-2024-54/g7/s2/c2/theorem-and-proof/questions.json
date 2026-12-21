@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7b-c2-0029",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "判断一件事情的语句叫____。",
+    "answer": "命题",
+    "scaffold_hints": [
+      "L1 命题的定义。",
+      "L2 命题。",
+      "L3 判断一件事情的语句叫命题，命题有真假之分。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0030",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "正确的命题叫____命题。",
+    "answer": "真",
+    "scaffold_hints": [
+      "L1 命题的真假。",
+      "L2 真命题。",
+      "L3 正确的命题叫真命题，错误的命题叫假命题。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0031",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp05"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列属于命题的是（　）\nA. 画一个圆　B. 今天天气好吗？　C. 对顶角相等　D. 请把门关上",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找能判断真假的语句。",
+      "L2 C 是判断句。",
+      "L3 A、D 是祈使句，B 是疑问句，都不是命题。C'对顶角相等'是判断语句且为真，是命题。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0032",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "写出命题'两直线平行，同位角相等'的题设和结论。",
+    "answer": "题设：两直线平行；结论：同位角相等",
+    "scaffold_hints": [
+      "L1 '若…则…'拆分。",
+      "L2 题设是条件，结论是推出的结果。",
+      "L3 题设：两直线平行；结论：同位角相等。命题一般由题设（已知条件）和结论（推出结果）两部分组成。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0033",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "判断命题'相等的角是对顶角'是真还是假，并举反例或说明。",
+    "answer": "假命题",
+    "scaffold_hints": [
+      "L1 找反例。",
+      "L2 反例：两个 30° 的角相等但不一定是对顶角。",
+      "L3 是假命题。反例：两个不同位置的 30° 角相等，但它们不是对顶角。对顶角一定相等，但相等的角不一定是对顶角（原命题的逆命题不真）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0034",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "经过证明为真的命题叫____，可作为进一步推理的依据。",
+    "answer": "定理",
+    "scaffold_hints": [
+      "L1 定理的定义。",
+      "L2 定理。",
+      "L3 经过逻辑证明为真的命题叫定理，定理可以作为以后证明的依据直接引用。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c2-0035",
+    "kp_ids": [
+      "math-sh2024-g7b-c2-kp05"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "小明说：'我量了三个三角形，内角和都是 180°，所以所有三角形内角和都是 180°。'他的说法对吗？为什么？",
+    "answer": "不对；测量不能代替证明",
+    "scaffold_hints": [
+      "L1 举例能否证明一般性结论？",
+      "L2 不能，需逻辑证明。",
+      "L3 小明的说法不严谨。测量几个例子只能说明这几个三角形内角和约为 180°（且有测量误差），不能证明所有三角形。要证明需依据平行线性质等进行严格的逻辑推理。举例不能代替证明。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c2-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

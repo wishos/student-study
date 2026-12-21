@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7b-c1-005",
+    "kp_id": "math-sh2024-g7b-c1-kp03",
+    "wrong_pattern": "把不等式组的解集取成并集而非交集",
+    "root_cause": "要取公共部分",
+    "fix_strategy": "不等式组要求同时满足所有不等式，取交集。画数轴找重叠部分。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c1-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g7b-c1-006",
+    "kp_id": "math-sh2024-g7b-c1-kp03",
+    "wrong_pattern": "x>3 与 x<2 认为有解",
+    "root_cause": "矛盾无解",
+    "fix_strategy": "x>3 与 x<2 没有公共部分，不等式组无解。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c1-0016"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g6b-c3-kp04",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 2,
+  "chapter": "7 可能性与统计图表",
+  "title": "百分数的统计意义",
+  "prerequisites": [
+    "math-sh2024-g6b-c1-kp03",
+    "math-sh2024-g6b-c3-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "百分数",
+    "统计",
+    "百分比"
+  ],
+  "source": "沪教版（五四制·2024）六下 7.3 百分数的统计意义"
+}

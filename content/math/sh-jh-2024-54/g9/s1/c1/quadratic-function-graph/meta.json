@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g9a-c1-kp02",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "chapter": "27 二次函数",
+  "title": "二次函数的图像",
+  "prerequisites": [
+    "math-sh2024-g9a-c1-kp01",
+    "math-sh2024-g6a-c2-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "二次函数",
+    "图像",
+    "抛物线"
+  ],
+  "source": "沪教版（五四制·2024）九上 27.2 二次函数的图像与性质"
+}

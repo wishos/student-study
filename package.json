@@ -1,0 +1,27 @@
+{
+  "name": "student-study",
+  "version": "0.1.0",
+  "private": true,
+  "description": "上海版中学学习站 —— 全学科学习内容与中考题型展示",
+  "scripts": {
+    "dev": "next dev -p 3100",
+    "build": "next build",
+    "start": "node scripts/start-server.mjs",
+    "pack": "node scripts/pack-build.mjs",
+    "lint": "next lint",
+    "validate": "python scripts/validate_all.py"
+  },
+  "dependencies": {
+    "next": "^15.1.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-markdown": "^9.0.3",
+    "remark-gfm": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.7",
+    "@types/react": "^19.0.7",
+    "@types/react-dom": "^19.0.3",
+    "typescript": "^5.7.3"
+  }
+}

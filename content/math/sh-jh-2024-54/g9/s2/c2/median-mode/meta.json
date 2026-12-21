@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g9b-c2-kp03",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 2,
+  "chapter": "32 抽样与数据分析",
+  "title": "中位数与众数",
+  "prerequisites": [
+    "math-sh2024-g9b-c2-kp02"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "中位数",
+    "众数",
+    "集中趋势"
+  ],
+  "source": "沪教版（五四制·2024）九下 32.2 数据的集中趋势"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c1-011",
+    "kp_id": "physics-sh2024-g8b-c1-kp06",
+    "wrong_pattern": "认为流速大的地方压强大",
+    "root_cause": "关系记反",
+    "fix_strategy": "流速大处压强小",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c1-0031"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c1-012",
+    "kp_id": "physics-sh2024-g8b-c1-kp06",
+    "wrong_pattern": "认为飞机升力来自发动机向上推",
+    "root_cause": "忽略机翼压强差",
+    "fix_strategy": "升力主要来自机翼上下表面压强差",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c1-0034"
+    ]
+  }
+]

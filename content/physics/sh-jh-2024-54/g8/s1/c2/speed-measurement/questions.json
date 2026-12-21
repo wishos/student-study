@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c2-0013",
+    "kp_ids": [
+      "physics-sh2024-g8a-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "测平均速度实验斜面坡度应较（　），目的是（　）\nA. 大；快　B. 小；便于计时　C. 大；省力　D. 小；路程长",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 坡度影响运动快慢。",
+      "L2 慢些便于准确计时。",
+      "L3 坡度小则小车运动慢，测量时间更准确，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c2-0014",
+    "kp_ids": [
+      "physics-sh2024-g8a-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "测平均速度的原理是____。",
+    "answer": "v=s/t",
+    "scaffold_hints": [
+      "L1 写出速度定义式。",
+      "L2 平均速度=总路程÷总时间。",
+      "L3 实验原理是速度公式 v=s/t。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c2-0015",
+    "kp_ids": [
+      "physics-sh2024-g8a-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "斜面全程长90 cm，小车滑完全程用3 s，滑过上半程45 cm用2 s。求上半程和下半程平均速度。",
+    "answer": "22.5 cm/s；45 cm/s",
+    "scaffold_hints": [
+      "L1 分段计算。",
+      "L2 上半程s=45,t=2；下半程s=45,t=1。",
+      "L3 v上=45/2=22.5 cm/s；下半程用时3−2=1 s，v下=45/1=45 cm/s，小车加速下滑。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c2-0016",
+    "kp_ids": [
+      "physics-sh2024-g8a-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "上题中全程平均速度是多少？是否等于上下半程速度的平均？",
+    "answer": "30 cm/s；不等于",
+    "scaffold_hints": [
+      "L1 用总路程除总时间。",
+      "L2 v=90/3=30 cm/s。",
+      "L3 v全程=90/3=30 cm/s；而(22.5+45)/2=33.75 cm/s，二者不等，说明平均速度不能简单取平均。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c2-0017",
+    "kp_ids": [
+      "physics-sh2024-g8a-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "实验中挡板的作用是（　）\nA. 装饰　B. 使小车停下便于准确计时终点　C. 增大坡度　D. 测质量",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 终点需要明确。",
+      "L2 撞击声便于停表。",
+      "L3 小车撞挡板发声，便于准确判定到达终点时刻，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c2-0018",
+    "kp_ids": [
+      "physics-sh2024-g8a-c2-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "若小车下滑时间测得太短、误差大，请提出两条改进建议。",
+    "answer": "减小坡度/增长斜面",
+    "scaffold_hints": [
+      "L1 让运动慢下来。",
+      "L2 延长计时时间可减小相对误差。",
+      "L3 ①减小斜面坡度使小车变慢；②适当加长斜面增加运动时间；③多次测量取平均值。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

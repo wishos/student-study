@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c2-0013",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "浸没物体上浮的条件是F浮____G；漂浮时F浮____G。",
+    "answer": ">；=",
+    "scaffold_hints": [
+      "L1 比较浮力与重力。",
+      "L2 上浮合力向上，漂浮平衡。",
+      "L3 上浮时F浮>G，漂浮静止时F浮=G。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0014",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "一物体浸没水中后松手能上浮，最终漂浮。漂浮时它受到的浮力（　）\nA. 大于重力　B. 等于重力　C. 小于重力　D. 为零",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 漂浮是平衡。",
+      "L2 浮力等于重力。",
+      "L3 漂浮时物体静止，浮力与重力平衡，F浮=G，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0015",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "钢铁密度大于水，为什么钢铁制成的轮船能浮在水面？",
+    "answer": "空心增大排开水体积",
+    "scaffold_hints": [
+      "L1 从浮力分析。",
+      "L2 增大V排增大浮力。",
+      "L3 轮船做成空心，增大了排开水的体积V排，由F浮=ρ水gV排使浮力增大到等于船重，故能漂浮。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0016",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "潜水艇如何实现上浮和下潜？",
+    "answer": "改变自身重力",
+    "scaffold_hints": [
+      "L1 水舱充排水。",
+      "L2 浮力基本不变改变重力。",
+      "L3 潜水艇浸没后V排不变、浮力基本不变；水舱充水增加自重使G>F浮而下潜，排水减轻自重使F浮>G而上浮。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0017",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "物体漂浮在水面，若将其按下一些后松手，它将（　）\nA. 继续下沉　B. 上浮回到原漂浮位置　C. 悬浮　D. 停在按下处",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 按入后V排增大。",
+      "L2 浮力增大超过重力。",
+      "L3 按下后V排增大使浮力大于重力，合力向上，松手后上浮直到重新漂浮，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0018",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "密度计为什么能测液体密度？刻度为什么上小下大？",
+    "answer": "漂浮浮力等于重力",
+    "scaffold_hints": [
+      "L1 漂浮原理。",
+      "L2 液体密度大时浸入浅。",
+      "L3 密度计漂浮时F浮=G不变，由ρ液gV排=G知液体密度越大V排越小、浸入越浅，露出部分刻度对应密度大，故刻度上小下大。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

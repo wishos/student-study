@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7b-c4-003",
+    "kp_id": "math-sh2024-g7b-c4-kp02",
+    "wrong_pattern": "混淆等角对等边与等边对等角",
+    "root_cause": "方向搞反",
+    "fix_strategy": "判定用'等角对等边'（角→边），性质用'等边对等角'（边→角）。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c4-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g7b-c4-004",
+    "kp_id": "math-sh2024-g7b-c4-kp02",
+    "wrong_pattern": "只有一边相等也判定等腰但没说明",
+    "root_cause": "要明确是哪两边或哪两角",
+    "fix_strategy": "判定要指出相等的边或角，不能笼统说'有边相等'。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c4-0009"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9b-c1-011",
+    "kp_id": "math-sh2024-g9b-c1-kp06",
+    "wrong_pattern": "把中心角当内角",
+    "root_cause": "中心角是圆心处",
+    "fix_strategy": "中心角=360°/n，内角=(n−2)×180°/n。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c1-0031"
+    ]
+  },
+  {
+    "id": "pf-math-g9b-c1-012",
+    "kp_id": "math-sh2024-g9b-c1-kp06",
+    "wrong_pattern": "面积公式漏掉 1/2",
+    "root_cause": "分成等腰三角形",
+    "fix_strategy": "每个三角形面积为 1/2×边×边心距。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c1-0032"
+    ]
+  }
+]

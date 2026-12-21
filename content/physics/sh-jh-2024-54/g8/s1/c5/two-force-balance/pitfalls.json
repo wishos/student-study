@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c5-005",
+    "kp_id": "physics-sh2024-g8a-c5-kp03",
+    "wrong_pattern": "把平衡力与相互作用力混淆",
+    "root_cause": "作用对象不同",
+    "fix_strategy": "平衡力作用在同一物体，相互作用力作用在两个物体",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c5-0017"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c5-006",
+    "kp_id": "physics-sh2024-g8a-c5-kp03",
+    "wrong_pattern": "认为物体静止时才平衡",
+    "root_cause": "忽略匀速直线运动",
+    "fix_strategy": "静止或匀速直线运动都是平衡状态",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c5-0016"
+    ]
+  }
+]

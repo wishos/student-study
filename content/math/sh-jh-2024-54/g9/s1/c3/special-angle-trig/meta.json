@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g9a-c3-kp02",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 1,
+  "chapter": "29 三角初步",
+  "title": "特殊角的三角比",
+  "prerequisites": [
+    "math-sh2024-g9a-c3-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "记忆",
+  "tags": [
+    "30°",
+    "45°",
+    "60°"
+  ],
+  "source": "沪教版（五四制·2024）九上 29.1 锐角的正弦、余弦与正切"
+}

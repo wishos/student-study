@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9b-c1-0031",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp06"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "正六边形的中心角是（　）\nA. 30°　B. 60°　C. 90°　D. 120°",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 360÷6。",
+      "L2 60°。",
+      "L3 正六边形中心角=360°/6=60°。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0032",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp06"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "正 n 边形中心角=____。",
+    "answer": "360°/n",
+    "scaffold_hints": [
+      "L1 等分圆。",
+      "L2 360°/n。",
+      "L3 把圆周 n 等分，每份圆心角为 360°/n。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0033",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp06"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "正多边形各边相等、各____相等。",
+    "answer": "角",
+    "scaffold_hints": [
+      "L1 定义。",
+      "L2 角。",
+      "L3 正多边形各边相等、各角相等。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0034",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp06"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "正八边形的中心角是多少度？",
+    "answer": "45°",
+    "scaffold_hints": [
+      "L1 360÷8。",
+      "L2 45°。",
+      "L3 中心角=360°/8=45°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0035",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp06"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "正六边形外接圆半径 4，求边长。",
+    "answer": "4",
+    "scaffold_hints": [
+      "L1 中心角 60°。",
+      "L2 边长=半径。",
+      "L3 正六边形可分成 6 个等边三角形，边长等于外接圆半径，所以边长为 4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0036",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp06"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "正 n 边形边心距 3，周长 20，求面积。",
+    "answer": "30",
+    "scaffold_hints": [
+      "L1 面积公式。",
+      "L2 1/2×20×3。",
+      "L3 S=1/2×周长×边心距=1/2×20×3=30。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-012"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

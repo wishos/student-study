@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c2-0007",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "阿基米德原理表达式F浮=____。",
+    "answer": "G排=ρ液gV排",
+    "scaffold_hints": [
+      "L1 记住原理公式。",
+      "L2 浮力等于排开液体重力。",
+      "L3 F浮=G排=ρ液gV排。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0008",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp02"
+    ],
+    "type": "计算",
+    "difficulty": 2,
+    "stem": "物体浸没在水中排开0.002 m³水（ρ水=1.0×10³ kg/m³，g取10），求浮力。",
+    "answer": "20 N",
+    "scaffold_hints": [
+      "L1 套阿基米德公式。",
+      "L2 F=1.0×10³×10×0.002。",
+      "L3 F浮=ρ水gV排=1.0×10³×10×0.002=20 N。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0009",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "浸没在水中的物体所受浮力大小取决于（　）\nA. 物体质量　B. 浸没深度　C. 排开水的体积　D. 物体形状",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 由阿基米德原理判断。",
+      "L2 F=ρ液gV排。",
+      "L3 浸没时ρ水、g一定，浮力只与排开水的体积有关，与质量、深度、形状无关。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0010",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "同一物体浸没水中较浅处和较深处，浮力是否相同？为什么？",
+    "answer": "相同",
+    "scaffold_hints": [
+      "L1 比较V排。",
+      "L2 浸没后V排不变。",
+      "L3 由F浮=ρ水gV排，物体完全浸没后排开水的体积等于物体体积，与深度无关，故两处浮力相同。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0011",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp02"
+    ],
+    "type": "计算",
+    "difficulty": 4,
+    "stem": "体积500 cm³的物体完全浸没在水中，求浮力（ρ水=1.0×10³ kg/m³，g取10）。",
+    "answer": "5 N",
+    "scaffold_hints": [
+      "L1 先换算体积。",
+      "L2 500 cm³=5×10⁻⁴ m³。",
+      "L3 V排=500 cm³=5×10⁻⁴ m³，F浮=1.0×10³×10×5×10⁻⁴=5 N。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c2-0012",
+    "kp_ids": [
+      "physics-sh2024-g8b-c2-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "用溢水杯验证阿基米德原理，写出主要步骤。",
+    "answer": "比较浮力与排开水重",
+    "scaffold_hints": [
+      "L1 测浮力与排开水重。",
+      "L2 称重法+收集溢水。",
+      "L3 ①测物重G和空桶重G桶；②物体浸没溢水杯，读示数F拉，收集溢出水；③测桶+水重G总；④比较G−F拉与G总−G桶是否相等。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c2-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c3-0013",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "做功的两个必要因素是作用在物体上的力和物体在____移动的距离。",
+    "answer": "力的方向上",
+    "scaffold_hints": [
+      "L1 做功条件。",
+      "L2 力与距离方向一致。",
+      "L3 做功需要力和物体沿力的方向移动的距离，二者缺一不可。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0014",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp03"
+    ],
+    "type": "计算",
+    "difficulty": 2,
+    "stem": "用50 N水平力推箱子沿力方向移动4 m，做功多少？",
+    "answer": "200 J",
+    "scaffold_hints": [
+      "L1 套W=Fs。",
+      "L2 W=50×4。",
+      "L3 W=Fs=50 N×4 m=200 J。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0015",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列情况力对物体做功的是（　）\nA. 提着水桶站立不动　B. 用力推墙墙不动　C. 搬起箱子升高　D. 惯性滑行",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 判断是否做功。",
+      "L2 有距离且沿力方向。",
+      "L3 A、B有力无距离，D靠惯性无力做功；搬起箱子有力且沿力方向移动，做功，选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0016",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp03"
+    ],
+    "type": "计算",
+    "difficulty": 3,
+    "stem": "某机器10 s内做功5000 J，功率是多少？",
+    "answer": "500 W",
+    "scaffold_hints": [
+      "L1 套P=W/t。",
+      "L2 P=5000/10。",
+      "L3 P=W/t=5000 J÷10 s=500 W。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0017",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "甲做功多但用时也长，乙做功少但用时短，谁的功率大？如何判断？",
+    "answer": "用P=W/t比较",
+    "scaffold_hints": [
+      "L1 功率看比值。",
+      "L2 不能只看功。",
+      "L3 功率P=W/t由功和时间共同决定，需分别算出P甲、P乙比较；做功多不一定功率大，还要看时间长短。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0018",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "测量自己从一楼上到三楼的功率，需要测哪些量？",
+    "answer": "质量/楼高/时间",
+    "scaffold_hints": [
+      "L1 功率P=W/t。",
+      "L2 W=Gh=mgh。",
+      "L3 测人的质量m、一楼到三楼的竖直高度h、上楼所用时间t；功率P=W/t=mgh/t。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

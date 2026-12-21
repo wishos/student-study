@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g6a-c2-0001",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "每支笔 x 元，买 5 支需要____元。",
+    "answer": "5x",
+    "scaffold_hints": [
+      "L1 总价=单价×数量。",
+      "L2 单价 x，数量 5，写 5×x。",
+      "L3 数字与字母相乘时数字在前、乘号省略，所以 5×x 写作 5x（元）。这里 x 表示每支笔的单价，5x 表示 5 支笔的总价。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0002",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "正方形的边长为 a，则周长为____，面积为____。",
+    "answer": "4a；a²",
+    "scaffold_hints": [
+      "L1 周长是四条边之和，面积是边长乘边长。",
+      "L2 周长=a+a+a+a=4a；面积=a×a=a²。",
+      "L3 正方形四条边相等，周长=a×4=4a；面积=a×a，相同字母相乘写成乘方形式 a²。注意 4a 与 a² 意义不同。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0003",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列代数式书写规范的是（　）\nA. a3　B. 1a　C. 3a　D. a×3",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 回忆数字与字母相乘的书写约定。",
+      "L2 数字写在字母前，乘号省略，1 省略。",
+      "L3 A 数字应在字母前；B 应写成 a；D 应省略乘号写成 3a；只有 C 规范。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0004",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "小明有 a 元，比小红多 5 元。小红有____元，两人共有____元。",
+    "answer": "a−5；2a−5",
+    "scaffold_hints": [
+      "L1 '小明比小红多 5 元'，反过来小红比小明少 5 元。",
+      "L2 小红=a−5；共有的钱=a+(a−5)=2a−5。",
+      "L3 小明有 a 元且比小红多 5 元，所以小红有 a−5 元。两人共有 a+(a−5)=a+a−5=2a−5（元）。这里 a 必须大于 5，才有实际意义。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0005",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "温度由 t ℃ 上升 3 ℃ 后是____℃。",
+    "answer": "(t+3)",
+    "scaffold_hints": [
+      "L1 上升用加法。",
+      "L2 原温度 t，上升 3，得 t+3。",
+      "L3 上升 3 ℃ 表示在原温度上加 3，结果是 t+3 ℃。因为是和式带单位，规范写法是 (t+3) ℃。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0006",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "一个两位数，十位数字是 a，个位数字是 b，用含 a、b 的式子表示这个两位数。",
+    "answer": "10a+b",
+    "scaffold_hints": [
+      "L1 十位数字表示几个十，个位数字表示几个一。",
+      "L2 十位贡献 10a，个位贡献 b。",
+      "L3 十位数字 a 表示 a 个十，即 10a；个位数字 b 表示 b 个一，即 b。这个两位数是 10a+b。其中 a 是 1~9 的整数，b 是 0~9 的整数。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6a-c2-0007",
+    "kp_ids": [
+      "math-sh2024-g6a-c2-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "长方形长 a 米、宽 b 米。若长增加 2 米、宽减少 1 米（b>1），周长比原来变化多少？",
+    "answer": "增加 2 米",
+    "scaffold_hints": [
+      "L1 先写出原周长和新周长，再相减。",
+      "L2 原周长=2(a+b)，新周长=2[(a+2)+(b−1)]。",
+      "L3 原周长=2(a+b)。新周长=2[(a+2)+(b−1)]=2(a+b+1)=2(a+b)+2。新周长比原周长多 2 米。注意长增加 2、宽减少 1，合起来半周长增加 1，所以周长增加 2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6a-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

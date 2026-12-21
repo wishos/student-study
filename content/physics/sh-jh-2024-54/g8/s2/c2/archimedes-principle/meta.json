@@ -1,0 +1,21 @@
+{
+  "id": "physics-sh2024-g8b-c2-kp02",
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "7 浮力",
+  "title": "阿基米德原理",
+  "prerequisites": [
+    "physics-sh2024-g8b-c2-kp01"
+  ],
+  "difficulty": 4,
+  "cognitive_level": "理解",
+  "tags": [
+    "阿基米德原理",
+    "排开液体",
+    "浮力计算",
+    "实验"
+  ],
+  "source": "沪科版（五四制·2024）八下 7.2 阿基米德原理"
+}

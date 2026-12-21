@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8b-c2-001",
+    "kp_id": "math-sh2024-g8b-c2-kp01",
+    "wrong_pattern": "把坐标顺序写反，如 (3,2) 写成 (2,3)",
+    "root_cause": "先横后纵",
+    "fix_strategy": "坐标是有序数对，先 x 后 y。(3,2) 与 (2,3) 是不同的点。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c2-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g8b-c2-002",
+    "kp_id": "math-sh2024-g8b-c2-kp01",
+    "wrong_pattern": "象限符号记错",
+    "root_cause": "按逆时针编号",
+    "fix_strategy": "Ⅰ(+,+)、Ⅱ(−,+)、Ⅲ(−,−)、Ⅳ(+,−)。画坐标系图标注。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c2-0002"
+    ]
+  }
+]

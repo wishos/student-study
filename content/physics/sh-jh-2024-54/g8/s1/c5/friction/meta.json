@@ -1,0 +1,22 @@
+{
+  "id": "physics-sh2024-g8a-c5-kp04",
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 1,
+  "chapter": "5 运动和力",
+  "title": "摩擦力",
+  "prerequisites": [
+    "physics-sh2024-g8a-c5-kp01",
+    "physics-sh2024-g8a-c5-kp03"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "摩擦力",
+    "滑动摩擦",
+    "增大减小摩擦",
+    "滚动摩擦"
+  ],
+  "source": "沪科版（五四制·2024）八上 5.4 摩擦力"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c4-005",
+    "kp_id": "math-sh2024-g9a-c4-kp03",
+    "wrong_pattern": "只看一个视图就下结论",
+    "root_cause": "信息不足",
+    "fix_strategy": "至少结合两个视图，最好三视图一起核对。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c4-0013"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c4-006",
+    "kp_id": "math-sh2024-g9a-c4-kp03",
+    "wrong_pattern": "忽略被遮挡的小方块",
+    "root_cause": "视图不显示全部",
+    "fix_strategy": "俯视图中的空格与小方块位置要结合高度判断。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c4-0014"
+    ]
+  }
+]

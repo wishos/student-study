@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c1-0013",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "压强公式是____，单位是____。",
+    "answer": "p=F/S；帕(Pa)",
+    "scaffold_hints": [
+      "L1 记住定义式。",
+      "L2 压力除以受力面积。",
+      "L3 p=F/S，单位帕斯卡(Pa)，1 Pa=1 N/m²。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0014",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp03"
+    ],
+    "type": "计算",
+    "difficulty": 2,
+    "stem": "物体重50 N，平放面积0.5 m²，对水平面的压强是多少？",
+    "answer": "100 Pa",
+    "scaffold_hints": [
+      "L1 水平面压力等于重力。",
+      "L2 p=50/0.5。",
+      "L3 F=G=50 N，p=F/S=50/0.5=100 Pa。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0015",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列增大压强的实例是（　）\nA. 铁轨铺枕木　B. 书包带做宽　C. 刀刃磨薄　D. 坦克装履带",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 看面积如何变。",
+      "L2 刀刃减小面积。",
+      "L3 刀刃磨薄减小受力面积增大压强；其余都是增大面积减小压强，选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0016",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "为什么图钉帽做得大而钉尖很细？",
+    "answer": "帽大减小对手压强，尖细增大对墙压强",
+    "scaffold_hints": [
+      "L1 同一压力不同面积。",
+      "L2 p=F/S。",
+      "L3 图钉帽面积大，对手压强小不扎手；钉尖面积极小，对墙压强大容易扎入，是同时应用增大和减小压强。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0017",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp03"
+    ],
+    "type": "计算",
+    "difficulty": 4,
+    "stem": "质量60 kg的人双脚站立，每只脚底面积200 cm²，求对地面压强（g取10 N/kg）。",
+    "answer": "1.5×10⁴ Pa",
+    "scaffold_hints": [
+      "L1 算总受力面积。",
+      "L2 S=2×200 cm²=400 cm²=0.04 m²。",
+      "L3 F=G=60×10=600 N，S=400 cm²=0.04 m²，p=600/0.04=1.5×10⁴ Pa。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0018",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "解释为什么在雪地上滑雪比步行不容易陷入。",
+    "answer": "滑雪板增大受力面积减小压强",
+    "scaffold_hints": [
+      "L1 比较受力面积。",
+      "L2 压力相近面积不同。",
+      "L3 滑雪板面积远大于鞋底，人对雪地压力相近，由p=F/S知滑雪时压强小得多，故不易陷入雪中。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

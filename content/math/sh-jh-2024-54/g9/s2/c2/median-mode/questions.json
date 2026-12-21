@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9b-c2-0013",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "数据 3、5、5、7 的众数是（　）\nA. 3　B. 5　C. 7　D. 无",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 看出现次数。",
+      "L2 5 出现两次。",
+      "L3 5 出现次数最多，是众数。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0014",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "数据 1、3、5 的中位数是____。",
+    "answer": "3",
+    "scaffold_hints": [
+      "L1 排序后取中间。",
+      "L2 3。",
+      "L3 已排序，中间数是 3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0015",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "数据 2、4、6、8 的中位数是____。",
+    "answer": "5",
+    "scaffold_hints": [
+      "L1 偶数个取平均。",
+      "L2 (4+6)/2。",
+      "L3 中间两数为 4 和 6，中位数=(4+6)/2=5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0016",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "数据 7、2、9、4、6，求中位数。",
+    "answer": "6",
+    "scaffold_hints": [
+      "L1 先排序。",
+      "L2 2,4,6,7,9。",
+      "L3 排序得 2,4,6,7,9，中间数是 6。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0017",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "一组数据 5、7、7、9、x 的平均数为 7，求 x 和众数。",
+    "answer": "x=7，众数 7",
+    "scaffold_hints": [
+      "L1 先求总和。",
+      "L2 35−28=7。",
+      "L3 总和=7×5=35，已有和 28，x=7；数据为 5,7,7,7,9，众数是 7。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0018",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "工资数据 3000、3000、4000、5000、20000，用哪个量描述典型工资更合适？",
+    "answer": "中位数 4000 或众数 3000",
+    "scaffold_hints": [
+      "L1 有极端值。",
+      "L2 平均数被拉高。",
+      "L3 平均数受 20000 影响偏大；中位数 4000、众数 3000 更能反映多数人的工资水平。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

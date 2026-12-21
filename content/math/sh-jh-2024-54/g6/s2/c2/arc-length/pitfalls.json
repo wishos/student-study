@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c2-003",
+    "kp_id": "math-sh2024-g6b-c2-kp02",
+    "wrong_pattern": "把 n/360 写成 n/180 或漏乘 2πr",
+    "root_cause": "公式记忆错误，不理解 n/360 的来源",
+    "fix_strategy": "从'弧长=周长×占比'推导：占比=n/360，周长=2πr，所以 l=(n/360)·2πr。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c2-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c2-004",
+    "kp_id": "math-sh2024-g6b-c2-kp02",
+    "wrong_pattern": "圆心角单位当成弧度直接代入",
+    "root_cause": "度与弧度混淆（本学段只用度）",
+    "fix_strategy": "本学段 n 用度数（如 60 表示 60°），公式分母是 360。看到 n 先确认单位是度。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c2-0009"
+    ]
+  }
+]

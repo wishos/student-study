@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c1-001",
+    "kp_id": "physics-sh2024-g8a-c1-kp01",
+    "wrong_pattern": "把刻度尺斜着放或尺有厚度仍贴不齐",
+    "root_cause": "未做到刻度紧贴被测物体，产生系统偏差",
+    "fix_strategy": "让刻度线一侧紧贴物体，尺与被测长度平行",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c1-0002"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c1-002",
+    "kp_id": "physics-sh2024-g8a-c1-kp01",
+    "wrong_pattern": "记录 3.2 忘了写 cm，或写成 3.2cm 却估读到分度值同位",
+    "root_cause": "单位缺失或估读位数错误",
+    "fix_strategy": "结果=数字+单位，估读到分度值下一位",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c1-0003"
+    ]
+  }
+]

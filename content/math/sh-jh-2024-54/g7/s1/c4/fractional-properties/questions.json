@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c4-0008",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "分式的基本性质：A/B=(A·C)/(B·C)，其中 C____。",
+    "answer": "≠0",
+    "scaffold_hints": [
+      "L1 乘的数有什么要求？",
+      "L2 C≠0。",
+      "L3 分式基本性质要求同乘（或除）的式子 C≠0，否则无意义。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0009",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "约分：6x/9x=____。",
+    "answer": "2/3",
+    "scaffold_hints": [
+      "L1 公因式是 3x。",
+      "L2 6x÷3x=2，9x÷3x=3。",
+      "L3 6x/9x 分子分母公因式是 3x，约去得 2/3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0010",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "约分 (x²+x)/x 正确的是（　）\nA. x²+1　B. x+1　C. x　D. x+1/x",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 先分解分子。",
+      "L2 x²+x=x(x+1)，约去 x 得 x+1。",
+      "L3 (x²+x)/x=x(x+1)/x=x+1。选 B。约分要先把分子分解成因式，再约去公因式 x。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0011",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "约分：(3x²y)/(6xy²)。",
+    "answer": "x/(2y)",
+    "scaffold_hints": [
+      "L1 找公因式。",
+      "L2 公因式 3xy，约去得 x/(2y)。",
+      "L3 (3x²y)/(6xy²)：分子分母公因式是 3xy，约去后得 x/(2y)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0012",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "约分：(x²−4)/(x+2)。",
+    "answer": "x−2",
+    "scaffold_hints": [
+      "L1 先分解分子。",
+      "L2 x²−4=(x+2)(x−2)，约去 x+2。",
+      "L3 (x²−4)/(x+2)=(x+2)(x−2)/(x+2)=x−2（x≠−2）。分子用平方差公式分解后约分。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0013",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "最简分式是指分子分母没有____的分式。",
+    "answer": "公因式",
+    "scaffold_hints": [
+      "L1 约分的目标。",
+      "L2 没有公因式。",
+      "L3 约分到分子分母没有公因式为止，这时的分式叫最简分式。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0014",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "化简 (x²+2x+1)/(x+1)，并说明 x 的取值要求。",
+    "answer": "x+1；x≠−1",
+    "scaffold_hints": [
+      "L1 分子用完全平方公式。",
+      "L2 (x+1)²/(x+1)=x+1，要求 x+1≠0。",
+      "L3 分子 x²+2x+1=(x+1)²，所以原式=(x+1)²/(x+1)=x+1。约去 x+1 要求 x+1≠0，即 x≠−1。答：化简为 x+1（x≠−1）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

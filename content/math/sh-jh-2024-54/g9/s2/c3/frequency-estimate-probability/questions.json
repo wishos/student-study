@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9b-c3-0013",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "抛硬币 10 次有 7 次正面，正面频率是（　）\nA. 0.7　B. 0.5　C. 1　D. 0.3",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 频率公式。",
+      "L2 7/10。",
+      "L3 频率=7/10=0.7。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c3-0014",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "频率=____÷试验总次数。",
+    "answer": "事件发生次数",
+    "scaffold_hints": [
+      "L1 定义。",
+      "L2 事件发生次数。",
+      "L3 频率是事件发生次数与试验总次数的比。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c3-0015",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "大量重复试验后，频率会稳定在事件的____附近。",
+    "answer": "概率",
+    "scaffold_hints": [
+      "L1 大数规律。",
+      "L2 概率。",
+      "L3 频率稳定值可作为概率的估计。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c3-0016",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "某试验做 200 次，事件 A 发生 50 次，求频率。",
+    "answer": "0.25",
+    "scaffold_hints": [
+      "L1 50/200。",
+      "L2 0.25。",
+      "L3 频率=50/200=0.25。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c3-0017",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "抛图钉 100 次钉尖朝上 43 次，能否说概率就是 0.43？",
+    "answer": "不能，只能估计约 0.43",
+    "scaffold_hints": [
+      "L1 频率与概率区别。",
+      "L2 样本有限。",
+      "L3 0.43 是这 100 次的频率，只能作为概率的估计；次数越多估计通常越可靠。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c3-0018",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "设计试验估计一个不规则硬币正面概率。",
+    "answer": "大量重复抛掷并记录频率稳定值",
+    "scaffold_hints": [
+      "L1 试验方案。",
+      "L2 多次重复。",
+      "L3 重复抛掷该硬币很多次（如 1000 次），记录正面频率；当频率趋于稳定时，用稳定值估计正面概率。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

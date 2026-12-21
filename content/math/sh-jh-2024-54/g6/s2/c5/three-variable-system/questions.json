@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g6b-c5-0029",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "解三元一次方程组的基本思路是通过____，把三元化为二元，再化为一元。",
+    "answer": "消元",
+    "scaffold_hints": [
+      "L1 核心方法是什么？",
+      "L2 消元。",
+      "L3 三元方程组通过消元逐步降元：先消一个未知数化为二元方程组，再按二元方法求解。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0030",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "方程组 {x+y+z=6, x−y=1, y−z=1} 中，第 2、3 个方程各含____个未知数。",
+    "answer": "两",
+    "scaffold_hints": [
+      "L1 观察方程。",
+      "L2 x−y=1 和 y−z=1 都含两个未知数。",
+      "L3 第 2、3 个方程 x−y=1、y−z=1 各含两个未知数，这为我们消元提供了便利。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0031",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp05"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "解三元方程组时，若已由两个方程消去 z 得到两个只含 x、y 的方程，下一步应（　）\nA. 继续消去 x 或 y　B. 解这个二元方程组　C. 回到原方程　D. 随便代入",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 已降为二元，该做什么？",
+      "L2 解二元方程组。",
+      "L3 消去 z 后得到两个含 x、y 的方程，组成二元方程组，按学过的方法求解，再回代求 z。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0032",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "解方程组：{x+y+z=6, x−y=1, y−z=1}。",
+    "answer": "x=3, y=2, z=1",
+    "scaffold_hints": [
+      "L1 用后两式表示 x、z，代入第一式。",
+      "L2 x=y+1，z=y−1；代入第一式：(y+1)+y+(y−1)=6 → 3y=6 → y=2，x=3,z=1。",
+      "L3 由 x−y=1 得 x=y+1；由 y−z=1 得 z=y−1。代入 x+y+z=6：(y+1)+y+(y−1)=6 → 3y=6 → y=2。于是 x=3,z=1。解为 x=3,y=2,z=1。验算：3+2+1=6 ✓。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0033",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "解方程组：{x+y=5, y+z=7, x+z=6}。",
+    "answer": "x=2, y=3, z=4",
+    "scaffold_hints": [
+      "L1 三式相加求出 x+y+z。",
+      "L2 三式相加：2(x+y+z)=18 → x+y+z=9。分别减去各两式和：z=9−5=4，x=9−7=2，y=9−6=3。",
+      "L3 三式相加得 2(x+y+z)=5+7+6=18，所以 x+y+z=9。用总和分别减去每个两式和：z=9−(x+y)=9−5=4，x=9−(y+z)=9−7=2，y=9−(x+z)=9−6=3。解为 x=2,y=3,z=4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0034",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若 x+y+z=10，x+y=6，则 z=____。",
+    "answer": "4",
+    "scaffold_hints": [
+      "L1 两式相减消去 x、y。",
+      "L2 z=10−6=4。",
+      "L3 用 x+y+z=10 减去 x+y=6，得 z=4。这是加减消元在三元方程组中的应用。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g6b-c5-0035",
+    "kp_ids": [
+      "math-sh2024-g6b-c5-kp05"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "小明买 Apple、Banana、Cherry 三种水果共 12 斤，Apple 与 Banana 共 7 斤，Banana 与 Cherry 共 8 斤。求三种水果各多少斤？",
+    "answer": "Apple 4 斤，Banana 3 斤，Cherry 5 斤",
+    "scaffold_hints": [
+      "L1 设三种水果重量为 x,y,z。",
+      "L2 x+y+z=12，x+y=7，y+z=8。由前两式 z=12−7=5；由第三式 y=8−5=3；x=7−3=4。",
+      "L3 设 Apple x 斤、Banana y 斤、Cherry z 斤。x+y+z=12，x+y=7，y+z=8。由前两式相减得 z=5；代入第三式 y=8−5=3；代入第二式 x=7−3=4。答：Apple 4 斤、Banana 3 斤、Cherry 5 斤。检验：4+3+5=12 ✓。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g6b-c5-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

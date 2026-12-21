@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c5-0013",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "同向二力3 N和5 N的合力为____ N；反向时合力为____ N。",
+    "answer": "8；2",
+    "scaffold_hints": [
+      "L1 同向加反向减。",
+      "L2 方向取较大力方向。",
+      "L3 同向F=3+5=8 N；反向F=|5−3|=2 N，方向与5 N相同。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0014",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "二力平衡的条件是（　）\nA. 大小相等即可　B. 同体、等大、反向、共线　C. 方向相同　D. 作用在两个物体上",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 四个条件缺一不可。",
+      "L2 同体等大反向共线。",
+      "L3 二力平衡必须满足同体、等大、反向、共线四个条件，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0015",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "静止在桌面上的书受到哪两个力？它们是什么关系？",
+    "answer": "重力与支持力，相互平衡",
+    "scaffold_hints": [
+      "L1 分析受力。",
+      "L2 合力为零。",
+      "L3 书受竖直向下的重力和桌面竖直向上的支持力；书静止说明二力平衡，等大、反向、共线、作用于书。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0016",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "平衡力与相互作用力（作用力与反作用力）有何本质区别？",
+    "answer": "作用对象不同",
+    "scaffold_hints": [
+      "L1 区分两类力。",
+      "L2 平衡力同体，相互作用力异体。",
+      "L3 平衡力作用在同一物体上（如书的重力和支持力）；相互作用力分别作用在两个物体上（如书对桌压力与桌对书支持力），且后者同时产生同时消失。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0017",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp03"
+    ],
+    "type": "计算",
+    "difficulty": 3,
+    "stem": "水平方向用20 N向右拉箱子，摩擦阻力8 N向左，求水平合力大小方向。",
+    "answer": "12 N，向右",
+    "scaffold_hints": [
+      "L1 反向合成。",
+      "L2 F=20−8。",
+      "L3 二力反向，合力F=20−8=12 N，方向与较大的拉力相同，即向右。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0018",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "跳伞运动员匀速下落时，重力与空气阻力是什么关系？",
+    "answer": "二力平衡",
+    "scaffold_hints": [
+      "L1 匀速是平衡状态。",
+      "L2 合力为零。",
+      "L3 匀速下落属平衡状态，重力与空气阻力等大、反向、共线、作用于运动员，是一对平衡力，合力为零。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

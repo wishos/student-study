@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c3-005",
+    "kp_id": "math-sh2024-g7a-c3-kp03",
+    "wrong_pattern": "a²+b² 想用平方差分解",
+    "root_cause": "符号必须相反",
+    "fix_strategy": "a²+b² 两项同号（都是加），不是平方差，不能在实数范围分解。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c3-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c3-006",
+    "kp_id": "math-sh2024-g7a-c3-kp03",
+    "wrong_pattern": "x²+4x+4 分解错成 (x+4)²",
+    "root_cause": "中间项判断错",
+    "fix_strategy": "4x=2·x·2，所以是 (x+2)²。要验证 2ab=4x 得 b=2。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c3-0016"
+    ]
+  }
+]

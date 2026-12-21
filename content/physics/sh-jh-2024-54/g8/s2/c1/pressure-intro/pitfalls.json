@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c1-005",
+    "kp_id": "physics-sh2024-g8b-c1-kp03",
+    "wrong_pattern": "把压力大小等同于重力大小",
+    "root_cause": "压力不一定等于重力",
+    "fix_strategy": "只有水平面且无其他外力时压力才等于重力",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c1-0016"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c1-006",
+    "kp_id": "physics-sh2024-g8b-c1-kp03",
+    "wrong_pattern": "受力面积单位忘换算成m²",
+    "root_cause": "cm²未换m²",
+    "fix_strategy": "1 m²=10⁴ cm²，代入公式前先换算",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c1-0015"
+    ]
+  }
+]

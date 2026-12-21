@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c1-005",
+    "kp_id": "physics-sh2024-g8a-c1-kp03",
+    "wrong_pattern": "调平时游码没归零",
+    "root_cause": "零点不对导致系统偏差",
+    "fix_strategy": "调平衡螺母前必须先把游码移到零刻度线",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c1-0016"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c1-006",
+    "kp_id": "physics-sh2024-g8a-c1-kp03",
+    "wrong_pattern": "把物体放右盘砝码放左盘",
+    "root_cause": "左右放反",
+    "fix_strategy": "左物右码；放反时读数要用砝码减游码",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c1-0017"
+    ]
+  }
+]

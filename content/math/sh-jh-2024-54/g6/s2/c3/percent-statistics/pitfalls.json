@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c3-007",
+    "kp_id": "math-sh2024-g6b-c3-kp04",
+    "wrong_pattern": "比较两校成绩时直接比及格人数，忽略总人数不同",
+    "root_cause": "混淆绝对量与相对量",
+    "fix_strategy": "总量不同时必须比较率（百分数）而非数量。举 60/100 与 120/300 的例子说明。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c3-0022"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c3-008",
+    "kp_id": "math-sh2024-g6b-c3-kp04",
+    "wrong_pattern": "增长率用现期作分母",
+    "root_cause": "'比原来'应以原来的量为单位 1",
+    "fix_strategy": "增长率=(现−原)÷原，除数是原来的量。画线段图标出基准。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c3-0023"
+    ]
+  }
+]

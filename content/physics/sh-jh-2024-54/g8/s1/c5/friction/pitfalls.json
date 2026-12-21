@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c5-007",
+    "kp_id": "physics-sh2024-g8a-c5-kp04",
+    "wrong_pattern": "认为接触面积越大摩擦越大",
+    "root_cause": "无关因素搞错",
+    "fix_strategy": "滑动摩擦与接触面积无关",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c5-0021"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c5-008",
+    "kp_id": "physics-sh2024-g8a-c5-kp04",
+    "wrong_pattern": "把摩擦力方向说成总与运动方向相反",
+    "root_cause": "应为阻碍相对运动",
+    "fix_strategy": "摩擦力方向与相对运动（或趋势）方向相反",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c5-0022"
+    ]
+  }
+]

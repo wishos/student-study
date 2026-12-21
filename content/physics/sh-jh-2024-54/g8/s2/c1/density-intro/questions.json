@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c1-0001",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "水的密度是1.0×10³ kg/m³，合____ g/cm³。",
+    "answer": "1.0",
+    "scaffold_hints": [
+      "L1 记住进率1000。",
+      "L2 kg/m³化g/cm³除以1000。",
+      "L3 1.0×10³ kg/m³÷1000=1.0 g/cm³。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0002",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp01"
+    ],
+    "type": "计算",
+    "difficulty": 2,
+    "stem": "一铁块质量79 g，体积10 cm³，求密度。",
+    "answer": "7.9 g/cm³",
+    "scaffold_hints": [
+      "L1 套ρ=m/V。",
+      "L2 ρ=79/10。",
+      "L3 ρ=m/V=79 g÷10 cm³=7.9 g/cm³。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0003",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "关于密度，下列说法正确的是（　）\nA. 质量越大密度越大　B. 体积越大密度越小　C. 同种物质密度一定　D. 密度随体积变化",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 密度是物质特性。",
+      "L2 与m、V无关。",
+      "L3 同种物质（同状态）密度一定，与质量体积无关，选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0004",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "一块铝切掉一半，剩下部分的质量和密度如何变化？",
+    "answer": "质量减半，密度不变",
+    "scaffold_hints": [
+      "L1 区分质量与密度。",
+      "L2 密度是特性不变。",
+      "L3 切掉一半质量变为原来一半；密度是物质特性，同种物质不变，故密度不变。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0005",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp01"
+    ],
+    "type": "计算",
+    "difficulty": 4,
+    "stem": "某物体质量270 g，体积100 cm³，判断它是否是铝（铝密度2.7 g/cm³）。",
+    "answer": "是铝",
+    "scaffold_hints": [
+      "L1 算密度比较。",
+      "L2 ρ=270/100=2.7 g/cm³。",
+      "L3 ρ=m/V=270/100=2.7 g/cm³，与铝密度相同，可能是铝（还需结合其他性质确认）。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0006",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "如何鉴别一块金属是不是纯金？说出思路。",
+    "answer": "测密度对照",
+    "scaffold_hints": [
+      "L1 密度可鉴别物质。",
+      "L2 测质量体积算密度。",
+      "L3 用天平测质量m、量筒排水法测体积V，算ρ=m/V，与金的密度19.3 g/cm³比较；接近则为金，否则不是（或掺假）。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

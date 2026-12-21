@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c2-001",
+    "kp_id": "physics-sh2024-g8b-c2-kp01",
+    "wrong_pattern": "认为下沉的物体不受浮力",
+    "root_cause": "浸在液体中就有浮力",
+    "fix_strategy": "下沉物体也受浮力，只是浮力小于重力",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c2-0004"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c2-002",
+    "kp_id": "physics-sh2024-g8b-c2-kp01",
+    "wrong_pattern": "把浮力方向说成垂直向上或任意",
+    "root_cause": "浮力竖直向上",
+    "fix_strategy": "浮力方向始终竖直向上",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c2-0002"
+    ]
+  }
+]

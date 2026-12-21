@@ -1,0 +1,21 @@
+{
+  "id": "physics-sh2024-g8b-c3-kp04",
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "8 简单机械 功和能",
+  "title": "机械能及其转化",
+  "prerequisites": [
+    "physics-sh2024-g8b-c3-kp03"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "动能",
+    "重力势能",
+    "弹性势能",
+    "机械能转化"
+  ],
+  "source": "沪科版（五四制·2024）八下 8.4 机械能及其转化"
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8a-c1-0015",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "实数包括____和____。",
+    "answer": "有理数；无理数",
+    "scaffold_hints": [
+      "L1 实数的分类。",
+      "L2 有理数和无理数。",
+      "L3 实数分为有理数和无理数两大类。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0016",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列是无理数的是（　）\nA. 0.5　B. 3/4　C. √2　D. √4",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找无限不循环小数。",
+      "L2 √2 是无理数。",
+      "L3 A、B 是有理数（有限小数、分数）；D √4=2 是有理数；C √2 是无限不循环小数，是无理数。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0017",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "π 是____数（填'有理'或'无理'）。",
+    "answer": "无理",
+    "scaffold_hints": [
+      "L1 π 的性质。",
+      "L2 无理数。",
+      "L3 π 是无限不循环小数，是无理数。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0018",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "判断 √9 是有理数还是无理数。",
+    "answer": "有理数",
+    "scaffold_hints": [
+      "L1 先化简。",
+      "L2 √9=3，是有理数。",
+      "L3 √9=3 是整数，属于有理数。判断带根号的数要看化简结果，不能一概认为带根号就是无理数。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0019",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "实数与数轴上的点____对应。",
+    "answer": "一一",
+    "scaffold_hints": [
+      "L1 实数与数轴。",
+      "L2 一一对应。",
+      "L3 每一个实数对应数轴上唯一的点，数轴上每个点表示唯一的实数，这是一一对应。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0020",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "计算：√4 + √2（结果保留根号）。",
+    "answer": "2+√2",
+    "scaffold_hints": [
+      "L1 先化简能化简的。",
+      "L2 √4=2，√2 保留，得 2+√2。",
+      "L3 √4=2，√2 是无理数不能再化简成有理数。所以 √4+√2=2+√2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c1-0021",
+    "kp_ids": [
+      "math-sh2024-g8a-c1-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "在数轴上，√2 介于哪两个相邻整数之间？",
+    "answer": "1 和 2 之间",
+    "scaffold_hints": [
+      "L1 估算 √2。",
+      "L2 1²=1<2<4=2²，所以 1<√2<2。",
+      "L3 因为 1²=1<2，2²=4>2，所以 1<√2<2，即 √2 在 1 和 2 之间（约 1.414）。这体现了用平方估算无理数大小的方法。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

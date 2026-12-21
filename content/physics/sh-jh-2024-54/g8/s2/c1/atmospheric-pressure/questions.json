@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c1-0025",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "标准大气压约等于____ Pa。",
+    "answer": "1.013×10⁵",
+    "scaffold_hints": [
+      "L1 记住标准值。",
+      "L2 760 mm汞柱对应值。",
+      "L3 标准大气压约为1.013×10⁵ Pa。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0026",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp05"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "证明大气压存在且很大的著名实验是（　）\nA. 托里拆利实验　B. 马德堡半球实验　C. 阿基米德实验　D. 斜面实验",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 区分两个实验。",
+      "L2 马德堡半球证明存在。",
+      "L3 马德堡半球实验证明大气压存在且很大；托里拆利实验测出数值。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0027",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用吸管喝饮料的原理是什么？",
+    "answer": "大气压把液体压上来",
+    "scaffold_hints": [
+      "L1 吸气使管内气压减小。",
+      "L2 内外压强差。",
+      "L3 吸气时管内气压减小，外界大气压大于管内气压，把饮料压入吸管进而进入口中，不是嘴“吸”上去的。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0028",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "高山上煮饭不易熟，为什么？高压锅原理是什么？",
+    "answer": "气压低沸点低；高压锅增大气压提高沸点",
+    "scaffold_hints": [
+      "L1 沸点随气压变化。",
+      "L2 高山气压低沸点降低。",
+      "L3 高山大气压低，水沸点低于100℃，温度不够饭不易熟；高压锅密封使锅内气压升高、沸点升高，温度更高饭易熟。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0029",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp05"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "大气压随高度的增加而（　）\nA. 增大　B. 减小　C. 不变　D. 先增后减",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 空气密度随高度变化。",
+      "L2 越高越稀薄。",
+      "L3 高度越高空气越稀薄，大气压越小，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0030",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp05"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "设计一个简单的实验证明大气压存在。",
+    "answer": "覆杯实验等",
+    "scaffold_hints": [
+      "L1 制造压强差。",
+      "L2 大气压托住物体。",
+      "L3 覆杯实验：装满水的杯子用硬纸片盖住倒置，纸片不下落水不流出，是大气压向上托住纸片，证明大气压存在。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

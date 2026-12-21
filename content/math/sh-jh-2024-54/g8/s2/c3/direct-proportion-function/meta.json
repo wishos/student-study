@@ -1,0 +1,19 @@
+{
+  "id": "math-sh2024-g8b-c3-kp02",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "25 一次函数",
+  "title": "正比例函数",
+  "prerequisites": [
+    "math-sh2024-g8b-c3-kp01"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "正比例函数",
+    "图像"
+  ],
+  "source": "沪教版（五四制·2024）八下 25.2 正比例函数"
+}

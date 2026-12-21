@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c1-007",
+    "kp_id": "physics-sh2024-g8b-c1-kp04",
+    "wrong_pattern": "把深度h当成容器底到该点的距离",
+    "root_cause": "深度基准错",
+    "fix_strategy": "h是该点到自由液面的竖直距离",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c1-0021"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c1-008",
+    "kp_id": "physics-sh2024-g8b-c1-kp04",
+    "wrong_pattern": "认为液体压强与容器形状、液体多少有关",
+    "root_cause": "只与ρ和h有关",
+    "fix_strategy": "p=ρgh与容器形状、液体总量无关",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c1-0022"
+    ]
+  }
+]

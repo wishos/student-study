@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c5-001",
+    "kp_id": "physics-sh2024-g8a-c5-kp01",
+    "wrong_pattern": "说“一个物体也能产生力”",
+    "root_cause": "忽略力需两个物体",
+    "fix_strategy": "力是物体间相互作用，单独一个物体不会有力",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c5-0001"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c5-002",
+    "kp_id": "physics-sh2024-g8a-c5-kp01",
+    "wrong_pattern": "认为只有接触才有相互作用",
+    "root_cause": "忽略不接触的力",
+    "fix_strategy": "磁力、重力可不接触发生作用",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c5-0003"
+    ]
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8a-c3-0001",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "一元二次方程的一般形式是____（a≠0）。",
+    "answer": "ax²+bx+c=0",
+    "scaffold_hints": [
+      "L1 一般形式。",
+      "L2 ax²+bx+c=0。",
+      "L3 一元二次方程一般形式是 ax²+bx+c=0（a≠0）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0002",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "方程 x²−2x+1=0 中，a=____，b=____，c=____。",
+    "answer": "1；−2；1",
+    "scaffold_hints": [
+      "L1 带符号写系数。",
+      "L2 a=1,b=−2,c=1。",
+      "L3 x²−2x+1=0 中二次项系数 a=1，一次项系数 b=−2（含负号），常数项 c=1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0003",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列是一元二次方程的是（　）\nA. 2x+1=0　B. x²+2/x=0　C. x²−3x=0　D. x³−1=0",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 一个未知数、最高 2 次、整式。",
+      "L2 x²−3x=0 符合。",
+      "L3 A 是一次；B 含 1/x 不是整式；D 是三次；C 是一个未知数、最高 2 次的整式方程。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0004",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "把方程 (x+1)(x−2)=3 化为一般形式。",
+    "answer": "x²−x−5=0",
+    "scaffold_hints": [
+      "L1 展开再移项。",
+      "L2 x²−x−2=3 → x²−x−5=0。",
+      "L3 展开 (x+1)(x−2)=x²−x−2。方程 x²−x−2=3，移项得 x²−x−5=0。这就是一般形式。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0005",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "方程 2x²=8 的一般形式中，a=2，b=____，c=____。",
+    "answer": "0；−8",
+    "scaffold_hints": [
+      "L1 移项化为一般形式。",
+      "L2 2x²−8=0，b=0,c=−8。",
+      "L3 2x²=8 移项得 2x²−8=0。所以 a=2，b=0（无一次项），c=−8。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0006",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "方程 ax²+bx+c=0 一定是一元二次方程吗？说明理由。",
+    "answer": "不一定，需 a≠0",
+    "scaffold_hints": [
+      "L1 注意 a 的条件。",
+      "L2 a=0 时不是二次方程。",
+      "L3 不对。只有当 a≠0 时才是一元二次方程。若 a=0，方程变为 bx+c=0，是一元一次方程。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c3-0007",
+    "kp_ids": [
+      "math-sh2024-g8a-c3-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "一个长方形长比宽多 2 cm，面积为 15 cm²。设宽为 x cm，列出一元二次方程。",
+    "answer": "x²+2x−15=0",
+    "scaffold_hints": [
+      "L1 长=x+2，面积=长×宽。",
+      "L2 x(x+2)=15 → x²+2x−15=0。",
+      "L3 设宽为 x，则长为 x+2。面积 x(x+2)=15，展开 x²+2x=15，移项得 x²+2x−15=0。这是将实际问题转化为一元二次方程建模。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

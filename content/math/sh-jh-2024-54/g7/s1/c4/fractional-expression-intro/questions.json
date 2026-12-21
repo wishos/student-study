@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c4-0001",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "分母中含有____的式子叫分式。",
+    "answer": "字母",
+    "scaffold_hints": [
+      "L1 分式的标志。",
+      "L2 分母含字母。",
+      "L3 分式是两个整式相除且分母含有字母的式子，如 1/x。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0002",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "分式 1/(x−3) 有意义的条件是____。",
+    "answer": "x≠3",
+    "scaffold_hints": [
+      "L1 分母不能为 0。",
+      "L2 x−3≠0，即 x≠3。",
+      "L3 分式有意义要求分母不为 0：x−3≠0，所以 x≠3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0003",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列是分式的是（　）\nA. x/2　B. 2/x　C. (x+y)/3　D. 3/5",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 找分母含字母的。",
+      "L2 2/x 分母含 x。",
+      "L3 A、C 分母是数（2、3），是整式；D 是分数；B 分母含字母 x，是分式。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0004",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "当 x 取何值时，分式 (x+2)/(x−1) 有意义？",
+    "answer": "x≠1",
+    "scaffold_hints": [
+      "L1 分母不为 0。",
+      "L2 x−1≠0，x≠1。",
+      "L3 分式有意义要求分母 x−1≠0，所以 x≠1。当 x=1 时分母为 0，分式无意义。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0005",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "当 x 取何值时，分式 (x²−1)/(x−1) 的值为 0？",
+    "answer": "x=−1（x=1 要舍去）",
+    "scaffold_hints": [
+      "L1 分子为 0 且分母不为 0。",
+      "L2 x²−1=0 得 x=±1；x=1 时分母为 0 舍去，故 x=−1。",
+      "L3 分式值为 0 需分子 x²−1=0 且分母 x−1≠0。x²−1=0 得 x=±1；但 x=1 使分母为 0，必须舍去。所以 x=−1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0006",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "分式 3/(2x+1) 有意义的条件是____。",
+    "answer": "x≠−1/2",
+    "scaffold_hints": [
+      "L1 分母不为 0。",
+      "L2 2x+1≠0，x≠−1/2。",
+      "L3 分母 2x+1≠0，解得 x≠−1/2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c4-0007",
+    "kp_ids": [
+      "math-sh2024-g7a-c4-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "一个长方形面积为 S，宽为 a，则长为 S/a。若 S=2x²+4x、a=2x（x>0），用分式表示长并说明 x 的取值要求。",
+    "answer": "长=(2x²+4x)/(2x)=x+2；要求 x≠0",
+    "scaffold_hints": [
+      "L1 长=面积÷宽。",
+      "L2 分式分母 2x≠0，x≠0；又已知 x>0。",
+      "L3 长=S/a=(2x²+4x)/(2x)。这是分式，要求分母 2x≠0 即 x≠0；结合 x>0，所以 x>0。化简得长=x+2。答：长 (x+2)，x>0。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c4-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

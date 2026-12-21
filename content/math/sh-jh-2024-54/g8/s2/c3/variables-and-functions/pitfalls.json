@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8b-c3-001",
+    "kp_id": "math-sh2024-g8b-c3-kp01",
+    "wrong_pattern": "认为 y²=x 中 y 是 x 的函数",
+    "root_cause": "y 不唯一",
+    "fix_strategy": "y²=x 中 x=4 时 y=±2，不唯一，所以 y 不是 x 的函数。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c3-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g8b-c3-002",
+    "kp_id": "math-sh2024-g8b-c3-kp01",
+    "wrong_pattern": "混淆自变量与因变量",
+    "root_cause": "谁随谁变",
+    "fix_strategy": "主动变化的是自变量，随之变化的是因变量。路程随时间变，时间是自变量。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c3-0002"
+    ]
+  }
+]

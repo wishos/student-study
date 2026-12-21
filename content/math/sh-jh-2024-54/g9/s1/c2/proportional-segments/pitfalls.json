@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c2-001",
+    "kp_id": "math-sh2024-g9a-c2-kp01",
+    "wrong_pattern": "比例式交叉相乘写错",
+    "root_cause": "内项外项混淆",
+    "fix_strategy": "a/b=c/d 时外项积 ad 等于内项积 bc。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c2-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c2-002",
+    "kp_id": "math-sh2024-g9a-c2-kp01",
+    "wrong_pattern": "比例中项取负值",
+    "root_cause": "线段长度非负",
+    "fix_strategy": "线段长度的比例中项取正数。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c2-0002"
+    ]
+  }
+]

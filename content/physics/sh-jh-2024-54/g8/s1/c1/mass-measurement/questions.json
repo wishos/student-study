@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c1-0013",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "换算：0.6 kg＝____ g，2 t＝____ kg。",
+    "answer": "600；2000",
+    "scaffold_hints": [
+      "L1 按1000进率。",
+      "L2 大化小乘1000。",
+      "L3 0.6×1000=600 g；2×1000=2000 kg。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c1-0014",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "把一块铁从地球带到月球，它的质量____（选填变大/不变/变小）。",
+    "answer": "不变",
+    "scaffold_hints": [
+      "L1 质量是物体属性。",
+      "L2 质量不随位置改变。",
+      "L3 质量是物体含物质的多少，与位置无关；改变的是重力而非质量。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c1-0015",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "使用天平称量时，加砝码的顺序应为（　）\nA. 由小到大　B. 由大到小　C. 随意　D. 先加游码",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 从大砝码试起。",
+      "L2 由大到小效率高。",
+      "L3 先加大砝码，若超量再换小的，最后调游码，故选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c1-0016",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "天平右盘砝码为 50 g、20 g 各一个，游码示数 3.4 g，物体质量为多少？",
+    "answer": "73.4 g",
+    "scaffold_hints": [
+      "L1 砝码加游码。",
+      "L2 读数=砝码总和+游码。",
+      "L3 m=50+20+3.4=73.4 g。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c1-0017",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "某同学称量时误将物体放右盘、砝码放左盘，砝码共 50 g，游码 2.4 g，物体实际质量为多少？",
+    "answer": "47.6 g",
+    "scaffold_hints": [
+      "L1 放反要改公式。",
+      "L2 左盘=右盘+游码。",
+      "L3 放反时：砝码=物体+游码，故物体=50−2.4=47.6 g。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c1-0018",
+    "kp_ids": [
+      "physics-sh2024-g8a-c1-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "如何用天平测一滴水的质量（小于天平感量）？",
+    "answer": "累积法",
+    "scaffold_hints": [
+      "L1 一滴太轻测不出。",
+      "L2 测多滴求平均。",
+      "L3 用滴管向小杯滴100滴水，测总质量m；倒空杯测质量m₀；一滴质量=(m−m₀)/100。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

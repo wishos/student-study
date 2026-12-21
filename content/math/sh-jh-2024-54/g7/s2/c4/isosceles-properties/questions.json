@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7b-c4-0001",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "等腰三角形的两个____角相等。",
+    "answer": "底",
+    "scaffold_hints": [
+      "L1 等边对等角。",
+      "L2 底角相等。",
+      "L3 等腰三角形两个底角相等（等边对等角）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0002",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "等腰三角形顶角的平分线、底边上的中线、底边上的高____。",
+    "answer": "互相重合（三线合一）",
+    "scaffold_hints": [
+      "L1 三线合一。",
+      "L2 三线合一。",
+      "L3 等腰三角形顶角平分线、底边中线、底边高三线合一，互相重合。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0003",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "等腰三角形顶角 80°，底角是（　）\nA. 50°　B. 80°　C. 40°　D. 100°",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 两底角相等。",
+      "L2 (180−80)÷2=50°。",
+      "L3 底角=(180°−80°)÷2=50°。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0004",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "等腰三角形一个底角是 65°，求顶角。",
+    "answer": "50°",
+    "scaffold_hints": [
+      "L1 两底角相等。",
+      "L2 顶角=180−65×2=50°。",
+      "L3 两底角都是 65°，顶角=180°−65°×2=180°−130°=50°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0005",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "等腰三角形 ABC 中 AB=AC，AD⊥BC 于 D。若 BC=8，求 BD。",
+    "answer": "4",
+    "scaffold_hints": [
+      "L1 三线合一，AD 是中线。",
+      "L2 D 是 BC 中点，BD=8÷2=4。",
+      "L3 等腰三角形中底边上的高 AD 也是底边中线（三线合一），所以 D 是 BC 中点，BD=BC÷2=8÷2=4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0006",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "等腰三角形是轴对称图形，它的对称轴是____所在直线。",
+    "answer": "顶角平分线（底边中线/底边高）",
+    "scaffold_hints": [
+      "L1 对称轴。",
+      "L2 顶角平分线所在直线。",
+      "L3 等腰三角形的对称轴是顶角平分线（也就是底边中线、底边高）所在的直线。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c4-0007",
+    "kp_ids": [
+      "math-sh2024-g7b-c4-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "等腰三角形顶角比底角的 2 倍少 20°，求各角。",
+    "answer": "顶角 60°，底角各 60°",
+    "scaffold_hints": [
+      "L1 设底角 x，顶角 2x−20。",
+      "L2 x+x+(2x−20)=180，4x=200，x=50？核对：2x−20=80，顶 80，底 50,50。",
+      "L3 设底角为 x，则顶角为 2x−20°。由内角和：x+x+(2x−20)=180，4x=200，x=50°。顶角=2×50−20=80°。答：两底角各 50°，顶角 80°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c4-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

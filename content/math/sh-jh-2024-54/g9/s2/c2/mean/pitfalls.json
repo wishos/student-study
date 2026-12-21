@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9b-c2-003",
+    "kp_id": "math-sh2024-g9b-c2-kp02",
+    "wrong_pattern": "忘记除以数据个数",
+    "root_cause": "只求和。",
+    "fix_strategy": "平均数必须除以数据总个数。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c2-0007"
+    ]
+  },
+  {
+    "id": "pf-math-g9b-c2-004",
+    "kp_id": "math-sh2024-g9b-c2-kp02",
+    "wrong_pattern": "加权时分母用权重个数",
+    "root_cause": "分母是权重之和",
+    "fix_strategy": "加权平均数分母是各权重之和。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c2-0008"
+    ]
+  }
+]

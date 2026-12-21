@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c3-007",
+    "kp_id": "physics-sh2024-g8a-c3-kp04",
+    "wrong_pattern": "同时改变弦的长短和粗细无法判断原因",
+    "root_cause": "未控制变量",
+    "fix_strategy": "一次只改变一个因素，其余保持不变",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c3-0022"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c3-008",
+    "kp_id": "physics-sh2024-g8a-c3-kp04",
+    "wrong_pattern": "认为吹管乐器是管子本身振动发声",
+    "root_cause": "搞错声源",
+    "fix_strategy": "管乐器靠内部空气柱振动发声",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c3-0021"
+    ]
+  }
+]

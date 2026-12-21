@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7b-c2-001",
+    "kp_id": "math-sh2024-g7b-c2-kp01",
+    "wrong_pattern": "把相邻但和不为 180° 的角当邻补角",
+    "root_cause": "邻补角须互补",
+    "fix_strategy": "邻补角既相邻又互补（和为 180°），两个条件都要满足。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c2-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g7b-c2-002",
+    "kp_id": "math-sh2024-g7b-c2-kp01",
+    "wrong_pattern": "认为对顶角也互补",
+    "root_cause": "对顶角相等不互补",
+    "fix_strategy": "对顶角相等，但不一定互补；只有都等于 90° 时才互补。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c2-0002"
+    ]
+  }
+]

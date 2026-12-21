@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c4-005",
+    "kp_id": "physics-sh2024-g8b-c4-kp03",
+    "wrong_pattern": "认为晶体熔化时吸热温度升高",
+    "root_cause": "熔化时温度不变",
+    "fix_strategy": "晶体熔化吸热但温度保持熔点不变",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c4-0013"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c4-006",
+    "kp_id": "physics-sh2024-g8b-c4-kp03",
+    "wrong_pattern": "把所有固体都当成晶体",
+    "root_cause": "晶体非晶体要区分",
+    "fix_strategy": "冰金属是晶体，玻璃松香蜡是非晶体",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c4-0016"
+    ]
+  }
+]

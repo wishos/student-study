@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g8b-c3-kp04",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "25 一次函数",
+  "title": "一次函数的应用",
+  "prerequisites": [
+    "math-sh2024-g8b-c3-kp03"
+  ],
+  "difficulty": 4,
+  "cognitive_level": "综合",
+  "tags": [
+    "一次函数",
+    "应用",
+    "建模"
+  ],
+  "source": "沪教版（五四制·2024）八下 25.4 一次函数的应用"
+}

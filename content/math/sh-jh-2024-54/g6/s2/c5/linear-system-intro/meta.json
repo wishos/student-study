@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g6b-c5-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 2,
+  "chapter": "9 二元一次方程组",
+  "title": "二元一次方程组的概念",
+  "prerequisites": [
+    "math-sh2024-g6b-c1-kp02",
+    "math-sh2024-g6a-c3-kp02"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "方程组",
+    "二元一次",
+    "建模"
+  ],
+  "source": "沪教版（五四制·2024）六下 9.1 二元一次方程组的概念"
+}

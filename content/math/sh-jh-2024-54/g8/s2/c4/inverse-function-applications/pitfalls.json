@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8b-c4-005",
+    "kp_id": "math-sh2024-g8b-c4-kp03",
+    "wrong_pattern": "把反比例关系当正比例",
+    "root_cause": "乘积定值 vs 比值定值",
+    "fix_strategy": "速度×时间=路程（定值）→反比例；路程÷时间=速度（定值）→看具体哪个量固定。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c4-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g8b-c4-006",
+    "kp_id": "math-sh2024-g8b-c4-kp03",
+    "wrong_pattern": "忘记 k 的求解需要一组完整数据",
+    "root_cause": "需一组 (x,y)",
+    "fix_strategy": "求 k=xy 需要一组对应的 x、y 值。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c4-0016"
+    ]
+  }
+]

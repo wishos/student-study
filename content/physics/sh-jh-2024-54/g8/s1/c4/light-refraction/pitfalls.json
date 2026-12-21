@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c4-005",
+    "kp_id": "physics-sh2024-g8a-c4-kp03",
+    "wrong_pattern": "认为折射角总小于入射角",
+    "root_cause": "忽略介质方向",
+    "fix_strategy": "空气→水折射角小，水→空气折射角大",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c4-0013"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c4-006",
+    "kp_id": "physics-sh2024-g8a-c4-kp03",
+    "wrong_pattern": "把折射光线与界面夹角当折射角",
+    "root_cause": "角度基准错",
+    "fix_strategy": "角度从法线量起",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c4-0015"
+    ]
+  }
+]

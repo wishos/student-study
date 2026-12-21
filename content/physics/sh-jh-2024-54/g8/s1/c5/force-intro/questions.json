@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c5-0001",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "力是____对____的作用，单位是____。",
+    "answer": "物体；物体；牛顿(N)",
+    "scaffold_hints": [
+      "L1 力的定义。",
+      "L2 两物体相互作用。",
+      "L3 力是物体对物体的作用，至少涉及两个物体，单位是牛顿，符号N。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0002",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列现象主要说明力能改变物体形状的是（　）\nA. 踢飞足球　B. 拉弯弓　C. 刹车停车　D. 抛出的球下落",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 形变还是运动变化。",
+      "L2 拉弯弓是形变。",
+      "L3 拉弯弓是力使物体发生形变；其余都是改变运动状态，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0003",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "力的三要素是什么？为什么推门时握把手比握靠近合页处省力？",
+    "answer": "大小方向作用点；作用点影响效果",
+    "scaffold_hints": [
+      "L1 三要素决定效果。",
+      "L2 作用点离轴越远越省力。",
+      "L3 三要素是大小、方向、作用点。推门时握把手（离轴远）同样的力产生的转动效果更强，故更省力，说明作用点影响力的作用效果。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0004",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "用手拍桌子手会疼，用物理知识解释。",
+    "answer": "力的作用是相互的",
+    "scaffold_hints": [
+      "L1 手对桌施力。",
+      "L2 桌对手等大反向作用力。",
+      "L3 手拍桌时手对桌施力，由于物体间力的作用是相互的，桌也对手施加等大反向的力，所以手会疼。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0005",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "关于力的作用效果，下列说法错误的是（　）\nA. 可使物体由静到动　B. 可使物体形变　C. 可改变运动方向　D. 可改变物体质量",
+    "answer": "D",
+    "scaffold_hints": [
+      "L1 力不能改变质量。",
+      "L2 质量是物体属性。",
+      "L3 力能改变运动状态（速度大小、方向）和形状，但不能改变质量，选D。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0006",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "举出两个不接触也能产生力的例子，并指出施力物体。",
+    "answer": "重力/磁力",
+    "scaffold_hints": [
+      "L1 非接触力存在。",
+      "L2 重力磁力不需接触。",
+      "L3 ①苹果下落受重力，施力物体是地球；②磁铁吸引铁钉，施力物体是磁铁（同名磁极相斥也是）。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

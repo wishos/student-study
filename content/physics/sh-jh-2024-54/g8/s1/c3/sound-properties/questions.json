@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c3-0007",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "音调由发声体振动的____决定，响度主要由____决定。",
+    "answer": "频率；振幅",
+    "scaffold_hints": [
+      "L1 区分两个特性。",
+      "L2 频率定音调，振幅定响度。",
+      "L3 音调由频率决定，响度由振幅决定（还与距离有关）。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0008",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "“震耳欲聋”形容声音的（　）\nA. 音调高　B. 响度大　C. 音色好　D. 频率高",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 震耳说明声音大。",
+      "L2 声音大小是响度。",
+      "L3 “震耳欲聋”指声音很强、响度大，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0009",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": " discriminating 不同乐器靠声音的（　）\nA. 音调　B. 响度　C. 音色　D. 声速",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 区分乐器看音色。",
+      "L2 材料结构决定音色。",
+      "L3 不同乐器材料和结构不同，音色不同，据此分辨，选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0010",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "男低音歌声音调低但声音很响，说明音调与响度由什么决定？",
+    "answer": "音调由频率、响度由振幅",
+    "scaffold_hints": [
+      "L1 两特性相互独立。",
+      "L2 频率低=音调低，振幅大=响度大。",
+      "L3 音调低是频率低，声音响是振幅大；音调与响度由不同因素决定，互不影响。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0011",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 4,
+    "stem": "人耳能听到的声音频率范围约为（　）\nA. 20~20000 Hz　B. 0~340 Hz　C. 低于20 Hz　D. 高于20000 Hz",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 记住可听范围。",
+      "L2 低于20为次声，高于20000为超声。",
+      "L3 人耳可听频率约20~20000 Hz，选A。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c3-0012",
+    "kp_ids": [
+      "physics-sh2024-g8a-c3-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "向保温瓶内倒水时，听声音能判断水是否满了，为什么？",
+    "answer": "空气柱变短音调升高",
+    "scaffold_hints": [
+      "L1 瓶内空气柱振动发声。",
+      "L2 水增多空气柱变短，频率变高。",
+      "L3 倒水时瓶内空气柱振动发声；水越多空气柱越短，振动频率越高、音调越高，听到音调明显升高说明水快满了。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

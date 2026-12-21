@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7b-c2-007",
+    "kp_id": "math-sh2024-g7b-c2-kp04",
+    "wrong_pattern": "混淆判定与性质，用平行去'判定'平行",
+    "root_cause": "方向搞反",
+    "fix_strategy": "判定已知角关系求平行；性质已知平行求角关系。审题看'已知'。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c2-0022"
+    ]
+  },
+  {
+    "id": "pf-math-g7b-c2-008",
+    "kp_id": "math-sh2024-g7b-c2-kp04",
+    "wrong_pattern": "平行线同旁内角说成相等",
+    "root_cause": "应互补",
+    "fix_strategy": "两直线平行，同旁内角互补（和为 180°），不是相等。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c2-0023"
+    ]
+  }
+]

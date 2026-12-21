@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7b-c1-0015",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "不等式组的解集是各不等式解集的____部分。",
+    "answer": "公共（交集）",
+    "scaffold_hints": [
+      "L1 组解集的定义。",
+      "L2 公共部分。",
+      "L3 不等式组的解集是各个不等式解集的公共部分（交集），要同时满足所有不等式。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0016",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "x>3 且 x>5 的解集是 x____5。",
+    "answer": ">",
+    "scaffold_hints": [
+      "L1 大大取大。",
+      "L2 x>5。",
+      "L3 两个都是 '大于'，取较大的界：x>5。口诀'大大取大'。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0017",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "不等式组 {x>1, x<4} 的解集是（　）\nA. x>1　B. x<4　C. 1<x<4　D. 无解",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 大小小大中间找。",
+      "L2 1<x<4。",
+      "L3 x>1 与 x<4 的公共部分是 1<x<4。口诀'大小小大中间找'。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0018",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "解不等式组 {x+1>2, 2x<8}。",
+    "answer": "1<x<4",
+    "scaffold_hints": [
+      "L1 分别解再取交集。",
+      "L2 x>1 且 x<4，得 1<x<4。",
+      "L3 由 x+1>2 得 x>1；由 2x<8 得 x<4。公共部分是 1<x<4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0019",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "解不等式组 {x≥−1, x<3}，并在数轴上表示。",
+    "answer": "−1≤x<3",
+    "scaffold_hints": [
+      "L1 一个含等号一个不含。",
+      "L2 −1≤x<3。",
+      "L3 x≥−1 且 x<3 的公共部分是 −1≤x<3。数轴上 −1 处实心点、3 处空心点，中间连线。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0020",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "不等式组 {x>5, x<2} 的解集是____。",
+    "answer": "无解",
+    "scaffold_hints": [
+      "L1 有无公共部分？",
+      "L2 没有，无解。",
+      "L3 x>5 与 x<2 无公共部分，不等式组无解。口诀'大大小小无解了'。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0021",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "某数 x 满足：x 的 2 倍大于 4，且 x 比 5 小。求 x 的取值范围。",
+    "answer": "2<x<5",
+    "scaffold_hints": [
+      "L1 翻译两个条件。",
+      "L2 2x>4 得 x>2；x<5。公共部分 2<x<5。",
+      "L3 条件一：2x>4 → x>2。条件二：x<5。公共部分 2<x<5。答：2<x<5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

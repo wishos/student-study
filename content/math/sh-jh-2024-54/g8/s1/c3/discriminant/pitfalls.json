@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8a-c3-007",
+    "kp_id": "math-sh2024-g8a-c3-kp04",
+    "wrong_pattern": "Δ=0 说成'有一个根'",
+    "root_cause": "是两个相等的实根",
+    "fix_strategy": "Δ=0 时有两个相等的实数根（重根），说'两个相等实根'更准确。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c3-0022"
+    ]
+  },
+  {
+    "id": "pf-math-g8a-c3-008",
+    "kp_id": "math-sh2024-g8a-c3-kp04",
+    "wrong_pattern": "求参数范围时忘记 a≠0",
+    "root_cause": "二次项系数条件",
+    "fix_strategy": "若含参数在二次项，讨论时要注意 a≠0，否则可能退化成一次方程。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c3-0023"
+    ]
+  }
+]

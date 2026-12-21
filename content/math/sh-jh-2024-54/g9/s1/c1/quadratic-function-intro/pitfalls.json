@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c1-001",
+    "kp_id": "math-sh2024-g9a-c1-kp01",
+    "wrong_pattern": "见到 x² 就判定为二次函数",
+    "root_cause": "忽略 a≠0 与函数形式",
+    "fix_strategy": "只有化为 y=ax²+bx+c 且 a≠0 才是二次函数。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c1-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c1-002",
+    "kp_id": "math-sh2024-g9a-c1-kp01",
+    "wrong_pattern": "把 y=2/x² 当成二次函数",
+    "root_cause": "未知数不能在分母",
+    "fix_strategy": "二次函数右边是关于 x 的整式，x 不能在分母或根号中。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c1-0002"
+    ]
+  }
+]

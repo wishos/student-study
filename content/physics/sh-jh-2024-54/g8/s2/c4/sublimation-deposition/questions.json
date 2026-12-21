@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c4-0019",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "升华是物质由固态直接变为____态，需要____热。",
+    "answer": "气；吸",
+    "scaffold_hints": [
+      "L1 升华概念。",
+      "L2 固到气吸热。",
+      "L3 升华是固态直接变气态，不经过液态，需要吸热。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c4-0020",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列现象属于凝华的是（　）\nA. 露珠　B. 霜　C. 冰熔化　D. 湿衣晾干",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 凝华是气→固。",
+      "L2 霜是水蒸气直接成冰晶。",
+      "L3 霜是空气中水蒸气遇冷直接凝华成固态小冰晶；露是液化，冰熔化是熔化，晾干是汽化。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c4-0021",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "六种物态变化中，哪些吸热、哪些放热？",
+    "answer": "熔化汽化升华吸热；凝固液化凝华放热",
+    "scaffold_hints": [
+      "L1 归类总结。",
+      "L2 按吸放热分两组。",
+      "L3 吸热：熔化、汽化、升华；放热：凝固、液化、凝华。可记“熔汽升吸热，凝液凝放热”。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c4-0022",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "干冰（固态二氧化碳）常用于人工降雨，利用了什么物态变化？",
+    "answer": "升华吸热",
+    "scaffold_hints": [
+      "L1 干冰直接变气体。",
+      "L2 升华吸热降温。",
+      "L3 干冰在常温下迅速升华成二氧化碳气体并大量吸热，使周围空气温度骤降，水蒸气遇冷凝华或液化成小水滴形成降雨。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c4-0023",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "用久的灯泡钨丝会变细，这是钨发生了（　）\nA. 熔化　B. 升华　C. 凝华　D. 汽化",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 固态钨直接变气态。",
+      "L2 钨丝升华变细。",
+      "L3 灯丝高温下固态钨直接变成钨蒸气，是升华现象，使钨丝逐渐变细，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c4-0024",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "冬天玻璃窗上的冰花出现在室内一侧还是室外一侧？为什么？",
+    "answer": "室内一侧，凝华",
+    "scaffold_hints": [
+      "L1 分析水蒸气来源。",
+      "L2 室内暖湿水蒸气遇冷玻璃凝华。",
+      "L3 冰花出现在室内一侧：室内温暖的水蒸气遇到冰冷的玻璃，直接凝华成小冰晶附在玻璃内表面；室外空气干燥水蒸气少。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

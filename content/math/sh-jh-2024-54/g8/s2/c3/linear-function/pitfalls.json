@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8b-c3-005",
+    "kp_id": "math-sh2024-g8b-c3-kp03",
+    "wrong_pattern": "把 b 说成与 x 轴交点",
+    "root_cause": "b 是与 y 轴交点纵坐标",
+    "fix_strategy": "令 x=0 得 y=b，所以与 y 轴交于 (0,b)。与 x 轴交点需令 y=0 解 x=−b/k。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c3-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g8b-c3-006",
+    "kp_id": "math-sh2024-g8b-c3-kp03",
+    "wrong_pattern": "增减性只看 b",
+    "root_cause": "增减性由 k 决定",
+    "fix_strategy": "k>0 递增、k<0 递减，与 b 无关。b 只影响上下位置。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c3-0016"
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "id": "math-sh2024-g8b-c3-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "25 一次函数",
+  "title": "变量与函数",
+  "prerequisites": [
+    "math-sh2024-g8b-c2-kp01"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "函数",
+    "变量"
+  ],
+  "source": "沪教版（五四制·2024）八下 25.1 变量与函数"
+}

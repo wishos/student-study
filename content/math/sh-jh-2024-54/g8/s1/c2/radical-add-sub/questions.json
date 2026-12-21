@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8a-c2-0015",
+    "kp_ids": [
+      "math-sh2024-g8a-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "2√3+3√3=____。",
+    "answer": "5√3",
+    "scaffold_hints": [
+      "L1 同类根式合并。",
+      "L2 系数 2+3=5。",
+      "L3 2√3+3√3=(2+3)√3=5√3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c2-0016",
+    "kp_ids": [
+      "math-sh2024-g8a-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "5√2−2√2=____。",
+    "answer": "3√2",
+    "scaffold_hints": [
+      "L1 同类合并。",
+      "L2 5−2=3。",
+      "L3 5√2−2√2=(5−2)√2=3√2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c2-0017",
+    "kp_ids": [
+      "math-sh2024-g8a-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列能合并的是（　）\nA. √2 与 √3　B. √2 与 2√2　C. √2 与 √5　D. √2 与 √6",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 找同类根式。",
+      "L2 √2 与 2√2 同类。",
+      "L3 同类二次根式化简后被开方数相同。√2 与 2√2 都是 √2，能合并。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c2-0018",
+    "kp_ids": [
+      "math-sh2024-g8a-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "计算：√12+√3。",
+    "answer": "3√3",
+    "scaffold_hints": [
+      "L1 先化简 √12。",
+      "L2 √12=2√3，2√3+√3=3√3。",
+      "L3 √12=2√3，所以 √12+√3=2√3+√3=3√3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c2-0019",
+    "kp_ids": [
+      "math-sh2024-g8a-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "计算：√8−√2。",
+    "answer": "√2",
+    "scaffold_hints": [
+      "L1 先化简 √8。",
+      "L2 √8=2√2，2√2−√2=√2。",
+      "L3 √8=2√2，所以 √8−√2=2√2−√2=√2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c2-0020",
+    "kp_ids": [
+      "math-sh2024-g8a-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "√2+√3 能否合并？____（填'能'或'不能'）。",
+    "answer": "不能",
+    "scaffold_hints": [
+      "L1 被开方数不同。",
+      "L2 不能。",
+      "L3 √2 与 √3 被开方数不同，不是同类二次根式，不能合并。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c2-0021",
+    "kp_ids": [
+      "math-sh2024-g8a-c2-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "计算：(√2+1)(√2−1)（提示：可用平方差公式）。",
+    "answer": "1",
+    "scaffold_hints": [
+      "L1 平方差公式。",
+      "L2 (√2)²−1²=2−1=1。",
+      "L3 (√2+1)(√2−1)=(√2)²−1²=2−1=1。二次根式运算也可用乘法公式，结果是有理数 1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "id": "physics-sh2024-g8b-c1-kp02",
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "6 密度与压强",
+  "title": "固体和液体密度的测量",
+  "prerequisites": [
+    "physics-sh2024-g8a-c1-kp03",
+    "physics-sh2024-g8b-c1-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "实验",
+    "量筒",
+    "排水法",
+    "密度测量"
+  ],
+  "source": "沪科版（五四制·2024）八下 6.2 固体、液体密度的测量"
+}

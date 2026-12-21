@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c1-0031",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp06"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "流体中流速越大的位置，压强越____。",
+    "answer": "小",
+    "scaffold_hints": [
+      "L1 记住伯努利关系。",
+      "L2 流速与压强反向变化。",
+      "L3 在流体中，流速越大的地方压强越小。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0032",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp06"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "向两张下垂纸片中间吹气，两纸片会（　）\nA. 分开　B. 靠拢　C. 不动　D. 上升",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 中间气流快压强小。",
+      "L2 外侧大气压把纸压向中间。",
+      "L3 中间吹气使两纸间空气流速大、压强小，外侧压强大把纸片压向中间而靠拢，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0033",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp06"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "飞机机翼为什么能产生升力？",
+    "answer": "上下压强差",
+    "scaffold_hints": [
+      "L1 上表面流速大压强小。",
+      "L2 下表面压强大产生向上合力。",
+      "L3 机翼上表面弯曲，空气流速大压强小；下表面较平流速小压强大，上下压强差产生向上的升力。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-012"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0034",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp06"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "火车站站台为什么要画安全线？",
+    "answer": "列车经过时附近压强小",
+    "scaffold_hints": [
+      "L1 气流快压强小。",
+      "L2 外侧大气压把人推向列车。",
+      "L3 列车高速进站时带动人与车之间空气快速流动、压强减小，人外侧大气压较大，可能把人推向列车发生危险，故设安全线。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-012"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0035",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp06"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "两艘船并排同向快速行驶容易相撞，原因是（　）\nA. 两船间水流慢压强大　B. 两船间水流快压强小　C. 重力作用　D. 浮力变化",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 两船间水流快。",
+      "L2 压强小外侧推拢。",
+      "L3 两船之间水流通道变窄流速增大、压强减小，外侧水压大把两船推向中间易相撞，选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-012"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c1-0036",
+    "kp_ids": [
+      "physics-sh2024-g8b-c1-kp06"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "用一张纸条设计实验演示流体压强与流速关系。",
+    "answer": "吹气纸条上飘",
+    "scaffold_hints": [
+      "L1 吹气使上方流速大。",
+      "L2 上方压强小纸条被托起。",
+      "L3 把纸条一端贴在下唇下方，沿纸条上方向前吹气，上方空气流速大压强小，下方压强大把纸条托起飘起来，演示流速大压强小。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c1-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

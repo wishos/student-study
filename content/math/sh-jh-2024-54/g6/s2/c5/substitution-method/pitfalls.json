@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c5-003",
+    "kp_id": "math-sh2024-g6b-c5-kp02",
+    "wrong_pattern": "代入时忘记加括号，如把 2y 中的 y=6−x 代入写成 2·6−x",
+    "root_cause": "整体代入意识不足",
+    "fix_strategy": "强调把表达式看作整体，代入后加括号：2(6−x)。用去括号法则展开。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c5-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c5-004",
+    "kp_id": "math-sh2024-g6b-c5-kp02",
+    "wrong_pattern": "回代时代回用过的方程导致恒等式，求不出另一个未知数",
+    "root_cause": "回代目标方程选错",
+    "fix_strategy": "求出一个未知数后，代回'另一个'（未用来变形的）方程，或原方程均可，但不要代回变形后的式子（会得到 6=6）。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c5-0009"
+    ]
+  }
+]

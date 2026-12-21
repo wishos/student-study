@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c2-007",
+    "kp_id": "math-sh2024-g7a-c2-kp04",
+    "wrong_pattern": "(a+b)(b−a) 误用公式得 a²−b²",
+    "root_cause": "项的顺序不一致",
+    "fix_strategy": "公式要求'相同项'在前且顺序一致。(a+b)(b−a)=−(a+b)(a−b)=b²−a²，注意符号。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c2-0022"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c2-008",
+    "kp_id": "math-sh2024-g7a-c2-kp04",
+    "wrong_pattern": "(x+3)(x−3) 算成 x²−3² 后写成 x²−3",
+    "root_cause": "b 要平方",
+    "fix_strategy": "b=3，b²=9，结果是 x²−9 不是 x²−3。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c2-0023"
+    ]
+  }
+]

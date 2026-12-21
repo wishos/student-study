@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g9b-c2-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 9,
+  "semester": 2,
+  "chapter": "32 抽样与数据分析",
+  "title": "总体与样本",
+  "prerequisites": [
+    "math-sh2024-g6b-c3-kp02"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "总体",
+    "个体",
+    "样本",
+    "抽样"
+  ],
+  "source": "沪教版（五四制·2024）九下 32.1 总体与样本"
+}

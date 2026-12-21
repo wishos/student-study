@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9b-c1-003",
+    "kp_id": "math-sh2024-g9b-c1-kp02",
+    "wrong_pattern": "不在同圆或等圆中套用定理",
+    "root_cause": "前提缺失",
+    "fix_strategy": "定理必须在同圆或等圆中成立。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c1-0007"
+    ]
+  },
+  {
+    "id": "pf-math-g9b-c1-004",
+    "kp_id": "math-sh2024-g9b-c1-kp02",
+    "wrong_pattern": "把弧相等说成弧长相等就够了",
+    "root_cause": "弧是图形",
+    "fix_strategy": "这里指弧本身相等（可重合），不只是长度数值相等。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c1-0008"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g6a-c3-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 1,
+  "chapter": "3 一元一次方程",
+  "title": "方程与列方程",
+  "prerequisites": [
+    "math-sh2024-g6a-c2-kp02"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "方程",
+    "未知数",
+    "等量关系",
+    "列方程"
+  ],
+  "source": "沪教版（五四制·2024）六上 3.1 方程与列方程"
+}

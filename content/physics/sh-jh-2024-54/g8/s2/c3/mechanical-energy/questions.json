@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c3-0019",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "动能大小与物体的质量和____有关；重力势能与质量和____有关。",
+    "answer": "速度；高度",
+    "scaffold_hints": [
+      "L1 影响因素。",
+      "L2 质量+速度/高度。",
+      "L3 动能与质量和速度有关，重力势能与质量和高度有关。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0020",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列物体具有动能的是（　）\nA. 静止的书　B. 流动的水　C. 拉弯的弓　D. 高处的石头",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 动能是运动的能。",
+      "L2 流动的水在运动。",
+      "L3 流动的水在运动具有动能；拉弯的弓有弹性势能，高处石头有重力势能，静止书无动能。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0021",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "滚摆下降又上升的过程中能量如何转化？",
+    "answer": "重力势能与动能相互转化",
+    "scaffold_hints": [
+      "L1 分析高度速度变化。",
+      "L2 下降势能转动能，上升动能转势能。",
+      "L3 滚摆下降时高度降低、速度增大，重力势能转化为动能；上升时速度减小、高度升高，动能转化为重力势能。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0022",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "自由下落的物体（不计空气阻力）机械能守恒吗？为什么？",
+    "answer": "守恒",
+    "scaffold_hints": [
+      "L1 只有势能动能转化。",
+      "L2 无其他形式能参与。",
+      "L3 守恒。不计空气阻力时只有重力做功，重力势能全部转化为动能，动能与势能之和（机械能）保持不变。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0023",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "汽车上坡前加速，是为了（　）\nA. 增大惯性　B. 增大动能以利爬坡　C. 减小重力　D. 省功",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 动能转化为势能。",
+      "L2 速度大动能大。",
+      "L3 上坡前加速使动能增大，上坡时动能转化为重力势能，更容易爬上坡；惯性只与质量有关，不因加速增大。选B。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0024",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "举一个生活中动能和势能相互转化的例子并说明。",
+    "answer": "荡秋千等",
+    "scaffold_hints": [
+      "L1 找高度速度变化。",
+      "L2 势能与动能交替。",
+      "L3 荡秋千：从最高点向最低点运动时高度降低、速度增大，重力势能转化为动能；从最低点向最高点时动能转化为重力势能。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

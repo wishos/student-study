@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9a-c1-0019",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "已知二次函数顶点为 (2,3)，最简便的设式是（　）\nA. y=ax²+bx+c　B. y=a(x−2)²+3　C. y=a(x+2)²+3　D. y=ax²+3",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 用顶点式。",
+      "L2 顶点 (h,k)=(2,3)。",
+      "L3 顶点式为 y=a(x−h)²+k，代入 h=2,k=3 得 y=a(x−2)²+3。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0020",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "已知抛物线过 (0,0)、(1,2)、(−1,0)，设一般式可得 c=____。",
+    "answer": "0",
+    "scaffold_hints": [
+      "L1 代入 x=0。",
+      "L2 点 (0,0) 代入得 c=0。",
+      "L3 y=ax²+bx+c 中令 x=0,y=0，得 c=0。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0021",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "抛物线 y=ax²+bx+c 过 (0,3)，则 c=____。",
+    "answer": "3",
+    "scaffold_hints": [
+      "L1 y 轴截距。",
+      "L2 x=0 时 y=c。",
+      "L3 令 x=0 得 y=c=3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0022",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "求过 (0,1)、(1,4)、(−1,2) 的二次函数表达式。",
+    "answer": "y=(3/2)x²+(1/2)x+1",
+    "scaffold_hints": [
+      "L1 设一般式代入。",
+      "L2 c=1，a+b=3，a−b=1。",
+      "L3 设 y=ax²+bx+c。由三点得 c=1，a+b=3，a−b=1，解得 a=3/2，b=1/2。所以 y=3/2 x²+1/2 x+1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0023",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "抛物线顶点为 (1,−2)，且过 (0,0)，求表达式。",
+    "answer": "y=2(x−1)²−2",
+    "scaffold_hints": [
+      "L1 设顶点式。",
+      "L2 y=a(x−1)²−2，代入 (0,0)。",
+      "L3 设 y=a(x−1)²−2，代入 (0,0) 得 0=a−2，a=2。所以 y=2(x−1)²−2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c1-0024",
+    "kp_ids": [
+      "math-sh2024-g9a-c1-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "抛物线与 x 轴交于 (−1,0)、(3,0)，且过 (0,−3)，求表达式。",
+    "answer": "y=x²−2x−3",
+    "scaffold_hints": [
+      "L1 设交点式。",
+      "L2 y=a(x+1)(x−3)，代入 (0,−3)。",
+      "L3 设 y=a(x+1)(x−3)。代入 (0,−3) 得 −3=−3a，a=1。所以 y=(x+1)(x−3)=x²−2x−3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

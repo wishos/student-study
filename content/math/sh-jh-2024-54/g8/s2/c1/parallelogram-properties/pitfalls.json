@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8b-c1-003",
+    "kp_id": "math-sh2024-g8b-c1-kp02",
+    "wrong_pattern": "认为平行四边形对角线相等",
+    "root_cause": "只有矩形对角线相等",
+    "fix_strategy": "一般平行四边形对角线互相平分但不一定相等。矩形、正方形对角线才相等。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c1-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g8b-c1-004",
+    "kp_id": "math-sh2024-g8b-c1-kp02",
+    "wrong_pattern": "把邻角说成相等",
+    "root_cause": "邻角互补，对角相等",
+    "fix_strategy": "平行四边形对角相等、邻角互补（和为 180°）。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c1-0009"
+    ]
+  }
+]

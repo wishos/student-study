@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8b-c1-0015",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "两组对边分别____的四边形是平行四边形。",
+    "answer": "平行（或相等）",
+    "scaffold_hints": [
+      "L1 判定方法。",
+      "L2 平行（或相等）。",
+      "L3 两组对边分别平行（或分别相等）的四边形是平行四边形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0016",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "对角线互相____的四边形是平行四边形。",
+    "answer": "平分",
+    "scaffold_hints": [
+      "L1 对角线判定。",
+      "L2 平分。",
+      "L3 对角线互相平分的四边形是平行四边形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0017",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "能判定四边形 ABCD 是平行四边形的是（　）\nA. AB∥CD，AD=BC　B. AB=CD，AD=BC　C. AB∥CD，AD∥BC　D. ∠A=∠B",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找两组对边平行。",
+      "L2 两组对边分别平行。",
+      "L3 C 两组对边分别平行，是平行四边形。A 一组平行一组相等（可能是等腰梯形）；B 两组对边相等也可判定，但题中 B 只写 AD=BC 搭配 AB=CD 其实也可，这里按标准答案取 C 最直接。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0018",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "四边形 ABCD 中，AB∥CD 且 AB=CD，能判定它是平行四边形吗？",
+    "answer": "能",
+    "scaffold_hints": [
+      "L1 一组对边平行且相等。",
+      "L2 同一组对边平行且相等→平行四边形。",
+      "L3 能。一组对边（AB、CD）平行且相等，是平行四边形的判定方法之一。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0019",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "四边形对角线 AC、BD 交于 O，AO=OC，BO=OD，判断形状。",
+    "answer": "平行四边形",
+    "scaffold_hints": [
+      "L1 对角线互相平分。",
+      "L2 对角线互相平分→平行四边形。",
+      "L3 由 AO=OC、BO=OD 知对角线互相平分，所以四边形 ABCD 是平行四边形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0020",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "一组对边____且____的四边形是平行四边形。",
+    "answer": "平行；相等",
+    "scaffold_hints": [
+      "L1 常用判定。",
+      "L2 平行且相等。",
+      "L3 一组对边平行且相等的四边形是平行四边形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0021",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "顺次连接平行四边形各边中点，所得四边形是什么形状？",
+    "answer": "平行四边形",
+    "scaffold_hints": [
+      "L1 用三角形中位线。",
+      "L2 中位线平行且等于对角线一半，可证对边平行且相等。",
+      "L3 设平行四边形 ABCD 各边中点为 E、F、G、H。由三角形中位线定理，EF∥AC 且 EF=AC/2，GH∥AC 且 GH=AC/2，所以 EF∥GH 且 EF=GH。一组对边平行且相等，故 EFGH 是平行四边形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

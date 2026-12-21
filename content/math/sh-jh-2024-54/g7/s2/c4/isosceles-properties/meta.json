@@ -1,0 +1,19 @@
+{
+  "id": "math-sh2024-g7b-c4-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 2,
+  "chapter": "18 等腰三角形",
+  "title": "等腰三角形的性质",
+  "prerequisites": [
+    "math-sh2024-g7b-c3-kp02"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "应用",
+  "tags": [
+    "等腰三角形",
+    "性质"
+  ],
+  "source": "沪教版（五四制·2024）七下 18.1 等腰三角形的性质"
+}

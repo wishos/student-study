@@ -1,0 +1,18 @@
+{
+  "id": "math-sh2024-g6b-c3-kp02",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 2,
+  "chapter": "7 可能性与统计图表",
+  "title": "数据的收集与整理",
+  "prerequisites": [],
+  "difficulty": 2,
+  "cognitive_level": "应用",
+  "tags": [
+    "统计",
+    "数据",
+    "频数"
+  ],
+  "source": "沪教版（五四制·2024）六下 7.2 数据的收集、整理与表达"
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8b-c1-0008",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "平行四边形的对边____且____。",
+    "answer": "平行；相等",
+    "scaffold_hints": [
+      "L1 边的性质。",
+      "L2 平行且相等。",
+      "L3 平行四边形对边平行且相等。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0009",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "平行四边形的对角线互相____。",
+    "answer": "平分",
+    "scaffold_hints": [
+      "L1 对角线性质。",
+      "L2 互相平分。",
+      "L3 平行四边形的对角线互相平分。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0010",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "平行四边形 ABCD 中，∠A=60°，则 ∠C=（　）\nA. 60°　B. 120°　C. 30°　D. 90°",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 对角相等。",
+      "L2 ∠C=∠A=60°。",
+      "L3 平行四边形对角相等，∠C=∠A=60°。选 A。（邻角 ∠B=120°。）"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0011",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "平行四边形 ABCD 中，AB=5，BC=3，求周长。",
+    "answer": "16",
+    "scaffold_hints": [
+      "L1 对边相等。",
+      "L2 周长=2(5+3)=16。",
+      "L3 平行四边形对边相等，周长=2(AB+BC)=2(5+3)=16。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0012",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "平行四边形对角线交于 O，AC=10，BD=8，求 AO 和 BO。",
+    "answer": "AO=5，BO=4",
+    "scaffold_hints": [
+      "L1 对角线互相平分。",
+      "L2 AO=10÷2=5，BO=8÷2=4。",
+      "L3 平行四边形对角线互相平分，AO=AC÷2=5，BO=BD÷2=4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0013",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "平行四边形邻角之和为____度。",
+    "answer": "180",
+    "scaffold_hints": [
+      "L1 邻角互补。",
+      "L2 180°。",
+      "L3 平行四边形邻角互补，和为 180°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0014",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "平行四边形 ABCD 中，∠A 比 ∠B 大 40°，求各角。",
+    "answer": "∠A=∠C=110°，∠B=∠D=70°",
+    "scaffold_hints": [
+      "L1 邻角互补 + 对角相等。",
+      "L2 ∠A+∠B=180，∠A−∠B=40，解得 ∠A=110，∠B=70。",
+      "L3 平行四边形邻角互补：∠A+∠B=180°；又 ∠A−∠B=40°。两式相加 2∠A=220°，∠A=110°，∠B=70°。对角相等，∠C=110°，∠D=70°。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

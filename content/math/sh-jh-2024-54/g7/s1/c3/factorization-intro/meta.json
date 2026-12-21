@@ -1,0 +1,19 @@
+{
+  "id": "math-sh2024-g7a-c3-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 1,
+  "chapter": "12 因式分解",
+  "title": "因式分解的意义",
+  "prerequisites": [
+    "math-sh2024-g7a-c2-kp03"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "因式分解",
+    "整式乘法逆运算"
+  ],
+  "source": "沪教版（五四制·2024）七上 12.1 因式分解的意义"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c5-009",
+    "kp_id": "math-sh2024-g6b-c5-kp05",
+    "wrong_pattern": "消元时两次消去了不同的未知数，无法组成二元方程组",
+    "root_cause": "消元目标不明确",
+    "fix_strategy": "强调两次要消去'同一个'未知数，得到的两个方程合起来才是关于另两个未知数的二元方程组。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c5-0029"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c5-010",
+    "kp_id": "math-sh2024-g6b-c5-kp05",
+    "wrong_pattern": "只消一次就开始求解，未降到位",
+    "root_cause": "三元未完全化为二元",
+    "fix_strategy": "必须消去一个未知数得到两个二元方程，再解二元方程组。检查：最后是否还剩三个未知数在同一个方程里。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c5-0030"
+    ]
+  }
+]

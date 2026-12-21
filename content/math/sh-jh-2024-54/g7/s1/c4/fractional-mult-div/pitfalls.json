@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c4-005",
+    "kp_id": "math-sh2024-g7a-c4-kp03",
+    "wrong_pattern": "分式除法忘记取倒数，直接分子除分子分母除分母",
+    "root_cause": "除法法则错误",
+    "fix_strategy": "a/b÷c/d=a/b·d/c，除数要取倒数。可类比分数除法。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c4-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c4-006",
+    "kp_id": "math-sh2024-g7a-c4-kp03",
+    "wrong_pattern": "先乘开再约分导致式子复杂",
+    "root_cause": "没先分解因式",
+    "fix_strategy": "先把分子分母分解因式，能约的先约，再相乘。养成'先分解'习惯。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c4-0016"
+    ]
+  }
+]

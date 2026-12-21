@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c4-0013",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "光从空气斜射入水中，折射角____入射角。",
+    "answer": "小于",
+    "scaffold_hints": [
+      "L1 从疏到密介质。",
+      "L2 向法线偏折。",
+      "L3 空气斜射入水，折射光线向法线偏折，折射角小于入射角。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0014",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列现象由光的折射形成的是（　）\nA. 镜中像　B. 影子　C. 水中筷子看起来弯折　D. 黑板反光",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 折射是跨介质偏折。",
+      "L2 筷子弯折属折射成像。",
+      "L3 镜中像、黑板反光是反射，影子是直线传播，筷子弯折是折射，选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0015",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "为什么站在岸边看池水觉得比实际浅？",
+    "answer": "折射成像位置偏高",
+    "scaffold_hints": [
+      "L1 水中物体发出的光折射入眼。",
+      "L2 反向延长线交点高于实际位置。",
+      "L3 池底反射的光从水斜射入空气时远离法线折射，人眼逆着折射光线看回去，看到的是位置偏高的虚像，故觉得水浅。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0016",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "渔民叉鱼时应瞄准看到鱼的哪个位置？为什么？",
+    "answer": "瞄准看到的鱼的下方",
+    "scaffold_hints": [
+      "L1 看到的鱼是偏高的虚像。",
+      "L2 真鱼在实际更深处。",
+      "L3 看到的鱼是折射形成的偏高的虚像，真鱼在像的下方，故应瞄准看到位置的下方才能叉到。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0017",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "光从水斜射入空气时，折射角（　）\nA. 小于入射角　B. 等于入射角　C. 大于入射角　D. 为0",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 从密到疏介质。",
+      "L2 远离法线偏折。",
+      "L3 光从水斜射入空气，折射光线远离法线，折射角大于入射角，选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c4-0018",
+    "kp_ids": [
+      "physics-sh2024-g8a-c4-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "为什么插入水中的筷子在水面处看起来“折断”了？",
+    "answer": "水下部分折射成像偏移",
+    "scaffold_hints": [
+      "L1 水下部分光线折射。",
+      "L2 水上部分直接传播，水下部分成像偏高。",
+      "L3 筷子水上部分光沿直线传播，水下部分反射的光经水→空气折射后成像位置偏移，与水上部分错位，看起来像在水面处折断了。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

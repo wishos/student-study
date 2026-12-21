@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8b-c4-003",
+    "kp_id": "math-sh2024-g8b-c4-kp02",
+    "wrong_pattern": "说'k>0 时 y 随 x 增大而减小'不加'在每个象限内'",
+    "root_cause": "需分象限讨论",
+    "fix_strategy": "反比例函数图像不连续，增减性要限定'在每个象限内'。跨象限比较不成立。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c4-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g8b-c4-004",
+    "kp_id": "math-sh2024-g8b-c4-kp02",
+    "wrong_pattern": "认为双曲线与坐标轴相交",
+    "root_cause": "不相交",
+    "fix_strategy": "y=k/x 中 x≠0、y≠0，图像无限接近坐标轴但永不相交。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c4-0009"
+    ]
+  }
+]

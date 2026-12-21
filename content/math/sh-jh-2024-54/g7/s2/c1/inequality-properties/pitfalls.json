@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7b-c1-001",
+    "kp_id": "math-sh2024-g7b-c1-kp01",
+    "wrong_pattern": "不等式两边乘负数时忘记改变不等号方向",
+    "root_cause": "性质记错",
+    "fix_strategy": "记'乘负变号'。用具体数验证：3>2 乘 −1 得 −3<−2，必须变号。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c1-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g7b-c1-002",
+    "kp_id": "math-sh2024-g7b-c1-kp01",
+    "wrong_pattern": "不等式两边同减时改变了方向",
+    "root_cause": "只有乘除负数才变号",
+    "fix_strategy": "加减任何时候都不变号，只有乘除负数才变号。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c1-0002"
+    ]
+  }
+]

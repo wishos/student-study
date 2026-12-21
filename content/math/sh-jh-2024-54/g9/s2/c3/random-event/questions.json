@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9b-c3-0001",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "掷一枚骰子出现 7 点是（　）\nA. 必然事件　B. 不可能事件　C. 随机事件　D. 确定事件",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 骰子最大 6。",
+      "L2 不可能。",
+      "L3 骰子点数只有 1 到 6，出现 7 点一定不发生，是不可能事件。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c3-0002",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "一定发生的事件叫____事件。",
+    "answer": "必然",
+    "scaffold_hints": [
+      "L1 定义。",
+      "L2 必然。",
+      "L3 一定发生的事件叫必然事件。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c3-0003",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "随机事件的概率 P 满足____<P<____。",
+    "answer": "0；1",
+    "scaffold_hints": [
+      "L1 概率范围。",
+      "L2 0 和 1。",
+      "L3 随机事件可能发生也可能不发生，所以 0<P<1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c3-0004",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "袋中全是红球，任意摸一个是红球，是什么事件？",
+    "answer": "必然事件",
+    "scaffold_hints": [
+      "L1 全为红球。",
+      "L2 概率 1。",
+      "L3 袋中只有红球，摸出红球一定发生，是必然事件。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c3-0005",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "掷硬币正面朝上是什么事件？概率范围是多少？",
+    "answer": "随机事件，0<P<1",
+    "scaffold_hints": [
+      "L1 可能正可能反。",
+      "L2 不确定。",
+      "L3 掷硬币正面朝上可能发生也可能不发生，是随机事件，概率在 0 与 1 之间。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c3-0006",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "举出生活中一个必然事件、一个不可能事件和一个随机事件。",
+    "answer": "示例：水在标准条件下加热到 100℃沸腾；三角形内角和 200°；明天降雨",
+    "scaffold_hints": [
+      "L1 联系实际。",
+      "L2 分类举例。",
+      "L3 必然：标准大气压下水加热到 100℃沸腾；不可能：三角形内角和为 200°；随机：明天是否降雨。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

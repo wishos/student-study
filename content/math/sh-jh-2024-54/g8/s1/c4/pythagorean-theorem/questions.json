@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8a-c4-0015",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "直角三角形两直角边为 3、4，斜边是____。",
+    "answer": "5",
+    "scaffold_hints": [
+      "L1 勾股定理。",
+      "L2 √(9+16)=√25=5。",
+      "L3 斜边=√(3²+4²)=√(9+16)=√25=5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0016",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "勾股定理的表达式是____（c 为斜边）。",
+    "answer": "a²+b²=c²",
+    "scaffold_hints": [
+      "L1 定理内容。",
+      "L2 a²+b²=c²。",
+      "L3 勾股定理：a²+b²=c²，其中 c 是斜边。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0017",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "直角三角形两直角边为 5、12，斜边是（　）\nA. 13　B. 17　C. 10　D. 15",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 √(25+144)。",
+      "L2 √169=13。",
+      "L3 斜边=√(5²+12²)=√(25+144)=√169=13。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0018",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "直角三角形斜边 10，一直角边 6，求另一直角边。",
+    "answer": "8",
+    "scaffold_hints": [
+      "L1 求直角边。",
+      "L2 √(100−36)=√64=8。",
+      "L3 另一直角边=√(10²−6²)=√(100−36)=√64=8。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0019",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "等腰直角三角形直角边为 1，求斜边。",
+    "answer": "√2",
+    "scaffold_hints": [
+      "L1 勾股定理。",
+      "L2 √(1+1)=√2。",
+      "L3 斜边=√(1²+1²)=√2。这就是等腰直角三角形的斜边与直角边关系（斜边=直角边×√2）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0020",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "直角三角形三边为 6、8、10，斜边是____。",
+    "answer": "10",
+    "scaffold_hints": [
+      "L1 最长边是斜边。",
+      "L2 10。",
+      "L3 最长边 10 是斜边，验证 6²+8²=36+64=100=10²。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8a-c4-0021",
+    "kp_ids": [
+      "math-sh2024-g8a-c4-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "一架 5 m 长的梯子斜靠在墙上，梯子底端离墙 3 m，求梯子顶端离地面的高度。",
+    "answer": "4 m",
+    "scaffold_hints": [
+      "L1 构造直角三角形。",
+      "L2 高=√(5²−3²)=√16=4。",
+      "L3 梯子、墙、地面构成直角三角形，梯子 5 m 是斜边，底端离墙 3 m 是一直角边。高度=√(5²−3²)=√16=4 m。答：顶端离地 4 m。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8a-c4-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

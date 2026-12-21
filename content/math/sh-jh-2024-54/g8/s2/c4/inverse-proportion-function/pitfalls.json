@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8b-c4-001",
+    "kp_id": "math-sh2024-g8b-c4-kp01",
+    "wrong_pattern": "认为反比例函数 x 可取 0",
+    "root_cause": "x≠0",
+    "fix_strategy": "y=k/x 中 x 在分母，x≠0。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c4-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g8b-c4-002",
+    "kp_id": "math-sh2024-g8b-c4-kp01",
+    "wrong_pattern": "把 y=k/x 写成 kx",
+    "root_cause": "是除不是乘",
+    "fix_strategy": "反比例是 y=k/x，正比例是 y=kx，别写混。",
+    "countermeasure_q_ids": [
+      "q-math-g8b-c4-0002"
+    ]
+  }
+]

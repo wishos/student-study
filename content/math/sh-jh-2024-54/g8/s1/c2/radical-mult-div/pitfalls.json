@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8a-c2-003",
+    "kp_id": "math-sh2024-g8a-c2-kp02",
+    "wrong_pattern": "√12 不化简直接保留",
+    "root_cause": "要化为最简",
+    "fix_strategy": "√12=√(4×3)=√4·√3=2√3。要把平方因数 4 开出来。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c2-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g8a-c2-004",
+    "kp_id": "math-sh2024-g8a-c2-kp02",
+    "wrong_pattern": "√a+√b 当成 √(a+b)",
+    "root_cause": "加法不能合并进根号",
+    "fix_strategy": "√a+√b 一般不等于 √(a+b)。只有乘除才能合并根号。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c2-0009"
+    ]
+  }
+]

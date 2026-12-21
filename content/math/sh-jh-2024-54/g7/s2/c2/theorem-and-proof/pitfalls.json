@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7b-c2-009",
+    "kp_id": "math-sh2024-g7b-c2-kp05",
+    "wrong_pattern": "把'画一条线段'当命题",
+    "root_cause": "命题必须是判断句",
+    "fix_strategy": "'画一条线段'不是判断句，不是命题。命题要能判断真假。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c2-0029"
+    ]
+  },
+  {
+    "id": "pf-math-g7b-c2-010",
+    "kp_id": "math-sh2024-g7b-c2-kp05",
+    "wrong_pattern": "举几个例子就宣称命题为真",
+    "root_cause": "举例不能代替证明",
+    "fix_strategy": "举例验证不能证明一般性结论。必须用逻辑推理。举一个反例倒是能说明命题为假。",
+    "countermeasure_q_ids": [
+      "q-math-g7b-c2-0030"
+    ]
+  }
+]

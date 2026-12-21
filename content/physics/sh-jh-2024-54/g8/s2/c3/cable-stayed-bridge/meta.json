@@ -1,0 +1,22 @@
+{
+  "id": "physics-sh2024-g8b-c3-kp06",
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "8 简单机械 功和能",
+  "title": "斜拉桥的原理与模型制作",
+  "prerequisites": [
+    "physics-sh2024-g8b-c3-kp01",
+    "physics-sh2024-g8b-c3-kp02"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "综合",
+  "tags": [
+    "跨学科实践",
+    "斜拉桥",
+    "杠杆",
+    "模型制作"
+  ],
+  "source": "沪科版（五四制·2024）八下 第8章 跨学科实践 斜拉桥的原理与模型制作"
+}

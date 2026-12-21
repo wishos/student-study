@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c4-007",
+    "kp_id": "math-sh2024-g7a-c4-kp04",
+    "wrong_pattern": "异分母分式直接分子加分母、分母加分母",
+    "root_cause": "错误类比",
+    "fix_strategy": "1/x+1/y≠2/(x+y)。必须先通分成同分母再相加。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c4-0022"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c4-008",
+    "kp_id": "math-sh2024-g7a-c4-kp04",
+    "wrong_pattern": "同分母分式相加时分子相加但分母也变了",
+    "root_cause": "分母应保持不变",
+    "fix_strategy": "同分母相加分母不变：a/c+b/c=(a+b)/c。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c4-0023"
+    ]
+  }
+]

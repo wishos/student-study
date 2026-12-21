@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c5-003",
+    "kp_id": "physics-sh2024-g8a-c5-kp02",
+    "wrong_pattern": "把重力方向说成“垂直向下”或指向地心任意",
+    "root_cause": "方向表述不准",
+    "fix_strategy": "重力方向是竖直向下（垂直水平面），不是垂直斜面",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c5-0010"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c5-004",
+    "kp_id": "physics-sh2024-g8a-c5-kp02",
+    "wrong_pattern": "测力计使用前不调零或超量程",
+    "root_cause": "操作不规范",
+    "fix_strategy": "先看量程分度值、调零，所测力不超量程",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c5-0009"
+    ]
+  }
+]

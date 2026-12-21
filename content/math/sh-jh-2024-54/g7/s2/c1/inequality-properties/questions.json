@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7b-c1-0001",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "不等式两边同乘一个负数，不等号方向要____。",
+    "answer": "改变",
+    "scaffold_hints": [
+      "L1 乘负数的规则。",
+      "L2 改变方向。",
+      "L3 不等式两边同乘（或除）一个负数，不等号方向必须改变。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0002",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "若 a>b，则 a+3____b+3（填 > 或 <）。",
+    "answer": ">",
+    "scaffold_hints": [
+      "L1 同加不变号。",
+      "L2 a+3>b+3。",
+      "L3 不等式两边同加 3，方向不变，所以 a+3>b+3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0003",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "若 a>b，则下列一定正确的是（　）\nA. −2a>−2b　B. −2a<−2b　C. a−2<b−2　D. a/2<b/2",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 逐项用性质判断。",
+      "L2 乘 −2 变号：−2a<−2b。",
+      "L3 A 乘负数没变号，错；B 乘 −2 变号正确；C 同减不变号应是 a−2>b−2，错；D 除以正数不变号应是 a/2>b/2，错。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0004",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "用不等式表示：x 的 2 倍与 3 的和大于 7。",
+    "answer": "2x+3>7",
+    "scaffold_hints": [
+      "L1 逐句翻译。",
+      "L2 2x+3>7。",
+      "L3 'x 的 2 倍'是 2x，'与 3 的和'是 2x+3，'大于 7'用 >。所以 2x+3>7。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0005",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "若 −3x>6，两边除以 −3，结果是什么？",
+    "answer": "x<−2",
+    "scaffold_hints": [
+      "L1 除以负数要变号。",
+      "L2 x<6÷(−3)=−2。",
+      "L3 两边除以 −3（负数），不等号方向改变：x<6÷(−3)=−2。所以 x<−2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0006",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若 a<b，则 a−5____b−5。",
+    "answer": "<",
+    "scaffold_hints": [
+      "L1 同减不变号。",
+      "L2 a−5<b−5。",
+      "L3 不等式两边同减 5，方向不变，所以 a−5<b−5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c1-0007",
+    "kp_ids": [
+      "math-sh2024-g7b-c1-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "某数的 3 倍减去 4 不小于这个数加上 6，设这个数为 x，列出不等式。",
+    "answer": "3x−4≥x+6",
+    "scaffold_hints": [
+      "L1 '不小于'就是 ≥。",
+      "L2 3x−4≥x+6。",
+      "L3 '不小于'表示大于或等于，用 ≥。'3 倍减 4'是 3x−4，'这个数加 6'是 x+6，所以 3x−4≥x+6。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c1-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

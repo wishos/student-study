@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c1-009",
+    "kp_id": "math-sh2024-g9a-c1-kp05",
+    "wrong_pattern": "把交点个数与根的个数割裂",
+    "root_cause": "不理解根与横坐标对应",
+    "fix_strategy": "交点横坐标就是方程 ax²+bx+c=0 的实根。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c1-0025"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c1-010",
+    "kp_id": "math-sh2024-g9a-c1-kp05",
+    "wrong_pattern": "Δ<0 时仍画两个交点",
+    "root_cause": "无实数根",
+    "fix_strategy": "Δ<0 时抛物线与 x 轴没有交点。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c1-0026"
+    ]
+  }
+]

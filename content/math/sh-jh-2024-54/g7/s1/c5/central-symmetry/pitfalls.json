@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c5-007",
+    "kp_id": "math-sh2024-g7a-c5-kp04",
+    "wrong_pattern": "认为中心对称就是轴对称",
+    "root_cause": "两种不同变换",
+    "fix_strategy": "轴对称沿直线翻折，中心对称绕点转 180°。变换方式不同。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c5-0022"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c5-008",
+    "kp_id": "math-sh2024-g7a-c5-kp04",
+    "wrong_pattern": "误认为等腰三角形是中心对称图形",
+    "root_cause": "三角形都不是中心对称图形",
+    "fix_strategy": "任何三角形都不是中心对称图形（旋转 180° 不能重合）。平行四边形、矩形、菱形、正方形、圆才是。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c5-0023"
+    ]
+  }
+]

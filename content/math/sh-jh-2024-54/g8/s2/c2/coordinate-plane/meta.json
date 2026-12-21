@@ -1,0 +1,17 @@
+{
+  "id": "math-sh2024-g8b-c2-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "24 平面直角坐标系",
+  "title": "平面直角坐标系",
+  "prerequisites": [],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "坐标系",
+    "象限"
+  ],
+  "source": "沪教版（五四制·2024）八下 24.1 平面直角坐标系"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "pf-math-g6a-c1-019",
+    "kp_id": "math-sh2024-g6a-c1-kp04",
+    "wrong_pattern": "混淆 −aⁿ 与 (−a)ⁿ：把 −2⁴ 算成 16，或把 (−2)³ 算成 8",
+    "root_cause": "没有先确定底数是谁，把前置负号当成乘方的固定部分，或反过来丢掉括号里的负号",
+    "fix_strategy": "动笔前用圆圈圈出底数：括号存在时圈括号内整体，无括号时只圈字母/数字；再写展开式，最后判号",
+    "countermeasure_q_ids": ["q-math-g6a-c1-0031", "q-math-g6a-c1-0035"]
+  },
+  {
+    "id": "pf-math-g6a-c1-020",
+    "kp_id": "math-sh2024-g6a-c1-kp04",
+    "wrong_pattern": "把乘方算成底数乘指数，如 2³ 算成 6、5² 算成 10",
+    "root_cause": "未建立'相同因数连乘'的模型，把上标当作普通乘数",
+    "fix_strategy": "每次先写出连乘展开式（2³=2×2×2）再计算，用折纸/细胞分裂情境说明指数是'层数'不是'乘数'",
+    "countermeasure_q_ids": ["q-math-g6a-c1-0029", "q-math-g6a-c1-0034"]
+  },
+  {
+    "id": "pf-math-g6a-c1-021",
+    "kp_id": "math-sh2024-g6a-c1-kp04",
+    "wrong_pattern": "大指数时符号判断出错，如 (−1)²⁰²⁶ 算成 −1，或 (−2)⁵ 算成正数",
+    "root_cause": "逐次相乘时越算越乱，没有用'负号两两配对'的奇偶性判断",
+    "fix_strategy": "把负因数两个一组配对，每对得正；看剩余个数：剩 0 个为正，剩 1 个为负",
+    "countermeasure_q_ids": ["q-math-g6a-c1-0030", "q-math-g6a-c1-0032", "q-math-g6a-c1-0033"]
+  }
+]

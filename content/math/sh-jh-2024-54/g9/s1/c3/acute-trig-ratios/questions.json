@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9a-c3-0001",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "在 Rt△ABC 中，∠C=90°，则 sin A=（　）\nA. AC/AB　B. BC/AB　C. BC/AC　D. AB/BC",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 找对边比斜边。",
+      "L2 ∠A 对边是 BC，斜边 AB。",
+      "L3 sin A=对边/斜边=BC/AB。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c3-0002",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "tan A=____/邻边。",
+    "answer": "对边",
+    "scaffold_hints": [
+      "L1 正切定义。",
+      "L2 对边。",
+      "L3 tan A=∠A 对边/邻边。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c3-0003",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "在直角三角形中，斜边是____所对的边。",
+    "answer": "直角",
+    "scaffold_hints": [
+      "L1 找斜边。",
+      "L2 直角。",
+      "L3 斜边是直角所对的最长边。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c3-0004",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "Rt△ABC 中 ∠C=90°，AC=4，BC=3，求 sin A、cos A、tan A。",
+    "answer": "3/5，4/5，3/4",
+    "scaffold_hints": [
+      "L1 先求斜边。",
+      "L2 AB=5。",
+      "L3 AB=√(4²+3²)=5。sin A=BC/AB=3/5，cos A=AC/AB=4/5，tan A=BC/AC=3/4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c3-0005",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "Rt△ABC 中 ∠C=90°，sin A=5/13，求 cos A。",
+    "answer": "12/13",
+    "scaffold_hints": [
+      "L1 用勾股数。",
+      "L2 对边 5，斜边 13，邻边 12。",
+      "L3 设 ∠A 对边 5k、斜边 13k，则邻边=√(169−25)k=12k，cos A=12/13。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c3-0006",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "梯子长 10 米，底端距墙 6 米，求顶端与地面夹角的正弦。",
+    "answer": "4/5",
+    "scaffold_hints": [
+      "L1 先求高度。",
+      "L2 高度=8。",
+      "L3 顶端高度=√(10²−6²)=8，sin A=8/10=4/5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

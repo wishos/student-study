@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c1-003",
+    "kp_id": "physics-sh2024-g8b-c1-kp02",
+    "wrong_pattern": "先测体积后测质量，石块沾水使质量偏大",
+    "root_cause": "顺序错误带来误差",
+    "fix_strategy": "先测质量再测体积",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c1-0010"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c1-004",
+    "kp_id": "physics-sh2024-g8b-c1-kp02",
+    "wrong_pattern": "量筒读数时仰视或俯视",
+    "root_cause": "视线未与液面相平",
+    "fix_strategy": "视线与凹液面最低处相平",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c1-0011"
+    ]
+  }
+]

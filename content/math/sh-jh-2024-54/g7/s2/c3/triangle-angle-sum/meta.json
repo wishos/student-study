@@ -1,0 +1,19 @@
+{
+  "id": "math-sh2024-g7b-c3-kp02",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 2,
+  "chapter": "17 三角形",
+  "title": "三角形的内角和",
+  "prerequisites": [
+    "math-sh2024-g7b-c3-kp01"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "应用",
+  "tags": [
+    "三角形",
+    "内角和"
+  ],
+  "source": "沪教版（五四制·2024）七下 17.2 三角形的内角和"
+}

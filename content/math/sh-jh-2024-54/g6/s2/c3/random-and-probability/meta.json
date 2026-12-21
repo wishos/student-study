@@ -1,0 +1,18 @@
+{
+  "id": "math-sh2024-g6b-c3-kp01",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 2,
+  "chapter": "7 可能性与统计图表",
+  "title": "随机现象与可能性",
+  "prerequisites": [],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "随机现象",
+    "可能性",
+    "必然"
+  ],
+  "source": "沪教版（五四制·2024）六下 7.1 随机现象及其结果的可能性"
+}

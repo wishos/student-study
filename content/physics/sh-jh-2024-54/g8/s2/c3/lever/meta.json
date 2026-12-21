@@ -1,0 +1,21 @@
+{
+  "id": "physics-sh2024-g8b-c3-kp01",
+  "subject": "physics",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 2,
+  "chapter": "8 简单机械 功和能",
+  "title": "杠杆",
+  "prerequisites": [
+    "physics-sh2024-g8a-c5-kp01"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "理解",
+  "tags": [
+    "杠杆",
+    "力臂",
+    "杠杆平衡条件",
+    "力臂作图"
+  ],
+  "source": "沪科版（五四制·2024）八下 8.1 杠杆"
+}

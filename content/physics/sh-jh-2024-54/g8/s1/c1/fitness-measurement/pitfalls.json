@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8a-c1-007",
+    "kp_id": "physics-sh2024-g8a-c1-kp04",
+    "wrong_pattern": "不同同学用不同工具又不统一单位就横向比较",
+    "root_cause": "测量条件不一致",
+    "fix_strategy": "统一工具、单位与测量条件后再比较",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c1-0023"
+    ]
+  },
+  {
+    "id": "pf-physics-g8a-c1-008",
+    "kp_id": "physics-sh2024-g8a-c1-kp04",
+    "wrong_pattern": "只测一次脉搏就下结论",
+    "root_cause": "偶然误差大",
+    "fix_strategy": "多次测量取平均，且注明安静状态",
+    "countermeasure_q_ids": [
+      "q-physics-g8a-c1-0021"
+    ]
+  }
+]

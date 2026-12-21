@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7b-c3-0022",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "三边对应相等的两个三角形全等，简记为____。",
+    "answer": "SSS（边边边）",
+    "scaffold_hints": [
+      "L1 判定方法。",
+      "L2 SSS。",
+      "L3 三边对应相等判定全等，简写 SSS（Side-Side-Side）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0023",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "两边及其____对应相等的两个三角形全等（SAS）。",
+    "answer": "夹角",
+    "scaffold_hints": [
+      "L1 SAS 的角。",
+      "L2 夹角。",
+      "L3 SAS 要求两边及其夹角对应相等，角必须是两边的夹角。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0024",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "下列不能判定两三角形全等的是（　）\nA. SSS　B. SAS　C. AAA　D. ASA",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找不能判定的。",
+      "L2 AAA 不能判定全等。",
+      "L3 SSS、SAS、ASA 都能判定全等；AAA（三角相等）只能判定相似，不能判定全等。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0025",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "ΔABC 与 ΔDEF 中，AB=DE、BC=EF、AC=DF，能判定全等吗？依据是什么？",
+    "answer": "能；SSS",
+    "scaffold_hints": [
+      "L1 三边都对应相等。",
+      "L2 三边对应相等，SSS。",
+      "L3 三组对应边都相等，根据 SSS（边边边）判定定理，ΔABC≌ΔDEF。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0026",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "两三角形有两边对应相等，且这两边的夹角也相等，能判定全等吗？",
+    "answer": "能；SAS",
+    "scaffold_hints": [
+      "L1 识别 SAS。",
+      "L2 两边及夹角，SAS。",
+      "L3 两边及其夹角对应相等，符合 SAS 判定定理，能判定全等。注意角必须是夹角。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0027",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "判定两个直角三角形全等特有的方法是____（斜边、直角边）。",
+    "answer": "HL",
+    "scaffold_hints": [
+      "L1 直角三角形特有方法。",
+      "L2 HL。",
+      "L3 直角三角形中斜边和一条直角边对应相等，则两三角形全等，简记 HL。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7b-c3-0028",
+    "kp_ids": [
+      "math-sh2024-g7b-c3-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "要判定 ΔABC≌ΔDEF，已知 ∠A=∠D=50°，∠B=∠E=60°，AB=DE=4。用哪个判定方法？",
+    "answer": "ASA（角边角）",
+    "scaffold_hints": [
+      "L1 两角及夹边。",
+      "L2 ∠A、∠B 及夹边 AB，对应 ∠D、∠E 及 DE，ASA。",
+      "L3 已知两角 ∠A=∠D、∠B=∠E，以及这两角的夹边 AB=DE，符合 ASA（角边角）判定定理。所以 ΔABC≌ΔDEF。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7b-c3-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

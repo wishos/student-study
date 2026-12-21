@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8b-c2-0015",
+    "kp_ids": [
+      "math-sh2024-g8b-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "点 (2,3) 向右平移 3 个单位后坐标是____。",
+    "answer": "(5,3)",
+    "scaffold_hints": [
+      "L1 右移 x 加。",
+      "L2 2+3=5。",
+      "L3 向右平移 3，横坐标加 3：(2+3,3)=(5,3)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c2-0016",
+    "kp_ids": [
+      "math-sh2024-g8b-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "点 (2,3) 关于 x 轴对称的点坐标是____。",
+    "answer": "(2,−3)",
+    "scaffold_hints": [
+      "L1 关于 x 轴 y 变号。",
+      "L2 (2,−3)。",
+      "L3 关于 x 轴对称，x 不变、y 变号：(2,−3)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c2-0017",
+    "kp_ids": [
+      "math-sh2024-g8b-c2-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "点 (−1,4) 向下平移 2 个单位得（　）\nA. (−1,6)　B. (−1,2)　C. (1,4)　D. (−3,4)",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 下移 y 减。",
+      "L2 (−1,4−2)=(−1,2)。",
+      "L3 向下平移 2，纵坐标减 2：(−1,2)。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c2-0018",
+    "kp_ids": [
+      "math-sh2024-g8b-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "点 A(3,−2) 先关于 y 轴对称，再向上平移 3，求最终坐标。",
+    "answer": "(−3,1)",
+    "scaffold_hints": [
+      "L1 分步变换。",
+      "L2 关于 y 轴：(−3,−2)；上移 3：(−3,1)。",
+      "L3 关于 y 轴对称：(−3,−2)。再向上平移 3：y=−2+3=1，得 (−3,1)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c2-0019",
+    "kp_ids": [
+      "math-sh2024-g8b-c2-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "点 (x,y) 关于原点对称的点是____。",
+    "answer": "(−x,−y)",
+    "scaffold_hints": [
+      "L1 原点对称。",
+      "L2 (−x,−y)。",
+      "L3 关于原点对称，横纵坐标都变号：(−x,−y)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c2-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c2-0020",
+    "kp_ids": [
+      "math-sh2024-g8b-c2-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "点 P(a−1, b+2) 与 Q(2,−3) 关于 x 轴对称，求 a、b。",
+    "answer": "a=3，b=−5",
+    "scaffold_hints": [
+      "L1 关于 x 轴对称列方程。",
+      "L2 a−1=2 且 b+2=3，a=3,b=1？核对：关于 x 轴 x 相同、y 相反，b+2=−(−3)=3，b=1。",
+      "L3 关于 x 轴对称：横坐标相同、纵坐标相反。a−1=2 得 a=3；b+2=−(−3)=3 得 b=1。答：a=3，b=1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c2-0021",
+    "kp_ids": [
+      "math-sh2024-g8b-c2-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "三角形 ABC 的顶点 A(1,1)、B(3,1)、C(2,3)。写出它关于 y 轴对称后的顶点坐标。",
+    "answer": "A′(−1,1)、B′(−3,1)、C′(−2,3)",
+    "scaffold_hints": [
+      "L1 逐点关于 y 轴对称。",
+      "L2 x 变号、y 不变。",
+      "L3 关于 y 轴对称，各点 x 变号、y 不变：A′(−1,1)、B′(−3,1)、C′(−2,3)。图形整体关于 y 轴翻转。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c2-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g6b-c4-kp04",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 2,
+  "chapter": "8 圆柱与圆锥",
+  "title": "圆锥的体积",
+  "prerequisites": [
+    "math-sh2024-g6b-c4-kp02",
+    "math-sh2024-g6b-c4-kp03"
+  ],
+  "difficulty": 3,
+  "cognitive_level": "应用",
+  "tags": [
+    "圆锥",
+    "体积",
+    "三分之一"
+  ],
+  "source": "沪教版（五四制·2024）六下 8.2 圆锥及其侧面展开图"
+}

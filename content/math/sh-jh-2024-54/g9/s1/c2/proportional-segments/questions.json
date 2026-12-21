@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9a-c2-0001",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "若 2/3=4/x，则 x=（　）\nA. 5　B. 6　C. 8　D. 12",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 交叉相乘。",
+      "L2 2x=12。",
+      "L3 由 2/3=4/x 得 2x=12，x=6。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0002",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "若 a/b=c/d，则 ad=____。",
+    "answer": "bc",
+    "scaffold_hints": [
+      "L1 比例基本性质。",
+      "L2 bc。",
+      "L3 比例的基本性质：外项积等于内项积，ad=bc。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0003",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "4 和 9 的比例中项是____。",
+    "answer": "6",
+    "scaffold_hints": [
+      "L1 b²=ac。",
+      "L2 b²=36。",
+      "L3 设比例中项为 b>0，则 b²=4×9=36，b=6。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0004",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "判断 2、4、3、6 是否成比例。",
+    "answer": "成比例，2/4=3/6",
+    "scaffold_hints": [
+      "L1 写成比例式。",
+      "L2 2/4=3/6=1/2。",
+      "L3 因为 2/4=3/6，所以四条线段成比例。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0005",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "已知 a=3，b=6，c=8，求 d 使 a、b、c、d 成比例。",
+    "answer": "d=16",
+    "scaffold_hints": [
+      "L1 用 a/b=c/d。",
+      "L2 3/6=8/d。",
+      "L3 由 3/6=8/d 得 3d=48，d=16。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0006",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "地图上 1 cm 表示实际 50 m，图上 3.5 cm 的线段实际长多少米？",
+    "answer": "175 米",
+    "scaffold_hints": [
+      "L1 用比例尺。",
+      "L2 3.5×50。",
+      "L3 实际长度=3.5×50=175（米）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

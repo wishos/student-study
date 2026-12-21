@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g6b-c5-kp04",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 6,
+  "semester": 2,
+  "chapter": "9 二元一次方程组",
+  "title": "二元一次方程组的应用",
+  "prerequisites": [
+    "math-sh2024-g6b-c5-kp02",
+    "math-sh2024-g6b-c5-kp03"
+  ],
+  "difficulty": 4,
+  "cognitive_level": "综合",
+  "tags": [
+    "方程组",
+    "应用",
+    "建模"
+  ],
+  "source": "沪教版（五四制·2024）六下 9.3 二元一次方程组的应用"
+}

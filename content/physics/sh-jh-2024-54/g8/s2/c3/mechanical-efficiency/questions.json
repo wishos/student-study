@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c3-0025",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "机械效率公式η=____，且总____1（选填小于/大于）。",
+    "answer": "W有/W总×100%；小于",
+    "scaffold_hints": [
+      "L1 效率定义与范围。",
+      "L2 有用功小于总功。",
+      "L3 η=W有/W总×100%，因额外功不可避免，η总小于1。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0026",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp05"
+    ],
+    "type": "计算",
+    "difficulty": 2,
+    "stem": "有用功200 J，总功250 J，机械效率是多少？",
+    "answer": "80%",
+    "scaffold_hints": [
+      "L1 套效率公式。",
+      "L2 η=200/250。",
+      "L3 η=W有/W总×100%=200/250×100%=80%。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0027",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp05"
+    ],
+    "type": "计算",
+    "difficulty": 3,
+    "stem": "用滑轮组把重200 N物体提升2 m，拉力做功500 J，求机械效率。",
+    "answer": "80%",
+    "scaffold_hints": [
+      "L1 先算有用功。",
+      "L2 W有=Gh=200×2=400 J。",
+      "L3 W有=Gh=200×2=400 J，η=W有/W总=400/500×100%=80%。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0028",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp05"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "提高滑轮组机械效率的可行方法是（　）\nA. 增加提升高度　B. 减小物重　C. 减小动滑轮重和摩擦　D. 加快提升速度",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 分析额外功。",
+      "L2 减小额外功提效率。",
+      "L3 减小动滑轮重和摩擦可减少额外功，从而提高效率；效率与提升高度、速度无关，减小物重反而降低效率。选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0029",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "为什么机械效率总小于1？",
+    "answer": "额外功不可避免",
+    "scaffold_hints": [
+      "L1 总功大于有用功。",
+      "L2 W总=W有+W额。",
+      "L3 使用机械时不得不克服摩擦和机械自重做额外功，故总功W总=W有+W额>W有，η=W有/W总<1，即机械效率总小于100%。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c3-0030",
+    "kp_ids": [
+      "physics-sh2024-g8b-c3-kp05"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "测量斜面机械效率需要测哪些量？如何计算？",
+    "answer": "物重/高度/拉力/斜面长",
+    "scaffold_hints": [
+      "L1 η=W有/W总。",
+      "L2 W有=Gh，W总=Fs。",
+      "L3 测物体重力G、斜面高度h、沿斜面拉力F、斜面长s；有用功W有=Gh，总功W总=Fs，η=Gh/(Fs)×100%。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c3-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

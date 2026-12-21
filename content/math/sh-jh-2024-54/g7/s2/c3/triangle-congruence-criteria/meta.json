@@ -1,0 +1,20 @@
+{
+  "id": "math-sh2024-g7b-c3-kp04",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 2,
+  "chapter": "17 三角形",
+  "title": "三角形全等的判定",
+  "prerequisites": [
+    "math-sh2024-g7b-c3-kp03"
+  ],
+  "difficulty": 4,
+  "cognitive_level": "综合",
+  "tags": [
+    "全等",
+    "判定",
+    "SSS SAS ASA AAS HL"
+  ],
+  "source": "沪教版（五四制·2024）七下 17.4 三角形全等的判定"
+}

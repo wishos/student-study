@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9b-c2-001",
+    "kp_id": "math-sh2024-g9b-c2-kp01",
+    "wrong_pattern": "把样本容量写成百分号",
+    "root_cause": "容量是数量",
+    "fix_strategy": "样本容量是一个数，不带单位或百分号。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c2-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g9b-c2-002",
+    "kp_id": "math-sh2024-g9b-c2-kp01",
+    "wrong_pattern": "只在方便样本中抽样",
+    "root_cause": "缺乏代表性",
+    "fix_strategy": "应随机抽样，避免只调查特殊群体。",
+    "countermeasure_q_ids": [
+      "q-math-g9b-c2-0002"
+    ]
+  }
+]

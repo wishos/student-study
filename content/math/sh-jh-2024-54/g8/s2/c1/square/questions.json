@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8b-c1-0036",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp06"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "正方形既是特殊的____，又是特殊的____。",
+    "answer": "矩形；菱形",
+    "scaffold_hints": [
+      "L1 正方形的关系。",
+      "L2 矩形和菱形。",
+      "L3 正方形兼具矩形（直角）和菱形（等边）的特征，是特殊的矩形也是特殊的菱形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0037",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp06"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "正方形对角线____、____且互相平分。",
+    "answer": "相等；垂直",
+    "scaffold_hints": [
+      "L1 对角线性质。",
+      "L2 相等且垂直。",
+      "L3 正方形对角线相等、互相垂直且平分。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0038",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp06"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "正方形具有而矩形不一定具有的性质是（　）\nA. 四角直角　B. 对角线相等　C. 对角线垂直　D. 对边相等",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找矩形没有的。",
+      "L2 对角线垂直。",
+      "L3 A、B、D 矩形都有；C 对角线垂直是正方形（菱形性质）特有，一般矩形没有。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0039",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp06"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "正方形边长 4，求对角线长。",
+    "answer": "4√2",
+    "scaffold_hints": [
+      "L1 勾股定理。",
+      "L2 √(16+16)=√32=4√2。",
+      "L3 正方形对角线=√(4²+4²)=√32=4√2。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0040",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp06"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "正方形对角线长 8，求面积。",
+    "answer": "32",
+    "scaffold_hints": [
+      "L1 菱形面积公式。",
+      "L2 8×8÷2=32。",
+      "L3 正方形对角线相等且垂直，面积=对角线×对角线÷2=8×8÷2=32。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0041",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp06"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "正方形有____条对称轴。",
+    "answer": "4",
+    "scaffold_hints": [
+      "L1 对称轴数量。",
+      "L2 4 条。",
+      "L3 正方形有 4 条对称轴：两条对角线、两条对边中点连线所在直线。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-011"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0042",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp06"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "按'平行四边形→矩形→菱形→正方形'的关系，说明为什么要这样排列。",
+    "answer": "特殊化程度递增",
+    "scaffold_hints": [
+      "L1 包含关系。",
+      "L2 矩形/菱形都是特殊平行四边形，正方形同时是矩形和菱形。",
+      "L3 平行四边形是最一般的两组对边平行四边形；矩形加'直角'条件、菱形加'等边'条件，都是特殊平行四边形；正方形同时满足矩形和菱形的附加条件，特殊化程度最高。所以按特殊化程度递增排列。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-012"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

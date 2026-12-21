@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c3-003",
+    "kp_id": "physics-sh2024-g8b-c3-kp02",
+    "wrong_pattern": "动滑轮能省一半力却忽略动滑轮自重",
+    "root_cause": "实际要考虑动滑轮重",
+    "fix_strategy": "F=(G物+G动)/2，比G物/2略大",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c3-0010"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c3-004",
+    "kp_id": "physics-sh2024-g8b-c3-kp02",
+    "wrong_pattern": "数错承担物重的绳子段数n",
+    "root_cause": "n是与动滑轮相连的绳子段数",
+    "fix_strategy": "只数与动滑轮（及随动部分）相连的绳子段",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c3-0011"
+    ]
+  }
+]

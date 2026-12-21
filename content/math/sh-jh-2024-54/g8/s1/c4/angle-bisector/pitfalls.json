@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g8a-c4-003",
+    "kp_id": "math-sh2024-g8a-c4-kp02",
+    "wrong_pattern": "把'到两边距离'理解成到顶点的距离",
+    "root_cause": "距离指到边的垂线段",
+    "fix_strategy": "到角两边的距离是从点向两边作垂线的垂线段长度，不是到顶点的距离。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c4-0008"
+    ]
+  },
+  {
+    "id": "pf-math-g8a-c4-004",
+    "kp_id": "math-sh2024-g8a-c4-kp02",
+    "wrong_pattern": "性质和判定方向搞反",
+    "root_cause": "性质：在线上→距离相等；判定：距离相等→在线上",
+    "fix_strategy": "看图审题：已知'点在线上'用性质，已知'距离相等'用判定。",
+    "countermeasure_q_ids": [
+      "q-math-g8a-c4-0009"
+    ]
+  }
+]

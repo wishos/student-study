@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8a-c5-0025",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "牛顿第一定律指出：物体不受力时保持静止或____状态。",
+    "answer": "匀速直线运动",
+    "scaffold_hints": [
+      "L1 记住定律表述。",
+      "L2 合力为零的两种状态。",
+      "L3 物体不受外力（合力为零）时保持静止或匀速直线运动状态。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0026",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp05"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "关于惯性，下列说法正确的是（　）\nA. 速度越大惯性越大　B. 静止物体没有惯性　C. 质量越大惯性越大　D. 受力越大惯性越大",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 惯性只与质量有关。",
+      "L2 一切物体都有惯性。",
+      "L3 惯性是物体固有属性，一切物体都有，大小只由质量决定，与速度、受力无关，选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0027",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "汽车急刹车时乘客为什么会向前倾？",
+    "answer": "惯性",
+    "scaffold_hints": [
+      "L1 下半身随车停下。",
+      "L2 上半身保持原运动状态。",
+      "L3 刹车时乘客脚部随车停止，而上半身由于惯性要保持原来的向前运动状态，故向前倾。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0028",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "牛顿第一定律是直接用实验得出的吗？简述其建立过程。",
+    "answer": "实验加推理",
+    "scaffold_hints": [
+      "L1 理想实验法。",
+      "L2 斜面实验外推。",
+      "L3 不是直接实验得出。伽利略斜面实验发现阻力越小小车滑得越远，推理若阻力为零将永远运动；牛顿在此基础上总结出第一定律，属实验加科学推理。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0029",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp05"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "下列说法正确的是（　）\nA. 物体运动一定受力　B. 力是维持运动的原因　C. 匀速直线运动的物体可能不受力　D. 不受力的物体一定静止",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 结合牛一律判断。",
+      "L2 合力为零可匀速。",
+      "L3 匀速直线运动的物体可能不受力（或合力为零）；运动不一定受力；不受力也可能匀速运动，选C。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8a-c5-0030",
+    "kp_ids": [
+      "physics-sh2024-g8a-c5-kp05"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "用惯性知识解释：跳远运动员为什么要助跑？",
+    "answer": "助跑获得速度，起跳后靠惯性前进",
+    "scaffold_hints": [
+      "L1 起跳后仍有向前速度。",
+      "L2 惯性保持运动状态。",
+      "L3 助跑使运动员起跳前有较大的向前速度，起跳后由于惯性保持向前运动状态，能跳得更远。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8a-c5-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

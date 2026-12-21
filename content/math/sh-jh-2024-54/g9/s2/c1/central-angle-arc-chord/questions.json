@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9b-c1-0007",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "同圆中，相等的圆心角所对的（　）\nA. 弦相等　B. 弦不等　C. 弧不等　D. 弦心距不等",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 圆心角定理。",
+      "L2 弦相等。",
+      "L3 同圆中相等圆心角所对弦相等。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0008",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "顶点在____的角叫圆心角。",
+    "answer": "圆心",
+    "scaffold_hints": [
+      "L1 定义。",
+      "L2 圆心。",
+      "L3 圆心角的顶点在圆心。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0009",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "圆心到弦的垂直距离叫____。",
+    "answer": "弦心距",
+    "scaffold_hints": [
+      "L1 定义。",
+      "L2 弦心距。",
+      "L3 圆心到弦所在直线的距离叫弦心距。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0010",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "同圆中 ∠AOB=∠COD，AB=5，求 CD。",
+    "answer": "5",
+    "scaffold_hints": [
+      "L1 相等圆心角对等弦。",
+      "L2 CD=AB=5。",
+      "L3 同圆中相等圆心角所对的弦相等，所以 CD=5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0011",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "同圆中弦 AB=CD，OM⊥AB，ON⊥CD，OM=3，求 ON。",
+    "answer": "3",
+    "scaffold_hints": [
+      "L1 等弦对等弦心距。",
+      "L2 ON=OM=3。",
+      "L3 同圆中等弦所对弦心距相等，所以 ON=3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c1-0012",
+    "kp_ids": [
+      "math-sh2024-g9b-c1-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "同圆中把弦 AB 绕圆心旋转到 CD，说明弧 AB 与弧 CD 的关系。",
+    "answer": "相等",
+    "scaffold_hints": [
+      "L1 旋转保形。",
+      "L2 圆心角相等。",
+      "L3 旋转不改变圆心角大小，∠AOB=∠COD；同圆中相等圆心角所对弧相等，所以弧 AB=弧 CD。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c1-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

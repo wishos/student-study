@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8b-c1-0029",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "有一组邻边相等的____叫菱形。",
+    "answer": "平行四边形",
+    "scaffold_hints": [
+      "L1 菱形定义。",
+      "L2 平行四边形。",
+      "L3 有一组邻边相等的平行四边形叫菱形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0030",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "菱形的对角线互相____。",
+    "answer": "垂直（且平分）",
+    "scaffold_hints": [
+      "L1 菱形对角线。",
+      "L2 垂直平分。",
+      "L3 菱形的对角线互相垂直且平分。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0031",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp05"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "菱形具有而一般平行四边形不具有的性质是（　）\nA. 对边平行　B. 对角线互相平分　C. 对角线互相垂直　D. 对角相等",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 找菱形特有。",
+      "L2 对角线垂直。",
+      "L3 A、B、D 是一般平行四边形也有的；C 对角线垂直是菱形特有。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0032",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "菱形边长 5，求周长。",
+    "answer": "20",
+    "scaffold_hints": [
+      "L1 四边相等。",
+      "L2 5×4=20。",
+      "L3 菱形四边相等，周长=5×4=20。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0033",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp05"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "菱形两条对角线分别是 6 和 8，求边长。",
+    "answer": "5",
+    "scaffold_hints": [
+      "L1 对角线垂直平分，用勾股定理。",
+      "L2 半对角线 3 和 4，边=√(9+16)=5。",
+      "L3 菱形对角线互相垂直平分，分成四个直角三角形，两直角边为 3 和 4。边长=√(3²+4²)=5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0034",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp05"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "菱形面积=对角线乘积的____。",
+    "answer": "一半",
+    "scaffold_hints": [
+      "L1 菱形面积公式。",
+      "L2 一半。",
+      "L3 菱形面积=两条对角线乘积的一半（因为对角线垂直）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-009"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0035",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp05"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "菱形对角线长 10 cm 和 24 cm，求它的面积和边长。",
+    "answer": "面积 120 cm²，边长 13 cm",
+    "scaffold_hints": [
+      "L1 面积公式 + 勾股定理。",
+      "L2 面积=10×24÷2=120；边=√(5²+12²)=13。",
+      "L3 菱形面积=对角线乘积÷2=10×24÷2=120 cm²。对角线一半是 5 和 12，边长=√(5²+12²)=√169=13 cm。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-010"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

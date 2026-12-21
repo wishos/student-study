@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c3-001",
+    "kp_id": "math-sh2024-g6b-c3-kp01",
+    "wrong_pattern": "把'可能性很小'说成'不可能'",
+    "root_cause": "混淆'概率接近 0'与'等于 0'",
+    "fix_strategy": "举反例：中奖率 1% 很小但仍可能中奖。只有可能性恰好为 0 才是不可能事件。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c3-0001"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c3-002",
+    "kp_id": "math-sh2024-g6b-c3-kp01",
+    "wrong_pattern": "认为'抛了 10 次都是正面，下次一定是反面'",
+    "root_cause": "赌徒谬误，误以为随机事件有'记忆'",
+    "fix_strategy": "强调每次抛掷相互独立，正面概率始终是 1/2，前一次结果不影响下一次。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c3-0002"
+    ]
+  }
+]

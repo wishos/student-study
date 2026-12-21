@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9b-c3-0007",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "掷均匀骰子一次，出现偶数的概率是（　）\nA. 1/6　B. 1/3　C. 1/2　D. 2/3",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 偶数有 2、4、6。",
+      "L2 3/6。",
+      "L3 6 个等可能结果中偶数 3 个，概率=3/6=1/2。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c3-0008",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "概率的取值范围是____。",
+    "answer": "0≤P≤1",
+    "scaffold_hints": [
+      "L1 基本性质。",
+      "L2 0 到 1。",
+      "L3 任何事件概率都在 0 与 1 之间（含端点）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c3-0009",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "袋中 3 红 2 蓝，摸一球是蓝球的概率是____。",
+    "answer": "2/5",
+    "scaffold_hints": [
+      "L1 有利/总。",
+      "L2 2/5。",
+      "L3 共 5 个球，蓝球 2 个，概率=2/5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c3-0010",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "掷两枚硬币，求都是正面的概率。",
+    "answer": "1/4",
+    "scaffold_hints": [
+      "L1 列 4 种等可能结果。",
+      "L2 正正、正反、反正、反反。",
+      "L3 共有 4 种等可能结果，都是正面只有 1 种，概率=1/4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c3-0011",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "从 1、2、3、4、5 中随机取一个数，求取到质数的概率。",
+    "answer": "3/5",
+    "scaffold_hints": [
+      "L1 质数 2、3、5。",
+      "L2 3 个/5 个。",
+      "L3 质数有 2、3、5 共 3 个，概率=3/5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c3-0012",
+    "kp_ids": [
+      "math-sh2024-g9b-c3-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "有 4 张卡片分别写 A、B、C、D，随机抽一张后不放回再抽一张，求两次都抽到字母表的概率是否为 1。",
+    "answer": "是；两次结果必为字母",
+    "scaffold_hints": [
+      "L1 看事件定义。",
+      "L2 卡片全是字母。",
+      "L3 所有卡片都是字母，无论抽到哪张都是字母，所以该事件是必然事件，概率为 1。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c3-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

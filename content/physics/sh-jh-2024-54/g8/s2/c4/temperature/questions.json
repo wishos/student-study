@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-physics-g8b-c4-0001",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "标准大气压下冰水混合物温度为____℃，沸水为____℃。",
+    "answer": "0；100",
+    "scaffold_hints": [
+      "L1 摄氏温标规定。",
+      "L2 两个固定点。",
+      "L3 冰水混合物0℃，沸水100℃，中间分100等份。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c4-0002",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "常用液体温度计的工作原理是液体的（　）\nA. 热胀冷缩　B. 热缩冷胀　C. 密度不变　D. 质量变化",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 温度计原理。",
+      "L2 液体热胀冷缩。",
+      "L3 常用温度计利用液体热胀冷缩的性质制成，选A。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c4-0003",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "使用温度计测液体温度时的注意点有哪些？",
+    "answer": "看量程分度值、泡全浸入不碰壁、稳定后读、读数不取出、视线相平",
+    "scaffold_hints": [
+      "L1 规范操作。",
+      "L2 逐条列出要点。",
+      "L3 ①看清量程和分度值；②玻璃泡全部浸入液体不碰底壁；③待示数稳定再读；④读数时温度计不能离开液体；⑤视线与液柱上表面相平。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c4-0004",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "体温计为什么可以离开人体读数？",
+    "answer": "有缩口，水银柱不会自行回落",
+    "scaffold_hints": [
+      "L1 体温计特殊结构。",
+      "L2 玻璃泡上方有缩口。",
+      "L3 体温计玻璃泡上方有一段很细的缩口，离开人体后水银柱在缩口处断开不能自行回落，故可离开人体读数；用前需用力甩下去。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c4-0005",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 3,
+    "stem": "关于温度，下列说法正确的是（　）\nA. 温度表示物体冷热程度　B. 感觉准不用温度计　C. 0℃表示没有温度　D. 温度越高含热量越多",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 温度概念。",
+      "L2 凭感觉不可靠。",
+      "L3 温度表示冷热程度，凭感觉不准；0℃是一个温度值不是没有温度；“热量”说法不当。选A。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-physics-g8b-c4-0006",
+    "kp_ids": [
+      "physics-sh2024-g8b-c4-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "为什么不能用体温计测沸水温度？",
+    "answer": "超过量程会胀破",
+    "scaffold_hints": [
+      "L1 量程限制。",
+      "L2 体温计量程约35~42℃。",
+      "L3 体温计量程约35~42℃，远低于沸水100℃，若测沸水水银剧烈膨胀会胀破温度计，故不能测。"
+    ],
+    "pitfall_ids": [
+      "pf-physics-g8b-c4-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

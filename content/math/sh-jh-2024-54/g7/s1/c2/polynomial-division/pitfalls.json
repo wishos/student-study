@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g7a-c2-013",
+    "kp_id": "math-sh2024-g7a-c2-kp07",
+    "wrong_pattern": "6ab÷2a 算成 3ab，没约掉 a",
+    "root_cause": "独有字母处理错",
+    "fix_strategy": "6ab÷2a=(6÷2)·(a÷a)·b=3b。a 约掉，只剩 b。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c2-0043"
+    ]
+  },
+  {
+    "id": "pf-math-g7a-c2-014",
+    "kp_id": "math-sh2024-g7a-c2-kp07",
+    "wrong_pattern": "多项式除以单项式只除第一项",
+    "root_cause": "分配律用不全",
+    "fix_strategy": "(6x²+3x)÷3x=6x²÷3x+3x÷3x=2x+1，每项都要除。",
+    "countermeasure_q_ids": [
+      "q-math-g7a-c2-0044"
+    ]
+  }
+]

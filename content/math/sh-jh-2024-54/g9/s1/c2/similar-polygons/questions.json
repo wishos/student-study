@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9a-c2-0019",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "两个正多边形一定（　）\nA. 全等　B. 相似　C. 面积相等　D. 周长相等",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 正多边形角边关系。",
+      "L2 边数相同的正多边形相似。",
+      "L3 题中默认同类正多边形，对应角相等、对应边成比例，故相似。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0020",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "相似多边形的对应角____，对应边____。",
+    "answer": "相等；成比例",
+    "scaffold_hints": [
+      "L1 定义。",
+      "L2 相等、成比例。",
+      "L3 相似多边形对应角相等、对应边成比例。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0021",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "相似多边形周长比等于____。",
+    "answer": "相似比",
+    "scaffold_hints": [
+      "L1 线性量。",
+      "L2 相似比。",
+      "L3 周长是一维量，其比等于相似比。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0022",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "两个相似多边形相似比 3:4，小多边形周长 21，求大多边形周长。",
+    "answer": "28",
+    "scaffold_hints": [
+      "L1 周长比。",
+      "L2 21/x=3/4。",
+      "L3 21/x=3/4，得 x=28。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0023",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "两个相似多边形面积比 4:9，其中小的一个面积 20，求大的面积。",
+    "answer": "45",
+    "scaffold_hints": [
+      "L1 面积比。",
+      "L2 20/x=4/9。",
+      "L3 20/x=4/9，x=45。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c2-0024",
+    "kp_ids": [
+      "math-sh2024-g9a-c2-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "两个矩形边长分别为 2×3 和 4×6，判断相似并求面积比。",
+    "answer": "相似；面积比 1:4",
+    "scaffold_hints": [
+      "L1 比较长宽比。",
+      "L2 2/3=4/6。",
+      "L3 对应边比均为 1:2，且四角都是直角，所以相似；面积比=1²:2²=1:4。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c2-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

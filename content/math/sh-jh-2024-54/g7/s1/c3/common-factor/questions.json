@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g7a-c3-0008",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "6x²+9x 的公因式是____。",
+    "answer": "3x",
+    "scaffold_hints": [
+      "L1 系数最大公约数？相同字母最低次？",
+      "L2 gcd(6,9)=3，字母 x。",
+      "L3 系数 6 与 9 的最大公约数是 3，相同字母 x 的最低次幂是 x，所以公因式是 3x。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0009",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "6x²+9x=3x(____)。",
+    "answer": "2x+3",
+    "scaffold_hints": [
+      "L1 各项除以 3x。",
+      "L2 6x²÷3x=2x，9x÷3x=3。",
+      "L3 6x²+9x=3x(2x+3)。括号内是原各项除以公因式 3x 的结果。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0010",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp02"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "把 4a²−2a 分解因式正确的是（　）\nA. 2a(2a−1)　B. 2a(2a)　C. a(4a−2)　D. 2(2a²−a)",
+    "answer": "A",
+    "scaffold_hints": [
+      "L1 要提最大公因式。",
+      "L2 公因式 2a，得 2a(2a−1)。",
+      "L3 4a²−2a 的最大公因式是 2a，分解为 2a(2a−1)。C、D 虽等值但公因式没提尽。选 A。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0011",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "分解因式：12x³−18x²+6x。",
+    "answer": "6x(2x²−3x+1)",
+    "scaffold_hints": [
+      "L1 找公因式。",
+      "L2 系数 gcd=6，字母 x，提 6x。",
+      "L3 12x³−18x²+6x 系数最大公约数 6，相同字母最低次 x，提 6x：=6x(2x²−3x+1)。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0012",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp02"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "分解因式：−4x²+8x。",
+    "answer": "−4x(x−2)（或 4x(−x+2)）",
+    "scaffold_hints": [
+      "L1 能否提负号？",
+      "L2 提 −4x：−4x(x−2)。",
+      "L3 −4x²+8x=−4x(x−2)。提取 −4x 后，−4x²÷(−4x)=x，8x÷(−4x)=−2，所以括号是 (x−2)。通常把首项系数化为正。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0013",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp02"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "分解因式：5a²b+10ab²=____。",
+    "answer": "5ab(a+2b)",
+    "scaffold_hints": [
+      "L1 公因式是 5ab。",
+      "L2 5a²b÷5ab=a，10ab²÷5ab=2b。",
+      "L3 5a²b+10ab²=5ab(a+2b)。公因式 5ab（系数 5，字母 a、b 各取最低次）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-003"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g7a-c3-0014",
+    "kp_ids": [
+      "math-sh2024-g7a-c3-kp02"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "把 3x(a−b)−2(b−a) 分解因式（提示：注意 b−a=−(a−b)）。",
+    "answer": "(a−b)(3x+2)",
+    "scaffold_hints": [
+      "L1 先统一公因式。",
+      "L2 b−a=−(a−b)，原式=3x(a−b)+2(a−b)=(a−b)(3x+2)。",
+      "L3 先把 b−a 化为 −(a−b)：3x(a−b)−2(b−a)=3x(a−b)−2[−(a−b)]=3x(a−b)+2(a−b)。提取公因式 (a−b) 得 (a−b)(3x+2)。这是提公因式法的灵活应用。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g7a-c3-004"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

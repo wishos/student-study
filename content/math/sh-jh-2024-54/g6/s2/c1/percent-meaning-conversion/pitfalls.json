@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g6b-c1-005",
+    "kp_id": "math-sh2024-g6b-c1-kp03",
+    "wrong_pattern": "把 0.5 化成百分数写成 0.5%",
+    "root_cause": "小数点移动位数与加 % 的步骤混乱",
+    "fix_strategy": "记口诀'小数化百分数：右移两位加百分号'。0.5 右移两位=50，加 %=50%。用 0.5=50/100=50% 验证。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c1-0015"
+    ]
+  },
+  {
+    "id": "pf-math-g6b-c1-006",
+    "kp_id": "math-sh2024-g6b-c1-kp03",
+    "wrong_pattern": "认为'百分数可以超过 100%'是错的",
+    "root_cause": "把百分数误解为'必须小于 1 的率'",
+    "fix_strategy": "举例：今年产量是去年的 120%，表示增产两成，完全合理。百分数只是分母为 100 的比，可以大于 100%。",
+    "countermeasure_q_ids": [
+      "q-math-g6b-c1-0016"
+    ]
+  }
+]

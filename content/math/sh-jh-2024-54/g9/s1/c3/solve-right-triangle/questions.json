@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9a-c3-0013",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp03"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "Rt△ABC 中 ∠C=90°，∠A=35°，则 ∠B=（　）\nA. 35°　B. 45°　C. 55°　D. 65°",
+    "answer": "C",
+    "scaffold_hints": [
+      "L1 两锐角互余。",
+      "L2 90−35。",
+      "L3 ∠B=90°−35°=55°。选 C。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-006"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c3-0014",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "Rt△ABC 中两直角边为 6、8，斜边为____。",
+    "answer": "10",
+    "scaffold_hints": [
+      "L1 勾股定理。",
+      "L2 √(36+64)。",
+      "L3 斜边=√(6²+8²)=10。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c3-0015",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp03"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "若 sin A=0.6，斜边 10，则 ∠A 的对边为____。",
+    "answer": "6",
+    "scaffold_hints": [
+      "L1 用正弦定义。",
+      "L2 0.6×10。",
+      "L3 对边=sin A×斜边=0.6×10=6。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c3-0016",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "Rt△ABC 中 ∠C=90°，∠A=60°，斜边 AB=10，求 AC、BC。",
+    "answer": "AC=5，BC=5√3",
+    "scaffold_hints": [
+      "L1 用特殊角。",
+      "L2 邻边=10cos60=5。",
+      "L3 AC=AB·cos60°=10×1/2=5，BC=AB·sin60°=10×√3/2=5√3。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c3-0017",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp03"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "Rt△ABC 中 ∠C=90°，AC=5，BC=12，求 sin A、cos B。",
+    "answer": "sin A=12/13，cos B=12/13",
+    "scaffold_hints": [
+      "L1 先求斜边。",
+      "L2 AB=13。",
+      "L3 AB=13。sin A=BC/AB=12/13；cos B=BC/AB=12/13。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9a-c3-0018",
+    "kp_ids": [
+      "math-sh2024-g9a-c3-kp03"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "斜坡与水平面成 30°，斜坡长 20 米，求升高多少米。",
+    "answer": "10 米",
+    "scaffold_hints": [
+      "L1 用正弦。",
+      "L2 20sin30。",
+      "L3 升高=斜边×sin30°=20×1/2=10（米）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9a-c3-005"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c3-011",
+    "kp_id": "physics-sh2024-g8b-c3-kp06",
+    "wrong_pattern": "认为拉索拉力全部竖直托桥",
+    "root_cause": "拉力是斜的需分解",
+    "fix_strategy": "斜拉力分解出竖直分量托桥、水平分量传到塔",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c3-0033"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c3-012",
+    "kp_id": "physics-sh2024-g8b-c3-kp06",
+    "wrong_pattern": "模型只做单侧拉索",
+    "root_cause": "受力不平衡",
+    "fix_strategy": "两侧对称布置拉索才能平衡",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c3-0032"
+    ]
+  }
+]

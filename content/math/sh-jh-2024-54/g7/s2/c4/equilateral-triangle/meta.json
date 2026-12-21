@@ -1,0 +1,19 @@
+{
+  "id": "math-sh2024-g7b-c4-kp03",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 7,
+  "semester": 2,
+  "chapter": "18 等腰三角形",
+  "title": "等边三角形",
+  "prerequisites": [
+    "math-sh2024-g7b-c4-kp02"
+  ],
+  "difficulty": 2,
+  "cognitive_level": "理解",
+  "tags": [
+    "等边三角形",
+    "特殊等腰"
+  ],
+  "source": "沪教版（五四制·2024）七下 18.3 等边三角形"
+}

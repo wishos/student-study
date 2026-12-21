@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-math-g9a-c2-007",
+    "kp_id": "math-sh2024-g9a-c2-kp04",
+    "wrong_pattern": "只凭角相等判相似多边形",
+    "root_cause": "边也需成比例",
+    "fix_strategy": "如矩形角都相等但边长比不同就不一定相似。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c2-0019"
+    ]
+  },
+  {
+    "id": "pf-math-g9a-c2-008",
+    "kp_id": "math-sh2024-g9a-c2-kp04",
+    "wrong_pattern": "相似比顺序颠倒",
+    "root_cause": "前项对应前一个图形",
+    "fix_strategy": "写 k 时要明确是谁比谁。",
+    "countermeasure_q_ids": [
+      "q-math-g9a-c2-0020"
+    ]
+  }
+]

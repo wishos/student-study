@@ -1,0 +1,21 @@
+{
+  "id": "math-sh2024-g8a-c3-kp06",
+  "subject": "math",
+  "edition": "sh-jh-2024-54",
+  "grade": 8,
+  "semester": 1,
+  "chapter": "21 一元二次方程",
+  "title": "一元二次方程的应用",
+  "prerequisites": [
+    "math-sh2024-g8a-c3-kp03",
+    "math-sh2024-g8a-c3-kp04"
+  ],
+  "difficulty": 4,
+  "cognitive_level": "综合",
+  "tags": [
+    "一元二次方程",
+    "应用",
+    "建模"
+  ],
+  "source": "沪教版（五四制·2024）八上 21.5 一元二次方程的应用"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf-physics-g8b-c4-007",
+    "kp_id": "physics-sh2024-g8b-c4-kp04",
+    "wrong_pattern": "认为升华要先熔化再汽化",
+    "root_cause": "升华是直接的",
+    "fix_strategy": "升华是固态直接变气态，不经过液态",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c4-0019"
+    ]
+  },
+  {
+    "id": "pf-physics-g8b-c4-008",
+    "kp_id": "physics-sh2024-g8b-c4-kp04",
+    "wrong_pattern": "把霜的形成说成凝固或液化",
+    "root_cause": "霜是凝华",
+    "fix_strategy": "霜是水蒸气直接凝华成固态小冰晶",
+    "countermeasure_q_ids": [
+      "q-physics-g8b-c4-0022"
+    ]
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q-math-g8b-c1-0022",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "有一个角是____的平行四边形叫矩形。",
+    "answer": "直角",
+    "scaffold_hints": [
+      "L1 矩形定义。",
+      "L2 直角。",
+      "L3 有一个角是直角的平行四边形叫矩形。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0023",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "矩形的对角线____且互相平分。",
+    "answer": "相等",
+    "scaffold_hints": [
+      "L1 矩形对角线性质。",
+      "L2 相等。",
+      "L3 矩形对角线相等且互相平分。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0024",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp04"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "矩形不具有的性质是（　）\nA. 四角都是直角　B. 对边相等　C. 对角线相等　D. 对角线互相垂直",
+    "answer": "D",
+    "scaffold_hints": [
+      "L1 找矩形没有的。",
+      "L2 对角线不一定垂直。",
+      "L3 A、B、C 都是矩形性质；D 对角线垂直是菱形的性质，一般矩形不具备。选 D。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0025",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "矩形长 8、宽 6，求对角线长。",
+    "answer": "10",
+    "scaffold_hints": [
+      "L1 勾股定理。",
+      "L2 √(64+36)=10。",
+      "L3 矩形对角线、长、宽构成直角三角形，对角线=√(8²+6²)=√100=10。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0026",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp04"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "矩形对角线长 10，求对角线交点到顶点的距离。",
+    "answer": "5",
+    "scaffold_hints": [
+      "L1 对角线互相平分且相等。",
+      "L2 10÷2=5。",
+      "L3 矩形对角线互相平分，交点到各顶点距离=对角线的一半=10÷2=5。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0027",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp04"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "矩形的四个角都是____度。",
+    "answer": "90",
+    "scaffold_hints": [
+      "L1 矩形角性质。",
+      "L2 90°。",
+      "L3 矩形四个角都是直角（90°）。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-007"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g8b-c1-0028",
+    "kp_ids": [
+      "math-sh2024-g8b-c1-kp04"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "直角三角形斜边中线等于斜边一半这一性质，能否用矩形来解释？",
+    "answer": "能；补形成矩形",
+    "scaffold_hints": [
+      "L1 构造矩形。",
+      "L2 把直角三角形补成矩形，对角线交点到各顶点等距。",
+      "L3 把直角三角形补成矩形（作对称点），斜边是矩形的一条对角线，斜边中点是矩形对角线交点。矩形对角线相等且互相平分，所以交点到各顶点距离相等=对角线一半，即斜边中线=斜边一半。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g8b-c1-008"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q-math-g9b-c2-0001",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp01"
+    ],
+    "type": "选择",
+    "difficulty": 2,
+    "stem": "调查全校学生视力，随机抽取 200 名学生，样本容量是（　）\nA. 全校人数　B. 200　C. 200 名　D. 视力",
+    "answer": "B",
+    "scaffold_hints": [
+      "L1 容量是数目。",
+      "L2 200。",
+      "L3 样本容量是样本中个体数，为 200。选 B。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0002",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 2,
+    "stem": "要考察对象的全体叫____。",
+    "answer": "总体",
+    "scaffold_hints": [
+      "L1 定义。",
+      "L2 总体。",
+      "L3 要考察对象的全体叫总体。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0003",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp01"
+    ],
+    "type": "填空",
+    "difficulty": 3,
+    "stem": "从总体中抽取的一部分个体组成____。",
+    "answer": "样本",
+    "scaffold_hints": [
+      "L1 定义。",
+      "L2 样本。",
+      "L3 抽出的部分个体组成样本。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0004",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 3,
+    "stem": "调查某班 40 名同学身高，测得其中 10 名。指出总体、个体、样本和容量。",
+    "answer": "总体：全班身高；个体：每名同学身高；样本：10 名身高；容量 10",
+    "scaffold_hints": [
+      "L1 区分对象与数据。",
+      "L2 逐项说明。",
+      "L3 总体是全班 40 名同学的身高，个体是每名同学的身高，样本是测得的 10 名同学身高，样本容量为 10。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-001"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0005",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp01"
+    ],
+    "type": "解答",
+    "difficulty": 4,
+    "stem": "为什么只在篮球队调查全校身高不合适？",
+    "answer": "样本不具代表性",
+    "scaffold_hints": [
+      "L1 抽样偏差。",
+      "L2 篮球队偏高。",
+      "L3 篮球队成员身高普遍偏高，不能代表全校学生，样本缺乏代表性。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  },
+  {
+    "id": "q-math-g9b-c2-0006",
+    "kp_ids": [
+      "math-sh2024-g9b-c2-kp01"
+    ],
+    "type": "综合与实践",
+    "difficulty": 4,
+    "stem": "设计调查全校学生每周运动时间的抽样方案。",
+    "answer": "按年级随机抽取若干班级或学生",
+    "scaffold_hints": [
+      "L1 保证代表性与随机性。",
+      "L2 分层随机。",
+      "L3 可按年级分层，再在每层随机抽取若干学生，记录每周运动时间；样本量适中且随机，以提高代表性。"
+    ],
+    "pitfall_ids": [
+      "pf-math-g9b-c2-002"
+    ],
+    "source": null,
+    "edition": "sh-jh-2024-54"
+  }
+]
