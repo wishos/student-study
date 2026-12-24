@@ -46,7 +46,7 @@ export default function KpDetail({
 
   if (!complete) {
     return (
-      <>
+      <div className="detail-main">
         <div className="page-head">
           <h1>{kp.title}</h1>
         </div>
@@ -54,12 +54,12 @@ export default function KpDetail({
           <p className="small muted">该知识点目前只有目录占位，完整内容待补齐。</p>
           <Link href={mapHref} className="btn mt8">← 返回知识地图</Link>
         </div>
-      </>
+      </div>
     );
   }
 
   return (
-    <>
+    <div className="detail-main">
       <div className="page-head">
         <div style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap" }}>
           <Link href={mapHref} className="small" style={{ color: "var(--text-sub)" }}>知识地图 /</Link>
@@ -129,6 +129,6 @@ export default function KpDetail({
           )}
         </nav>
       )}
-    </>
+    </div>
   );
 }
