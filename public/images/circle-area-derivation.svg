@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-label="把圆平均分成16个小扇形，交错拼成近似长方形，长为圆周长的一半πr，宽为半径r，所以圆面积S=πr²">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f6fed"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="299" rx="12" fill="#ffffff" stroke="#e4e7ec"/>
+<text x="24" y="30" font-size="14" font-weight="600" fill="#1a1d24" font-family="PingFang SC, Microsoft YaHei, sans-serif">圆面积公式推导 · 化曲为直</text>
+<path d="M 132.00 138.00 L 132.00 56.00 A 82.00 82.00 0 0 1 163.38 62.24 Z" fill="#eaf1ff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 132.00 138.00 L 163.38 62.24 A 82.00 82.00 0 0 1 189.98 80.02 Z" fill="#c7dcff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 132.00 138.00 L 189.98 80.02 A 82.00 82.00 0 0 1 207.76 106.62 Z" fill="#eaf1ff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 132.00 138.00 L 207.76 106.62 A 82.00 82.00 0 0 1 214.00 138.00 Z" fill="#c7dcff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 132.00 138.00 L 214.00 138.00 A 82.00 82.00 0 0 1 207.76 169.38 Z" fill="#eaf1ff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 132.00 138.00 L 207.76 169.38 A 82.00 82.00 0 0 1 189.98 195.98 Z" fill="#c7dcff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 132.00 138.00 L 189.98 195.98 A 82.00 82.00 0 0 1 163.38 213.76 Z" fill="#eaf1ff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 132.00 138.00 L 163.38 213.76 A 82.00 82.00 0 0 1 132.00 220.00 Z" fill="#c7dcff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 132.00 138.00 L 132.00 220.00 A 82.00 82.00 0 0 1 100.62 213.76 Z" fill="#eaf1ff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 132.00 138.00 L 100.62 213.76 A 82.00 82.00 0 0 1 74.02 195.98 Z" fill="#c7dcff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 132.00 138.00 L 74.02 195.98 A 82.00 82.00 0 0 1 56.24 169.38 Z" fill="#eaf1ff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 132.00 138.00 L 56.24 169.38 A 82.00 82.00 0 0 1 50.00 138.00 Z" fill="#c7dcff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 132.00 138.00 L 50.00 138.00 A 82.00 82.00 0 0 1 56.24 106.62 Z" fill="#eaf1ff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 132.00 138.00 L 56.24 106.62 A 82.00 82.00 0 0 1 74.02 80.02 Z" fill="#c7dcff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 132.00 138.00 L 74.02 80.02 A 82.00 82.00 0 0 1 100.62 62.24 Z" fill="#eaf1ff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 132.00 138.00 L 100.62 62.24 A 82.00 82.00 0 0 1 132.00 56.00 Z" fill="#c7dcff" stroke="#2f6fed" stroke-width="0.9"/>
+<line x1="132.00" y1="138.00" x2="200.18" y2="92.44" stroke="#b5305b" stroke-width="2"/>
+<circle cx="132.00" cy="138.00" r="2.5" fill="#b5305b"/>
+<text x="172.1" y="111.2" font-size="13" font-weight="700" fill="#b5305b" font-family="Georgia, serif">r</text>
+<text x="132.0" y="248.0" text-anchor="middle" font-size="13" fill="#5b6472" font-family="PingFang SC, Microsoft YaHei, sans-serif">平均分成 16 份（越多越精确）</text>
+<text x="224.0" y="142.0" font-size="12" fill="#5b6472" font-family="PingFang SC, Microsoft YaHei, sans-serif">周长 2πr</text>
+<line x1="248" y1="138" x2="326" y2="138" stroke="#2f6fed" stroke-width="2" marker-end="url(#arr)"/>
+<text x="287" y="122" text-anchor="middle" font-size="13" font-weight="600" fill="#2f6fed" font-family="PingFang SC, Microsoft YaHei, sans-serif">交错拼接</text>
+<text x="287" y="162" text-anchor="middle" font-size="12" fill="#5b6472" font-family="PingFang SC, Microsoft YaHei, sans-serif">化曲为直</text>
+<path d="M 360.00 96.00 Q 376.10 93.80 392.20 96.00 L 376.10 178.00 Z" fill="#eaf1ff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 392.20 96.00 Q 408.30 93.80 424.40 96.00 L 408.30 178.00 Z" fill="#eaf1ff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 424.40 96.00 Q 440.50 93.80 456.60 96.00 L 440.50 178.00 Z" fill="#eaf1ff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 456.60 96.00 Q 472.70 93.80 488.81 96.00 L 472.70 178.00 Z" fill="#eaf1ff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 488.81 96.00 Q 504.91 93.80 521.01 96.00 L 504.91 178.00 Z" fill="#eaf1ff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 521.01 96.00 Q 537.11 93.80 553.21 96.00 L 537.11 178.00 Z" fill="#eaf1ff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 553.21 96.00 Q 569.31 93.80 585.41 96.00 L 569.31 178.00 Z" fill="#eaf1ff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 585.41 96.00 Q 601.51 93.80 617.61 96.00 L 601.51 178.00 Z" fill="#eaf1ff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 376.10 178.00 Q 392.20 180.20 408.30 178.00 L 392.20 96.00 Z" fill="#c7dcff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 408.30 178.00 Q 424.40 180.20 440.50 178.00 L 424.40 96.00 Z" fill="#c7dcff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 440.50 178.00 Q 456.60 180.20 472.70 178.00 L 456.60 96.00 Z" fill="#c7dcff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 472.70 178.00 Q 488.81 180.20 504.91 178.00 L 488.81 96.00 Z" fill="#c7dcff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 504.91 178.00 Q 521.01 180.20 537.11 178.00 L 521.01 96.00 Z" fill="#c7dcff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 537.11 178.00 Q 553.21 180.20 569.31 178.00 L 553.21 96.00 Z" fill="#c7dcff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 569.31 178.00 Q 585.41 180.20 601.51 178.00 L 585.41 96.00 Z" fill="#c7dcff" stroke="#2f6fed" stroke-width="0.9"/>
+<path d="M 601.51 178.00 Q 617.61 180.20 633.71 178.00 L 617.61 96.00 Z" fill="#c7dcff" stroke="#2f6fed" stroke-width="0.9"/>
+<line x1="360.00" y1="78.00" x2="617.61" y2="78.00" stroke="#2f6fed" stroke-width="1.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="488.8" y="70.0" text-anchor="middle" font-size="13" font-weight="600" fill="#1a1d24" font-family="PingFang SC, Microsoft YaHei, sans-serif">长 = 圆周长的一半 = πr</text>
+<line x1="637.61" y1="96.00" x2="637.61" y2="178.00" stroke="#b5305b" stroke-width="1.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="645.6" y="141.0" font-size="13" font-weight="700" fill="#b5305b" font-family="Georgia, serif">宽 = r</text>
+<text x="488.8" y="224.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b5305b" font-family="Georgia, PingFang SC, sans-serif">S = πr × r = πr²</text>
+<text x="488.8" y="247.0" text-anchor="middle" font-size="12" fill="#5b6472" font-family="PingFang SC, Microsoft YaHei, sans-serif">分得越细，越接近长方形（面积不变）</text>
+</svg>

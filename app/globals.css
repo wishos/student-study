@@ -198,6 +198,10 @@ a:hover { text-decoration: underline; }
 .md-body th { background: var(--bg-soft); font-weight: 600; }
 .md-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
 .md-body strong { color: #b5305b; }
+.md-body img {
+  display: block; max-width: 100%; height: auto;
+  margin: 16px auto; border: 1px solid var(--border); border-radius: 10px;
+}
 
 /* 通用工具 */
 .muted { color: var(--text-sub); }
