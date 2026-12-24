@@ -93,3 +93,10 @@ export interface SemesterCatalog {
   version_diff: { old: string; new: string }[];
   pending_verification: string[];
 }
+
+/** 详情页「上一节 / 下一节」导航项 */
+export interface LessonLink {
+  title: string;
+  label: string;
+  href: string;
+}

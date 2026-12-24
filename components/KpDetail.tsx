@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Markdown from "./Markdown";
 import ScaffoldQuestion from "./ScaffoldQuestion";
-import type { ContentPackage, KnowledgePoint, Question } from "@/lib/types";
+import type { ContentPackage, KnowledgePoint, LessonLink, Question } from "@/lib/types";
 
 const TYPE_ORDER = ["选择", "填空", "解答", "综合与实践"];
 
@@ -25,9 +25,13 @@ function groupByType(questions: Question[]) {
 export default function KpDetail({
   pkg,
   allKps,
+  prev,
+  next,
 }: {
   pkg: Omit<ContentPackage, "scaffold">;
   allKps: KnowledgePoint[];
+  prev?: LessonLink | null;
+  next?: LessonLink | null;
 }) {
   const { kp, concept, pitfalls, questions, complete } = pkg;
   const kpMap = new Map(allKps.map((k) => [k.id, k]));
@@ -102,6 +106,29 @@ export default function KpDetail({
           </div>
         ))}
       </div>
+
+      {(prev || next) && (
+        <nav className="lesson-nav mt16" aria-label="课程顺序导航">
+          {prev ? (
+            <Link href={prev.href} className="lesson-nav-item">
+              <span className="lesson-nav-dir">← 上一节</span>
+              <span className="lesson-nav-title">{prev.title}</span>
+              <span className="lesson-nav-meta">{prev.label}</span>
+            </Link>
+          ) : (
+            <span className="lesson-nav-item is-empty" />
+          )}
+          {next ? (
+            <Link href={next.href} className="lesson-nav-item next">
+              <span className="lesson-nav-dir">下一节 →</span>
+              <span className="lesson-nav-title">{next.title}</span>
+              <span className="lesson-nav-meta">{next.label}</span>
+            </Link>
+          ) : (
+            <span className="lesson-nav-item is-empty" />
+          )}
+        </nav>
+      )}
     </>
   );
 }

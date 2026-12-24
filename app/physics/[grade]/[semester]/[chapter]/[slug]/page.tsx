@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { loadAllKnowledgePoints, loadPackageBySlug, toDisplayPackage } from "@/lib/content";
+import { loadAllKnowledgePoints, loadPackageBySlug, neighborKnowledgePoints, toDisplayPackage } from "@/lib/content";
 import KpDetail from "@/components/KpDetail";
 
 const SUBJECT = "physics";
@@ -19,5 +19,6 @@ export default async function PhysicsKpDetailPage({
   if (!pkg || pkg.kp.subject !== SUBJECT) notFound();
 
   const kps = loadAllKnowledgePoints(undefined, undefined, SUBJECT);
-  return <KpDetail pkg={toDisplayPackage(pkg)} allKps={kps} />;
+  const { prev, next } = neighborKnowledgePoints(pkg.kp);
+  return <KpDetail pkg={toDisplayPackage(pkg)} allKps={kps} prev={prev} next={next} />;
 }

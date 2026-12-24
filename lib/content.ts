@@ -15,10 +15,12 @@
  */
 import fs from "node:fs";
 import path from "node:path";
+import { semestersOf } from "./href";
 import type {
   ContentPackage,
   GraphEdge,
   KnowledgePoint,
+  LessonLink,
   Pitfall,
   Question,
   SemesterCatalog,
@@ -326,4 +328,64 @@ export function loadAllQuestions(subject = DEFAULT_SUBJECT): Question[] {
 export function toDisplayPackage(pkg: ContentPackage) {
   const { scaffold: _scaffold, ...display } = pkg;
   return display;
+}
+
+/**
+ * 按教材目录原始顺序展开某学科全部知识点（跨学期连续）。
+ * 以 catalog.json 的 chapters → sections → kp_ids 为准，
+ * 因为个别历史手写包的 kp 序号与教材顺序并不一致。
+ */
+export function orderedKnowledgePoints(subject = DEFAULT_SUBJECT): KnowledgePoint[] {
+  const byId = new Map(
+    loadAllKnowledgePoints(undefined, undefined, subject).map((k) => [k.id, k])
+  );
+  const ordered: KnowledgePoint[] = [];
+  for (const ref of listSemesters(subject)) {
+    const catalog = loadCatalog(ref.grade, ref.semester, subject);
+    if (!catalog) continue;
+    for (const ch of catalog.chapters) {
+      for (const sec of ch.sections) {
+        for (const id of sec.kp_ids) {
+          const kp = byId.get(id);
+          if (kp) ordered.push(kp);
+        }
+      }
+    }
+  }
+  return ordered;
+}
+
+/** 知识点详情页的「上一节 / 下一节」导航，按教材目录顺序跨学期连续 */
+export function neighborKnowledgePoints(kp: KnowledgePoint): {
+  prev: LessonLink | null;
+  next: LessonLink | null;
+} {
+  const subject = kp.subject || DEFAULT_SUBJECT;
+  const list = orderedKnowledgePoints(subject);
+  const idx = list.findIndex((k) => k.id === kp.id);
+  if (idx < 0) return { prev: null, next: null };
+
+  const toLink = (k: KnowledgePoint): LessonLink => {
+    const catalog = loadCatalog(k.grade, k.semester, k.subject || subject);
+    let sectionNo = "";
+    for (const ch of catalog?.chapters ?? []) {
+      for (const sec of ch.sections) {
+        if (sec.kp_ids.includes(k.id)) sectionNo = sec.no;
+      }
+    }
+    const semLabel =
+      semestersOf(k.subject || subject).find(
+        (s) => s.grade === k.grade && s.semester === k.semester
+      )?.label ?? `g${k.grade}s${k.semester}`;
+    return {
+      title: k.title,
+      label: sectionNo ? `${semLabel} · ${sectionNo}` : semLabel,
+      href: kpHref(k),
+    };
+  };
+
+  return {
+    prev: idx > 0 ? toLink(list[idx - 1]) : null,
+    next: idx < list.length - 1 ? toLink(list[idx + 1]) : null,
+  };
 }

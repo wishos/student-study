@@ -209,3 +209,23 @@ a:hover { text-decoration: underline; }
   border: 1px dashed var(--border); border-radius: var(--radius);
 }
 .tag-row { display: flex; gap: 6px; flex-wrap: wrap; }
+
+/* 课程顺序导航 */
+.lesson-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.lesson-nav-item {
+  display: flex; flex-direction: column; gap: 4px; padding: 14px 18px;
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius); text-decoration: none; color: var(--text);
+  transition: border-color .15s, background .15s;
+}
+a.lesson-nav-item:hover { border-color: var(--brand); background: var(--brand-soft); }
+.lesson-nav-item.next { text-align: right; }
+.lesson-nav-item.is-empty { background: transparent; border-color: transparent; box-shadow: none; }
+.lesson-nav-dir { font-size: 12.5px; color: var(--brand); }
+.lesson-nav-title { font-size: 15px; font-weight: 600; }
+.lesson-nav-meta { font-size: 12px; color: var(--text-sub); }
+@media (max-width: 600px) {
+  .lesson-nav { grid-template-columns: 1fr; }
+  .lesson-nav-item.is-empty { display: none; }
+  .lesson-nav-item.next { text-align: left; }
+}
