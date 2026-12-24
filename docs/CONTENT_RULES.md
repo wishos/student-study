@@ -48,7 +48,7 @@ content/{subject}/{edition}/{grade}/{semester}/{chapter}/{kp-slug}/
   ├── concept.md         # LearningMaterial —— 概念 + 核心问题 + 例题
   ├── pitfalls.json      # Pitfall[] —— 易错点 ≥ 2 条
   ├── questions.json     # Question[] —— 题目 ≥ 6 道，带三级脚手架
-  └── scaffold.md        # 分级提示素材（UI 逐级展开用）
+  └── scaffold.md        # 解题指引（学生视角）
 ```
 
 **目录变量取值表：**
@@ -170,7 +170,9 @@ Markdown 文档，必须包含 `## 核心问题` 段落（校验器硬性检查�
 
 ### 3.5 `scaffold.md`
 
-UI 分级提示的素材源。推荐结构：使用原则 / L1-L2-L3 提问阶梯 / 按题号提示索引表 / 答错后的针对性追问。要求与 `questions.json` 的 `scaffold_hints` 一致。
+面向学生的解题指引，直接展示在知识点详情页。固定三节结构：一、解题要点（本知识点的核心方法，可附「常见卡点自查」）；二、题目提示速查（与 `questions.json` 的 `scaffold_hints` 一致）；三、易错点纠正。
+
+**文案红线**：不得出现「使用原则」「提问阶梯」「L1 点醒 / L2 关键步骤 / L3 完整思路」「脚手架素材」等面向内容编写者的内部术语或规则口吻，也不得出现裸 ID；提示表的列名使用学生能懂的表述（思路提示 / 关键一步 / 答案）。
 
 ---
 

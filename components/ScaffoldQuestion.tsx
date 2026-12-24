@@ -30,7 +30,7 @@ export default function ScaffoldQuestion({
       {hints.length > 0 && (
         <details className="scaffold-ladder">
           <summary style={{ cursor: "pointer", fontSize: 13.5, color: "var(--brand)" }}>
-            看三级脚手架（L1 → L2 → L3）
+            看分级提示（先想一步，再逐步展开）
           </summary>
           <div className="mt8">
             {hints.map((hint, i) => {
@@ -38,7 +38,7 @@ export default function ScaffoldQuestion({
               const body = hint.replace(/^L\d+\s*/, "");
               return (
                 <details className="scaffold-level" data-level={level} key={level}>
-                  <summary>{level} · {i === 0 ? "点醒" : i === 1 ? "关键步骤" : "完整思路"}</summary>
+                  <summary>{level} · {i === 0 ? "找方向" : i === 1 ? "关键一步" : "完整思路"}</summary>
                   <div className="level-body">{body}</div>
                 </details>
               );

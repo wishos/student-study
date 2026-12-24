@@ -104,7 +104,7 @@ export default function KpDetail({
       </div>
 
       <div className="card mt16">
-        <h2 style={{ fontSize: 18 }}>四、脚手架素材</h2>
+        <h2 style={{ fontSize: 18 }}>四、解题指引</h2>
         <Markdown content={scaffold} />
       </div>
     </>

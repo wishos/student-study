@@ -195,7 +195,8 @@ def build_pack(kp, seq_state):
     # ---------- scaffold.md ----------
     idx_rows = "\n".join(
         f"| {i} | {q['difficulty']} | {q['type']} | "
-        f"{q['scaffold_hints'][0][:24]} | {q['scaffold_hints'][1][:30]} | {q['answer'][:18]} |"
+        f"{q['scaffold_hints'][0].removeprefix('L1 ')[:24]} | "
+        f"{q['scaffold_hints'][1].removeprefix('L2 ')[:30]} | {q['answer'][:18]} |"
         for i, q in enumerate(questions, 1)
     )
     pf_qa = []
@@ -205,29 +206,21 @@ def build_pack(kp, seq_state):
 
 ---
 
-## 一、通用提问阶梯
+## 一、解题要点
 
-### L1 · 点醒层
-- 这道题在考什么？先识别题型与已知条件。
-- 与前面哪个知识点最像？能否迁移它的方法？
-
-### L2 · 关键步骤层
 - {kp['core_answer']}
-
-### L3 · 完整思路层
-- 按 L1、L2 的思路逐步展开，写出完整推理过程。
 
 ---
 
-## 二、按序号的提示索引
+## 二、题目提示速查
 
-| 序号 | 难度 | 题型 | L1 方向 | L2 关键动作 | 答案落点 |
+| 序号 | 难度 | 题型 | 思路提示 | 关键一步 | 答案 |
 |---|---|---|---|---|---|
 {idx_rows}
 
 ---
 
-## 三、易错点针对性纠正
+## 三、易错点纠正
 
 {chr(10).join(pf_qa)}
 """
