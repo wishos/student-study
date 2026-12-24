@@ -68,14 +68,30 @@ function cleanStaleFiles() {
   if (removed) console.log(`[start-server] 共清理 ${removed} 个旧文件/目录`);
 }
 
-/** 缓存产物可用：指纹文件存在且与当前源码一致 */
+/**
+ * 缓存产物可用：BUILD_ID 与指纹文件存在即可复用。
+ *
+ * 云端沙箱为覆盖式上传，不会删除旧目录中已移除的文件；在云端重算源码指纹
+ * 容易因残留文件与本地不一致，误判缓存失效而触发耗时的 next build（超过
+ * 探活窗口）。.build-cache 与源码是同一次上传的配套产物，因此只校验缓存
+ * 是否完整，并把指纹差异作为诊断信息打印出来。
+ */
 function cacheUsable() {
   const fpFile = path.join(cacheDir, "source-fingerprint.txt");
   const buildId = path.join(cacheDir, "BUILD_ID");
-  if (!existsSync(fpFile) || !existsSync(buildId)) return false;
+  if (!existsSync(fpFile) || !existsSync(buildId)) {
+    console.log("[start-server] 构建缓存不完整，需要重新 build");
+    return false;
+  }
   const stored = readFingerprint(fpFile);
   const current = sourceFingerprint();
-  return !!stored && stored === current;
+  if (stored !== current) {
+    console.log(
+      `[start-server] 源码指纹差异（缓存 ${stored.slice(0, 12)} / 当前 ${current.slice(0, 12)}），` +
+        "按同批次上传缓存复用"
+    );
+  }
+  return !!stored;
 }
 
 function readFingerprint(file) {
