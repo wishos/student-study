@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { loadAllKnowledgePoints, loadPackageBySlug } from "@/lib/content";
+import { loadAllKnowledgePoints, loadPackageBySlug, toDisplayPackage } from "@/lib/content";
 import KpDetail from "@/components/KpDetail";
 
 const SUBJECT = "english";
@@ -19,5 +19,5 @@ export default async function EnglishKpDetailPage({
   if (!pkg || pkg.kp.subject !== SUBJECT) notFound();
 
   const kps = loadAllKnowledgePoints(undefined, undefined, SUBJECT);
-  return <KpDetail pkg={pkg} allKps={kps} />;
+  return <KpDetail pkg={toDisplayPackage(pkg)} allKps={kps} />;
 }

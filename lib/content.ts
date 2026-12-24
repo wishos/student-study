@@ -321,3 +321,9 @@ export function loadAllQuestions(subject = DEFAULT_SUBJECT): Question[] {
   }
   return questions;
 }
+
+/** 详情页展示用：剔除 scaffold.md 素材，避免未展示文本随组件数据下发 */
+export function toDisplayPackage(pkg: ContentPackage) {
+  const { scaffold: _scaffold, ...display } = pkg;
+  return display;
+}

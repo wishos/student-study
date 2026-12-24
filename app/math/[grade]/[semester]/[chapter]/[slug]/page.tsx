@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { loadAllKnowledgePoints, loadPackageBySlug } from "@/lib/content";
+import { loadAllKnowledgePoints, loadPackageBySlug, toDisplayPackage } from "@/lib/content";
 import KpDetail from "@/components/KpDetail";
 
 /** 知识点详情页：动态学期 + 章 + slug，服务端读内容包 */
@@ -17,5 +17,5 @@ export default async function KpDetailPage({
   if (!pkg || pkg.kp.subject !== "math") notFound();
 
   const kps = loadAllKnowledgePoints(undefined, undefined, "math");
-  return <KpDetail pkg={pkg} allKps={kps} />;
+  return <KpDetail pkg={toDisplayPackage(pkg)} allKps={kps} />;
 }

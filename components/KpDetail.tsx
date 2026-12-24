@@ -21,15 +21,15 @@ function groupByType(questions: Question[]) {
   });
 }
 
-/** 知识点详情：内容 + 疑难点 + 中考题型 + 脚手架素材，全部静态只读。 */
+/** 知识点详情：内容 + 疑难点 + 中考题型，全部静态只读。 */
 export default function KpDetail({
   pkg,
   allKps,
 }: {
-  pkg: ContentPackage;
+  pkg: Omit<ContentPackage, "scaffold">;
   allKps: KnowledgePoint[];
 }) {
-  const { kp, concept, pitfalls, questions, scaffold, complete } = pkg;
+  const { kp, concept, pitfalls, questions, complete } = pkg;
   const kpMap = new Map(allKps.map((k) => [k.id, k]));
   const typeGroups = groupByType(questions);
 
@@ -101,11 +101,6 @@ export default function KpDetail({
             ))}
           </div>
         ))}
-      </div>
-
-      <div className="card mt16">
-        <h2 style={{ fontSize: 18 }}>四、解题指引</h2>
-        <Markdown content={scaffold} />
       </div>
     </>
   );
