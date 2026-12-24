@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import SiteNav from "@/components/SiteNav";
+import AppShell from "@/components/AppShell";
 
 export const metadata: Metadata = {
   title: "上海版中学学习站",
@@ -15,7 +16,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <SiteNav />
-        <div className="app-shell">{children}</div>
+        <AppShell>{children}</AppShell>
       </body>
     </html>
   );

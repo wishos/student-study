@@ -15,7 +15,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import { semestersOf } from "./href";
+import { semestersOf, subjectLabel } from "./href";
 import type {
   ContentPackage,
   GraphEdge,
@@ -388,4 +388,84 @@ export function neighborKnowledgePoints(kp: KnowledgePoint): {
     prev: idx > 0 ? toLink(list[idx - 1]) : null,
     next: idx < list.length - 1 ? toLink(list[idx + 1]) : null,
   };
+}
+
+export interface SidebarItem {
+  no: string;
+  title: string;
+  href: string;
+  active: boolean;
+}
+
+export interface SidebarChapter {
+  title: string;
+  items: SidebarItem[];
+}
+
+export interface SidebarData {
+  subject: string;
+  subjectName: string;
+  semesterLabel: string;
+  semesters: { label: string; href: string; active: boolean }[];
+  chapters: SidebarChapter[];
+}
+
+/**
+ * 详情页左侧目录：默认展示当前学科、当前学期的教材原始章节与小节。
+ * 学期切换指向该学期第一个知识点，保持连续学习路径。
+ */
+export function loadSidebarData(
+  subject: string,
+  grade: number,
+  semester: number,
+  currentKpId: string
+): SidebarData {
+  const catalog = loadCatalog(grade, semester, subject);
+  const kps = loadAllKnowledgePoints(grade, semester, subject);
+  const byId = new Map(kps.map((k) => [k.id, k]));
+
+  const chapters: SidebarChapter[] = [];
+  for (const ch of catalog?.chapters ?? []) {
+    const items: SidebarItem[] = [];
+    for (const sec of ch.sections) {
+      for (const id of sec.kp_ids) {
+        const kp = byId.get(id);
+        if (!kp) continue;
+        items.push({
+          no: sec.no,
+          title: kp.title,
+          href: kpHref(kp),
+          active: id === currentKpId,
+        });
+      }
+    }
+    if (items.length) chapters.push({ title: ch.title, items });
+  }
+
+  // 该学科各学期的首节链接
+  const firstBySemester = new Map<string, string>();
+  for (const kp of orderedKnowledgePoints(subject)) {
+    const key = `${kp.grade}/${kp.semester}`;
+    if (!firstBySemester.has(key)) firstBySemester.set(key, kpHref(kp));
+  }
+
+  const semesters = semestersOf(subject).map((s) => ({
+    label: s.label,
+    href: firstBySemester.get(`${s.grade}/${s.semester}`) ??
+      semesterMapHrefLocal(subject, s.grade, s.semester),
+    active: s.grade === grade && s.semester === semester,
+  }));
+
+  return {
+    subject,
+    subjectName: subjectLabel(subject),
+    semesterLabel:
+      semesters.find((s) => s.active)?.label ?? `g${grade}s${semester}`,
+    semesters,
+    chapters,
+  };
+}
+
+function semesterMapHrefLocal(subject: string, grade: number, semester: number) {
+  return `/${subject}/g${grade}/s${semester}`;
 }

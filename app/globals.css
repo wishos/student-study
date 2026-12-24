@@ -229,3 +229,48 @@ a.lesson-nav-item:hover { border-color: var(--brand); background: var(--brand-so
   .lesson-nav-item.is-empty { display: none; }
   .lesson-nav-item.next { text-align: left; }
 }
+
+/* 详情页两栏与左侧本册目录 */
+.app-shell.with-sidebar { max-width: 1320px; }
+.detail-layout {
+  display: grid; grid-template-columns: 248px minmax(0, 1fr);
+  gap: 20px; align-items: start; padding-top: 4px;
+}
+.lesson-sidebar {
+  position: sticky; top: 72px; max-height: calc(100vh - 88px); overflow-y: auto;
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius); box-shadow: var(--shadow); padding: 14px 0 10px;
+}
+.sidebar-head {
+  display: flex; align-items: baseline; gap: 8px;
+  padding: 0 14px 10px; border-bottom: 1px solid var(--border);
+}
+.sidebar-subject { font-size: 15px; font-weight: 600; color: var(--text); }
+.sidebar-sem {
+  font-size: 12px; color: var(--brand); background: var(--brand-soft);
+  padding: 1px 7px; border-radius: 6px;
+}
+.sidebar-sems {
+  display: flex; flex-wrap: wrap; gap: 4px; padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+}
+.sidebar-sems a { font-size: 11.5px; color: var(--text-sub); padding: 2px 6px; border-radius: 5px; }
+.sidebar-sems a:hover { background: var(--bg-soft); text-decoration: none; }
+.sidebar-sems a.active { background: var(--brand-soft); color: var(--brand); }
+.sidebar-toc { padding: 8px 8px 4px; }
+.sidebar-chapter { margin-bottom: 8px; }
+.sidebar-ch-title { font-size: 12px; font-weight: 600; color: var(--text-sub); padding: 6px 8px 3px; }
+.sidebar-item {
+  display: flex; gap: 7px; align-items: baseline; padding: 5px 8px;
+  border-radius: 7px; font-size: 12.5px; color: var(--text-sub); line-height: 1.45;
+}
+.sidebar-item:hover { background: var(--bg-soft); color: var(--text); text-decoration: none; }
+.sidebar-item.active { background: var(--brand-soft); color: var(--brand); font-weight: 600; }
+.sidebar-no { font-size: 11px; color: var(--text-faint); white-space: nowrap; flex: none; }
+.sidebar-item.active .sidebar-no { color: var(--brand); }
+.sidebar-name { overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 900px) {
+  .app-shell.with-sidebar { max-width: 1080px; }
+  .detail-layout { grid-template-columns: 1fr; }
+  .lesson-sidebar { display: none; }
+}

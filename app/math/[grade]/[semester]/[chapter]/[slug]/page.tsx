@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
-import { loadAllKnowledgePoints, loadPackageBySlug, neighborKnowledgePoints, toDisplayPackage } from "@/lib/content";
+import { loadAllKnowledgePoints, loadPackageBySlug, loadSidebarData, neighborKnowledgePoints, toDisplayPackage } from "@/lib/content";
 import KpDetail from "@/components/KpDetail";
+import LessonSidebar from "@/components/LessonSidebar";
 
 /** 知识点详情页：动态学期 + 章 + slug，服务端读内容包 */
 export default async function KpDetailPage({
@@ -18,5 +19,11 @@ export default async function KpDetailPage({
 
   const kps = loadAllKnowledgePoints(undefined, undefined, "math");
   const { prev, next } = neighborKnowledgePoints(pkg.kp);
-  return <KpDetail pkg={toDisplayPackage(pkg)} allKps={kps} prev={prev} next={next} />;
+  const sidebar = loadSidebarData("math", grade, semester, pkg.kp.id);
+  return (
+    <div className="detail-layout">
+      <LessonSidebar data={sidebar} />
+      <KpDetail pkg={toDisplayPackage(pkg)} allKps={kps} prev={prev} next={next} />
+    </div>
+  );
 }

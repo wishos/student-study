@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
-import { loadAllKnowledgePoints, loadPackageBySlug, neighborKnowledgePoints, toDisplayPackage } from "@/lib/content";
+import { loadAllKnowledgePoints, loadPackageBySlug, loadSidebarData, neighborKnowledgePoints, toDisplayPackage } from "@/lib/content";
 import KpDetail from "@/components/KpDetail";
+import LessonSidebar from "@/components/LessonSidebar";
 
 const SUBJECT = "physics";
 
@@ -20,5 +21,11 @@ export default async function PhysicsKpDetailPage({
 
   const kps = loadAllKnowledgePoints(undefined, undefined, SUBJECT);
   const { prev, next } = neighborKnowledgePoints(pkg.kp);
-  return <KpDetail pkg={toDisplayPackage(pkg)} allKps={kps} prev={prev} next={next} />;
+  const sidebar = loadSidebarData(SUBJECT, grade, semester, pkg.kp.id);
+  return (
+    <div className="detail-layout">
+      <LessonSidebar data={sidebar} />
+      <KpDetail pkg={toDisplayPackage(pkg)} allKps={kps} prev={prev} next={next} />
+    </div>
+  );
 }
